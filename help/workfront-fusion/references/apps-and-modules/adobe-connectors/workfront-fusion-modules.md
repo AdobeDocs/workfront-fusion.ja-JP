@@ -9,10 +9,10 @@ product_v2:
 feature_v2:
   - id: c3a155b4-a54b-4a82-a3d2-c8f0f971673e
     internal-label: Workfront Fusion
-source-git-commit: d50909b128b469ef3e25b93c7dbdede5d4226064
+source-git-commit: 06b6c3b3a37d2b66eae61951ffc0aaf558d1b180
 workflow-type: tm+mt
-source-wordcount: '1550'
-ht-degree: 22%
+source-wordcount: '1806'
+ht-degree: 20%
 ---
 # Workfront Fusion モジュール
 
@@ -97,9 +97,53 @@ Workfront Fusion モジュールを設定すると、Workfront Fusionに以下�
 
 ![マップ切り替え](/help/workfront-fusion/references/apps-and-modules/assets/map-toggle-350x74.png)
 
+* [トリガー](#triggers)
 * [アクション](#actions)
 * [書き出し](#export)
 * [その他](#misc)
+
+### トリガー
+
+* [レコードを見る](#watch-records)
+
+#### レコードを見る
+
+このトリガーモジュールは、Workfront Fusion レコードが作成、更新、またはその両方されたときにシナリオを開始します。 フィルターを使用して重要な変化に焦点を当てることができるため、Workfront Fusionを手動でチェックする必要はありません。
+
+<table style="table-layout:auto"> 
+ <col> 
+ <col> 
+ <tbody> 
+  <tr> 
+   <td role="rowheader">[!UICONTROL Connection]</td> 
+   <td> <p>Workfront FusionをWorkfront Fusionに接続する方法については、この記事の「<a href="#connect-workfront-fusion-to-workfront-fusion" class="MCXref xref">Workfront FusionをWorkfront Fusionに接続</a>」を参照してください。</p> </td> 
+  </tr> 
+  <tr> 
+   <td role="rowheader">監視</td> 
+   <td>モジュールで監視する変更のタイプを選択します。</td> 
+  </tr> 
+  <tr> 
+   <td role="rowheader">レコードタイプ</td> 
+   <td>監視するレコードタイプを選択します：<b> シナリオ </b>または<b>実行</b>。</td> 
+  </tr> 
+  <tr> 
+   <td role="rowheader">シナリオ ID</td> 
+   <td><p>実行を監視する場合は、実行を監視するシナリオを選択またはマッピングします。</p><p>このフィールドはオプションです。 空のままにすると、モジュールは組織全体の実行を検索します。</p></td> 
+  </tr> 
+  <tr> 
+   <td role="rowheader">チェック実行を表示</td> 
+   <td><p>実行を監視している場合は、結果にチェック実行が含まれているかどうかを選択します。</p><ul><li><b>はい</b>: チェック実行を含めます。</li><li><b>No</b>: チェック実行を含めないでください。</li><li><b>定義されていません</b>: チェック実行で結果をフィルタリングしません。</li></ul></td> 
+  </tr> 
+  <tr> 
+   <td role="rowheader">フィルタリング</td> 
+   <td><b> プロパティ </b>の下で、使用する各プロパティフィルターについて、<b>項目を追加</b>をクリックし、フィールドと演算子を選択してから、フィルターする値を入力またはマッピングします。 値フィールドは、値が必要な演算子にのみ表示されます。 例えば、<b>Exists</b>のような演算子は値を必要としません。 プロパティフィルターは、シナリオと実行レコードタイプで同じです。</td> 
+  </tr> 
+  <tr> 
+   <td role="rowheader">制限</td> 
+   <td>1回の実行サイクルでWorkfront Fusionが使用できる結果の最大数を入力またはマッピングします。 デフォルトは200です。</td> 
+  </tr> 
+ </tbody> 
+</table>
 
 ### アクション
 
@@ -471,8 +515,3 @@ Workfront Fusion モジュールを設定すると、Workfront Fusionに以下�
   </tr> 
  </tbody> 
 </table>
-
-
-
-
-
