@@ -11,7 +11,7 @@ ht-degree: 7%
 
 Adobe Workfront Fusion MCP サーバーでは、サポート対象のAI エージェント基盤での自然言語の会話を通じて、Fusion組織のシナリオ、実行、接続、webhook、データストアなどと連携できます。
 
-Adobe Workfront Fusion MCP サーバーで使用できるツールの一覧については、[Adobe Workfront Fusion MCP サーバーツール ](/help/workfront-fusion/set-up-and-manage-workfront-fusion/use-fusion-mcp-server/fusion-mcp-server-tools.md)を参照してください。
+Adobe Workfront Fusion MCP サーバーで使用できるツールの一覧については、[Adobe Workfront Fusion MCP サーバーツール &#x200B;](/help/workfront-fusion/set-up-and-manage-workfront-fusion/use-fusion-mcp-server/fusion-mcp-server-tools.md)を参照してください。
 
 ## アクセス要件
 
@@ -143,7 +143,7 @@ Fusionをカスタムコネクタとして追加します。
 
 >[!NOTE]
 >
-> Claude Team/Enterpriseでは、カスタムコネクタを追加するには所有者である必要があります。 詳しくは、Claude ドキュメントの「[ リモート MCP](https://support.claude.com/en/articles/11175166-get-started-with-custom-connectors-using-remote-mcp)を使用したカスタムコネクタの基本を学ぶ」を参照してください。
+> Claude Team/Enterpriseでは、カスタムコネクタを追加するには所有者である必要があります。 詳しくは、Claude ドキュメントの「[&#x200B; リモート MCP](https://support.claude.com/en/articles/11175166-get-started-with-custom-connectors-using-remote-mcp)を使用したカスタムコネクタの基本を学ぶ」を参照してください。
 
 1. [Claude](https://claude.ai)にログインします。
 1. 左側のメニューで、**カスタマイズ**&#x200B;を選択します。
@@ -207,12 +207,12 @@ Fusionをカスタム MCP サーバーとして追加します。
  <col>
  <tbody>
   <tr>
-   <td role="rowheader">[!UICONTROL読み取り専用MCP ツール ]</td>
+   <td role="rowheader">[!UICONTROL 読み取り専用MCP ツール &#x200B;]</td>
    <td>シナリオ、実行、接続、データストアのリスト化と取得など、データのみを読み取るツール。</td>
   </tr>
   <tr>
    <td role="rowheader">[!UICONTROL Write MCP tools]</td>
-   <td><p>シナリオの作成や更新、シナリオの実行、接続の削除など、作業を作成、更新、削除、実行するツール。</p><p><b>[!UICONTROL読み取り専用MCP ツール ]</b>が有効になっていない限り、<b>[!UICONTROL Write MCP ツール ]</b>を有効にすることはできません。</p></td>
+   <td><p>シナリオの作成や更新、シナリオの実行、接続の削除など、作業を作成、更新、削除、実行するツール。</p><p><b>[!UICONTROL 読み取り専用MCP ツール &#x200B;]</b>が有効になっていない限り、<b>[!UICONTROL Write MCP ツール &#x200B;]</b>を有効にすることはできません。</p></td>
   </tr>
  </tbody>
 </table>
