@@ -1,9 +1,9 @@
 ---
 title: Adobe Workfront Fusion MCP Server Tools
 description: Adobe Workfront Fusion MCP サーバーがAI エージェンティックプラットフォームとCoworkerに公開するツールのリファレンスリスト。
-source-git-commit: 1bfcdb6abe42eca27d2f3ae5a1a1d2cfd3901d33
+source-git-commit: daed5498e4830c7eb66e295081dfd486d3ef610b
 workflow-type: tm+mt
-source-wordcount: '1546'
+source-wordcount: '1632'
 ht-degree: 7%
 ---
 
@@ -22,6 +22,8 @@ ht-degree: 7%
 
 * **読み取り**：シナリオのリスト表示や実行の取得など、何も変更せずに情報を取得します。
 * **書き込み**: シナリオの複製やWebhook キューのクリアなど、Fusion データを作成、変更、実行、削除します。
+
+組織の所有者と管理者は、組織全体に対して読み取り専用ツールと書き込みツールを許可または無効化できます。 無効にしたツールはツールリストに表示されず、エージェントが呼び出した場合はFusionが拒否します。 この設定は、公式のFusion MCP サーバーを介して行われたツール呼び出しのみを制限します。 ユーザーがFusion ユーザーインターフェイス、API、またはその他の統合を通じて実行するアクションは、Fusionの各ユーザーの独自の権限によって引き続き制御されます。 詳しくは、[組織のMCP環境設定の管理](/help/workfront-fusion/set-up-and-manage-workfront-fusion/use-fusion-mcp-server/configure-fusion-mcp-server.md#manage-mcp-preferences-for-your-organization)を参照してください。
 
 ## 組織ツール
 
@@ -204,7 +206,7 @@ ht-degree: 7%
 | --- | --- | --- | --- |
 | フィードバックを送信 | `fusion_feedback_submit` | 編集 | フィードバック（バグ、間違った結果、機能リクエスト、賞賛など）をFusion チームに送信します。 |
 
-## 同僚
+## Coworker
 
 この記事のすべてのツールは、スタンドアロンおよびFusionの右側のパネルで、同じ読み取り/書き込み設定と権限の対象となるCoworkerで使用できます。
 
