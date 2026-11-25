@@ -4,9 +4,9 @@ description: Adobe App Builder コネクタを使用すると、シナリオで�
 author: Becky
 feature: Workfront Fusion
 exl-id: 92661a0c-436b-4fbd-808a-a4fbe3cd2339
-source-git-commit: 02c396f33b6398635462bac8741f446eb82bf5a9
+source-git-commit: c716296d771974ffdb59e916f9865c9efb2ad5a9
 workflow-type: tm+mt
-source-wordcount: '754'
+source-wordcount: '787'
 ht-degree: 16%
 ---
 # Adobe App Builder モジュール
@@ -63,6 +63,8 @@ Fusionの「関数」エリアでカスタム関数を作成できます。 次�
    >Adobe I/O CLIで`aio runtime namespace get`または`aio app use`を実行して、名前空間と認証値を検索することもできます。
 
 ### 接続の作成
+
+次の手順を使用して、既に存在するApp Builder プロジェクトを接続します。 この接続を使用してFusionでカスタム関数を設定する手順については、[既存のApp Builder プロジェクトの接続](/help/workfront-fusion/create-scenarios/map-data/map-using-custom-functions.md#connect-an-existing-app-builder-project)を参照してください。
 
 1. モジュールで、**接続** フィールドの横にある&#x200B;**追加**&#x200B;をクリックします。
 1. 次のフィールドに入力します。

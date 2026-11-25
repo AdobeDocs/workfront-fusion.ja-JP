@@ -10,10 +10,10 @@ product_v2:
 feature_v2:
   - id: c3a155b4-a54b-4a82-a3d2-c8f0f971673e
     internal-label: Workfront Fusion
-source-git-commit: 01689332f97c15b317e686d11a27cb4dc7e2e8bd
+source-git-commit: c716296d771974ffdb59e916f9865c9efb2ad5a9
 workflow-type: tm+mt
-source-wordcount: '665'
-ht-degree: 15%
+source-wordcount: '930'
+ht-degree: 11%
 ---
 # カスタム関数を使用したデータのマッピング
 
@@ -72,6 +72,7 @@ Workfront Fusionには、シンプルな数式や複雑な数式を作成する�
 複数のシナリオで使用できるカスタム関数は、Workfront Fusionの「関数」領域で設定します。 関数を設定したら、Adobe App Builder コネクタを使用してシナリオに追加できます。
 
 * [ランタイム環境の初期化](#initialize-your-runtime-environment)
+* [既存のApp Builder プロジェクトの接続](#connect-an-existing-app-builder-project)
 * [「関数」領域にカスタム関数を作成します](#create-a-custom-function-in-the-functions-area)
 
 #### ランタイム環境の初期化
@@ -90,6 +91,30 @@ Workfront Fusionには、シンプルな数式や複雑な数式を作成する�
 1. 「**ランタイムの初期化**」をクリックします。
 
    しばらくすると、関数リストが表示され、2つのサンプル関数が表示されます。
+
+#### 既存のApp Builder プロジェクトの接続
+
+FusionがApp Builder プロジェクトを作成すると、ランタイム設定が自動的に処理されます。 Fusionを使用する前に作成されたApp Builder プロジェクトが既にチームにある場合は、そのプロジェクトのRuntime名前空間と資格情報を使用するApp Builder接続を作成して、手動で接続する必要があります。 プロジェクトを再作成する必要はありません。
+
+>[!NOTE]
+>
+>Fusionに入力する資格情報はRuntime資格情報です。 Adobe ログインの詳細ではありません。 ダウンロードした設定ファイルは安全に保持し、その`auth`値は共有しないでください。
+
+1. Fusionで、接続が必要なチームを選択します。
+1. 左側のパネルの「**接続**」タブをクリックし、「**接続を作成**」をクリックします。
+1. 接続タイプとして「**Adobe App Builder**」を選択し、既存のプロジェクトを識別する名前を入力します。
+1. [Adobe Developer Console](https://developer.adobe.com/console)で、既存のプロジェクトを開き、接続するワークスペースを選択します。
+1. プロジェクトの概要から、**すべてをダウンロード**&#x200B;をクリックしてワークスペース設定JSON ファイルをダウンロードし、テキストエディターでファイルを開きます。
+1. ファイルの`runtime` セクションで、`namespace`値を見つけます。 Fusionで、**名前空間** フィールドに入力します。
+1. `runtime` セクションで、`auth`値を見つけます。 形式は`username:password`です。
+
+   * Fusionで、**ユーザー名** フィールドにコロンの前の部分を入力します。
+   * Fusionで、**パスワード** フィールドにコロンの後の部分を入力します。
+
+1. **続行**&#x200B;をクリックして接続を保存します。
+1. Fusionの&#x200B;**Functions** タブに戻り、必要に応じてページを更新します。
+
+接続フィールドについて詳しくは、[Adobe App Builder modules](/help/workfront-fusion/references/apps-and-modules/adobe-connectors/adobe-app-builder.md#create-a-connection-to-adobe-app-builder)を参照してください。
 
 #### 「関数」領域にカスタム関数を作成します
 

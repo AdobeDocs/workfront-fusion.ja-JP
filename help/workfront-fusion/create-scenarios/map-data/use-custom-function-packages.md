@@ -9,9 +9,9 @@ product_v2:
 feature_v2:
   - id: c3a155b4-a54b-4a82-a3d2-c8f0f971673e
     internal-label: Workfront Fusion
-source-git-commit: 01689332f97c15b317e686d11a27cb4dc7e2e8bd
+source-git-commit: c716296d771974ffdb59e916f9865c9efb2ad5a9
 workflow-type: tm+mt
-source-wordcount: '2042'
+source-wordcount: '2064'
 ht-degree: 6%
 ---
 
@@ -79,6 +79,8 @@ ht-degree: 6%
    * 既存のプロジェクトを選択するには、プロジェクト名の入力を開始し、プロジェクト名が表示されたら選択します。
    * 新しいプロジェクトを作成するには、まだ存在しない名前を入力し、**新規作成**&#x200B;をクリックします。
    * これを空のままにすると、Fusionはデフォルトのプロジェクトを使用します。
+
+   既存のプロジェクトが&#x200B;**ランタイムの初期化**&#x200B;で機能しない場合は、手動で接続します。 手順については、[既存のApp Builder プロジェクトを接続する](/help/workfront-fusion/create-scenarios/map-data/map-using-custom-functions.md#connect-an-existing-app-builder-project)を参照してください。
 
 1. 「**続行**」を選択します。
 
