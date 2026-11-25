@@ -46,10 +46,10 @@ MCP Agent モジュールを使用して、シナリオにAI プロンプトを�
 
 手順については、特定のサーバーに関する次の記事を参照してください。
 
-* [Adobe CX Enterprise Coworker モジュール ](/help/workfront-fusion/references/apps-and-modules/adobe-connectors/adobe-cx-coworker-modules.md)。
-* [Adobe Experience Manager MCP モジュール ](/help/workfront-fusion/references/apps-and-modules/adobe-connectors/aem-mcp-modules.md)。
-* [Adobe Firefly Creative実稼動MCP モジュール ](/help/workfront-fusion/references/apps-and-modules/adobe-connectors/adobe-firefly-creative-production-mcp-modules.md)。
-* [Adobe Fusion MCP モジュール ](/help/workfront-fusion/references/apps-and-modules/adobe-connectors/adobe-fusion-mcp-modules.md)。
-* [Adobe Marketo Engage MCP モジュール ](/help/workfront-fusion/references/apps-and-modules/adobe-connectors/adobe-marketo-engage-mcp-module.md)。
-* [Adobe Workfront MCP モジュール ](/help/workfront-fusion/references/apps-and-modules/adobe-connectors/workfront-mcp-modules.md)。
-* [MCP エージェント モジュール ](/help/workfront-fusion/references/apps-and-modules/tools-and-transformers/model-context-protocol-mcp-connector.md)。
+* [Adobe CX Enterprise Coworker モジュール &#x200B;](/help/workfront-fusion/references/apps-and-modules/adobe-connectors/adobe-cx-coworker-modules.md)。
+* [Adobe Experience Manager MCP モジュール &#x200B;](/help/workfront-fusion/references/apps-and-modules/adobe-connectors/aem-mcp-modules.md)。
+* [Adobe Firefly Creative実稼動MCP モジュール &#x200B;](/help/workfront-fusion/references/apps-and-modules/adobe-connectors/adobe-firefly-creative-production-mcp-modules.md)。
+* [Adobe Fusion MCP モジュール &#x200B;](/help/workfront-fusion/references/apps-and-modules/adobe-connectors/adobe-fusion-mcp-modules.md)。
+* [Adobe Marketo Engage MCP モジュール &#x200B;](/help/workfront-fusion/references/apps-and-modules/adobe-connectors/adobe-marketo-engage-mcp-module.md)。
+* [Adobe Workfront MCP モジュール &#x200B;](/help/workfront-fusion/references/apps-and-modules/adobe-connectors/workfront-mcp-modules.md)。
+* [MCP エージェント モジュール &#x200B;](/help/workfront-fusion/references/apps-and-modules/tools-and-transformers/model-context-protocol-mcp-connector.md)。

@@ -133,15 +133,15 @@ Workfront Fusionは、OAuth クライアントの登録とトークン管理を�
    <td> <p>モジュールがツールの検索と呼び出しに使用するAdobe Firefly Creative実稼動接続。 手順については、この記事の「<a href="#connect-adobe-firefly-creative-production-mcp-to-workfront-fusion" class="MCXref xref">Adobe Firefly Creative実稼動MCPをWorkfront Fusion</a>に接続する」を参照してください。</p> </td> 
   </tr> 
   <tr> 
-   <td>[!UICONTROL読み取り専用ツール ] <i> （オプション） </i></td> 
+   <td>[!UICONTROL 読み取り専用ツール &#x200B;] <i> （オプション） </i></td> 
    <td> <p>サーバーが読み取り専用として識別するツールを選択します。 現在表示されているすべてのツールを選択するには、<b>すべてを選択</b>します。</p><p>リストされたツールの数がフィールドのラベルに表示されます。</p> </td> 
   </tr> 
   <tr> 
-   <td>[!UICONTROL書き込み/削除ツール ] <i> （オプション） </i></td> 
+   <td>[!UICONTROL 書き込み/削除ツール &#x200B;] <i> （オプション） </i></td> 
    <td> <p>サーバーが読み取り専用として識別しないツールを選択します。 これらの操作は、データの変更やワークフローの実行が可能です。 現在表示されているすべてのツールを選択するには、<b>すべてを選択</b>します。</p><p>リストされたツールの数がフィールドのラベルに表示されます。</p> </td> 
   </tr> 
   <tr> 
-   <td>[!UICONTROLその他のツール （不明な権限） ] <i> （オプション） </i></td> 
+   <td>[!UICONTROL その他のツール （不明な権限） &#x200B;] <i> （オプション） </i></td> 
    <td> <p>認識された読み取り専用の注釈を持たないツールを選択します。 このフィールドは、そのようなツールが使用可能な場合にのみ表示されます。 ツールを有効にする前に、これらのツールがどのように動作するかを確認します。</p> </td> 
   </tr> 
   <tr> 
@@ -182,7 +182,7 @@ Workfront Fusionは、OAuth クライアントの登録とトークン管理を�
    <td> <p>最後のテキスト応答。 その内容は、プロンプトとツールの結果によって異なります。 URLや構造化JSONである必要はありません。</p> </td> 
   </tr> 
   <tr> 
-   <td>[!UICONTROL監査証跡] （<code>data.auditTrail</code>）</td> 
+   <td>[!UICONTROL 監査証跡] （<code>data.auditTrail</code>）</td> 
    <td> <p>引数、結果、タイミング、成功情報など、プロンプトの処理方法やツールの呼び出しに関する詳細。 組織のデータ処理要件に従って、これらの詳細を処理します。</p> </td> 
   </tr> 
   <tr> 
