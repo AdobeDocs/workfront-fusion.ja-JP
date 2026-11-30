@@ -9,10 +9,10 @@ product_v2:
 feature_v2:
   - id: c3a155b4-a54b-4a82-a3d2-c8f0f971673e
     internal-label: Workfront Fusion
-source-git-commit: dbe4560cea79834a0d967cbaf6b98772d8ee09ce
+source-git-commit: 8b2069549b54c6d5fe4f985688df4574da80cb1e
 workflow-type: tm+mt
-source-wordcount: '2153'
-ht-degree: 6%
+source-wordcount: '2447'
+ht-degree: 5%
 ---
 # Adobe CX Enterprise Coworkerモジュール
 
@@ -138,6 +138,10 @@ Coworkerおよびリクエストに必要なサービスにアクセスできる
    <td>[!UICONTROL Task ID]</td> 
    <td> <p><b>[!UICONTROL が返したタスク IDをマッピングします。プロンプトを実行します]</b>。 返されたテキストとまったく同じようにしてください。</p> </td> 
   </tr> 
+  <tr> 
+   <td>[!UICONTROL Workfront インスタンス &#x200B;] <i> （オプション、高度） </i></td> 
+   <td> <p>元の<b>[!UICONTROL Run a Prompt]</b>実行で使用したのと同じWorkfront インスタンスを選択するか、その実行の<b>[!UICONTROL Workfront インスタンス URL]</b>出力をマッピングします。</p><p>詳しくは、この記事の「<a href="#workfront-instance">Workfront インスタンス </a>」を参照してください。</p> </td> 
+  </tr> 
  </tbody> 
 </table>
 
@@ -158,6 +162,10 @@ Coworkerおよびリクエストに必要なサービスにアクセスできる
   <tr> 
    <td>[!UICONTROL ユーザープロンプト &#x200B;]</td> 
    <td> <p>命令を入力してください。 複数の行を使用して、以前のモジュールの情報をマッピングできます。</p> </td> 
+  </tr> 
+  <tr> 
+   <td>[!UICONTROL Workfront インスタンス &#x200B;] <i> （オプション、高度） </i></td> 
+   <td> <p>使用するWorkfront インスタンスを選択します。 Coworkerのデフォルトコンテキストを使用するには、このフィールドを空のままにします。</p><p>詳しくは、この記事の「<a href="#workfront-instance">Workfront インスタンス </a>」を参照してください。</p> </td> 
   </tr> 
   <tr> 
    <td>[!UICONTROL Wait for completion] <i> （Optional, advanced） </i></td> 
@@ -204,6 +212,18 @@ Coworkerおよびリクエストに必要なサービスにアクセスできる
 * 制限、再生リクエスト、サインイン、質問、その他の承認は、手動でレビューする必要があります。
 
 
+#### Workfront インスタンス
+
+**[!UICONTROL Workfront インスタンス]** フィールドでは、接続で使用できる実稼動インスタンスやプレビューインスタンスなど、Workfront environment Workfrontで使用するインスタンスを選択できます。 このフィールドは、**[!UICONTROL プロンプトの実行]**&#x200B;と&#x200B;**[!UICONTROL 実行ステータスの取得]**&#x200B;の両方で、オプションの詳細設定です。
+
+* **使用可能なインスタンス：**&#x200B;選択した接続のAdobe プロファイルからリストが読み込まれます。 各ラベルには、インスタンス名と、環境（プレビュー、実稼動環境、またはハブ）が表示されます。
+* **空のフィールド：** フィールドを空のままにすると、Coworkerはデフォルトのコンテキストを使用します。
+* **マッピングされた値：**&#x200B;値をマッピングする場合は、パス、クエリパラメーター、末尾のスラッシュを使用せずに、インスタンスの正確なHTTPS オリジンを使用します。
+* **使用できないインスタンス：**&#x200B;無効なインスタンス、または接続で使用できなくなったインスタンスが原因で、モジュールが失敗します。 モジュールはサイレントに別のインスタンスに切り替わりません。
+
+タスクのステータスを確認する場合は、元の&#x200B;**[!UICONTROL プロンプトの実行]**&#x200B;と同じ接続と同じWorkfront インスタンスを使用します。 **[!UICONTROL Workfront インスタンス URL]**&#x200B;の出力（**[!UICONTROL 実行プロンプト]**）を&#x200B;**[!UICONTROL 実行ステータスを取得]**）に、**[!UICONTROL タスク ID]**&#x200B;と共にマッピングします。
+
+
 ## モジュール出力
 
 どちらのモジュールも、エラーなしで終了すると、次の情報を返します。
@@ -219,6 +239,10 @@ Coworkerおよびリクエストに必要なサービスにアクセスできる
   <tr> 
    <td role="rowheader">[!UICONTROL コンテキスト ID]</td> 
    <td> <p>会話を識別します。 会話を続けるためのインプットではありません。</p><p>詳しくは、この記事の「<a href="#use-previous-answers">以前の回答を使用</a>」を参照してください。</p> </td> 
+  </tr> 
+  <tr> 
+   <td role="rowheader">[!UICONTROL Workfront インスタンス URL]</td> 
+   <td> <p>モジュールが使用したWorkfront インスタンスのURL。 <b>[!UICONTROL Get Execution Status]</b>にマッピングして、同じインスタンスに対してタスクをチェックします。</p><p>詳しくは、この記事の「<a href="#workfront-instance">Workfront インスタンス </a>」を参照してください。</p> </td> 
   </tr> 
   <tr> 
    <td role="rowheader">[!UICONTROL State]</td> 
@@ -373,5 +397,3 @@ AIで生成された文言はさまざまです。 正確性が重要な場合�
   </tr> 
  </tbody> 
 </table>
-
-<!-- BECKY CHECK ME: Confirm the exact module and field labels in the UI (Run a Prompt, Get Execution Status, User prompt, Wait for completion, Include raw result, Task ID, and the output item names). Also confirm that the module is listed under "Adobe CX Enterprise Coworker" in the app picker. -->
