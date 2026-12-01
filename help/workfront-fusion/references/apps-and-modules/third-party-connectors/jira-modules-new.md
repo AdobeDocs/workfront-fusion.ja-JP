@@ -14,16 +14,16 @@ feature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 818b14eb26bab6d81f95daf1c8c7ee831402c879
+source-git-commit: d0ff8957e8fa6f1871debc7da17255f206918251
 workflow-type: tm+mt
-source-wordcount: '2675'
-ht-degree: 34%
+source-wordcount: '2703'
+ht-degree: 33%
 ---
 # Jira モジュール
 
 >[!NOTE]
 >
->これらの手順は、Jiraという単なるラベルが付いたJira コネクタの新しいバージョンに適用されます。 従来のJira CloudおよびJira Server コネクタの手順については、[Jira ソフトウェア モジュール &#x200B;](/help/workfront-fusion/references/apps-and-modules/third-party-connectors/jira-software-modules.md)を参照してください。
+>これらの手順は、Jiraという単なるラベルが付いたJira コネクタの新しいバージョンに適用されます。 従来のJira CloudおよびJira Server コネクタの手順については、[Jira ソフトウェア モジュール ](/help/workfront-fusion/references/apps-and-modules/third-party-connectors/jira-software-modules.md)を参照してください。
 
 Adobe Workfront Fusionでは、Jiraを使用するワークフローを自動化したり、複数のサードパーティのアプリケーションやサービスに接続したりできます。
 
@@ -187,6 +187,7 @@ Jiraへの基本的な接続の作成は、Jira CloudまたはJira Data Center�
 >[!IMPORTANT]
 >
 > Jira Cloudへの基本的な接続を作成するには、Jira API トークンが必要です。
+>Jira トークン **には、接続を作成するための少なくとも`read:jira-user`のスコープが必要です。**
 >Jira API トークンの取得手順については、Atlassian ドキュメントの「[Atlassian アカウントのAPI トークンを管理](https://support.atlassian.com/atlassian-account/docs/manage-api-tokens-for-your-atlassian-account)」を参照してください。
 
 
@@ -302,6 +303,11 @@ PATを使用するには、ファイル `jira-config.properties`のファイル 
 ### Jiraへのサービスアカウント API トークン接続の作成
 
 このオプションは、API トークンで認証するJira サービス アカウントに対して使用します。 **接続タイプ** フィールドで、**サービスアカウント API トークン**&#x200B;を選択します。
+
+>[!IMPORTANT]
+>
+>Jira トークン **には、接続を作成するための少なくとも`read:jira-user`のスコープが必要です。**
+
 
 1. 任意のJira モジュールで、**接続** フィールドの横にある&#x200B;**追加**&#x200B;をクリックします。
 1. **接続タイプ** フィールドで、**サービスアカウント API トークン**&#x200B;を選択します。
@@ -615,7 +621,7 @@ Jira モジュールを設定すると、Workfront Fusionに次のフィール�
 >
 >このエラーが発生した場合は、従来の Jira コネクターの検索モジュールを新しいコネクターの検索モジュールに置き換えることができます。 新しいコネクターでは、使用する API バージョンを選択できます。 接続を作成する際は、必ずV3を選択してください。
 >
-> 新しいJira コネクタの![API バージョン オプション &#x200B;](/help/workfront-fusion/references/apps-and-modules/assets/jira-version-option.png)
+> 新しいJira コネクタの![API バージョン オプション ](/help/workfront-fusion/references/apps-and-modules/assets/jira-version-option.png)
 >
 >メモ：
 >
