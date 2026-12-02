@@ -1,13 +1,15 @@
 ---
 name: fusion-doc-request
 description: からのFusion ドキュメントリクエストの処理 #fusion-documentation Slack template - update the relevant Fusion docs article(s) in this repo, then create a matching task in the Product Documentation Workfront project with the feature description and a formatted release note filled in on the custom form. Use when the user shares a Slack documentation-request thread/message for a Fusion feature, or says something like "please update and create a task" for one.
-source-git-commit: 17a2d521197e676e41b4b899f7be142430a18c2f
+source-git-commit: e1f947788b59c7bc668bb5f751b8726ed2fd3177
 workflow-type: tm+mt
-source-wordcount: '1704'
+source-wordcount: '1927'
 ht-degree: 0%
 ---
 
 # Fusion Documentation リクエスト
+
+これはコマンド （`.claude/commands/fusion-doc-request.md`）です。スキルではありません。 ユーザーがそのファイルを指すときは、このファイルを読んで直接操作します。
 
 `#fusion-documentation` Slack チャネルに投稿された定期的な「新しい{person} ドキュメント リクエスト」パターンを処理します。リクエストを読み、ドキュメントを更新し、この種類のすべての以前のリクエストに使用するのと同じWorkfront カスタムフォームでトラッキングタスクを作成します。
 
@@ -31,6 +33,8 @@ Slack リンクが指定されている場合は、URLから`channel_id`と`mess
 
 リクエストが完全な仕様を持つConfluence Wiki ページにリンクしている場合は、ドキュメントを書く前にリクエストを取得します（`get_wiki_content`）。 技術的な詳細（正確なフィールド名、手順、UI ラベル）については、Slackの概要だけを参照しないでください。リンクされている場合は、Wiki仕様から取得します。
 
+リクエストで、その機能が他の既存の機能と同じように機能するか、同様に文書化する必要があると言われた場合（例えば、「Azure DevOpsとSharePointのApplication API接続と同じ」）、ブランチ上のそれらの関連記事を読み、それらの新しいドキュメントをモデル化します。 この場合はWikiに移動しないでください。Wiki コネクタが利用できない可能性があります（401）。
+
 代わりに、リクエストが権限のある仕様ではなく、Confluence以外のセカンダリソース（Experience League コミュニティ投稿、サポート記事、AI生成の概要など）にリンクされている場合は、Slack テキストに欠けている技術的な詳細を入力するために使用できますが、Slack リクエスト自体よりも信頼性が低いと扱うことができます。 Slackのテキスト（同じボタンやフィールドに異なる名前、Slackにはまったく記載されていない詳細）と競合したり追加したりする場合は、静かに1つを選択しないでください。Slack リクエストの文言をプライマリソースとして使用してドキュメントを書き込み、手順3のガイダンスに従ってHTML コメント（例：`<!-- BECKY CHECK ME: Slack calls this "Activate," but the linked community post calls it "Reactivate" - confirm against the live UI. -->`）で不一致をフラグ付けします。
 
 ## 手順2：リクエスト用のブランチの作成
@@ -41,9 +45,9 @@ Slack リンクが指定されている場合は、URLから`channel_id`と`mess
 
 **機能タイトル**&#x200B;から派生した分岐`becky-{short-kebab-case-description}`に名前を付けます。最初の単語は`becky`で、このリポジトリの既存の分岐規則（例：`becky-webhook-update`、`becky-storage-beta-sos`）と一致する必要があります。 タイトル全体の言葉ではなく、短い単語を使用します。
 
-作業用ツリーがクリーンでない場合（関係のない作業からの未着手の変更）、停止して、分岐せずにユーザーに伝えます。
+作業用ツリーがクリーンでない場合（関係のない作業からの未着手の変更）、停止して、分岐せずにユーザーに伝えます。 Windowsでは、行で終わる違いにより、ほぼすべてのファイルが`git status`で変更されたように見えます。 ツリーがクリーンでないと判断する前に、`git diff --ignore-cr-at-eol --stat`で実際の変更を確認し、行末のノイズを無関係な作業として扱わないでください。
 
-このスキルは、ブランチを作成してコミットしますが、プッシュしたりプルリクエストを開いたりすることはありません。個別にリクエストしない限り、そのスキルはユーザーに残します。
+このスキルは、プルリクエストをコミット、プッシュ、または開くことはありません。 ユーザーは変更を確認し、それらをすべて自分で行います。
 
 ## 手順3：ドキュメントの更新
 
@@ -55,7 +59,9 @@ Slack リンクが指定されている場合は、URLから`channel_id`と`mess
   - 製品領域のマスターナビゲーションファイル （例：`help/workfront-fusion/TOC.md`） – これは、公開されたナビゲーションツリーを実際に駆動するものです。
   - この種類の記事にもリンクしているコンテンツ内のサブインデックス/ランディングページ（新しいコネクタモジュールページの場合は`apps-and-modules-toc.md`など）。
     両方を明示的にチェックし、新しいエントリが同じリストに配置されていることを確認します。各ファイル内の最も近い兄弟の記事と同じネストレベルで、一方に追加すると他のファイルをカバーすると仮定しないでください。
-* ブランチでドキュメントの変更をコミットしないままにします。 このスキルの一部として`git commit` （または`git add`）を実行しないでください。ユーザーは、変更を確認した後、準備ができたときにコミットします。 ユーザーが明示的にするように求めた場合にのみコミットします。
+* ブランチでドキュメントの変更をコミットしないままにします。 タスクの途中で「完了」を求められた場合でも、`git commit`または`git add`を実行しないでください。ユーザーは変更を確認した後にコミットします。
+* このリポジトリの既存の記事では、CRLF行の末尾を使用しています。 1つを編集する場合は、CRLFを保持します。 `Edit` ツールでCRLF ファイル内の複数行のテキストを一致させることができないため、スクリプトで変更を行い（例：Python、読み書きバイト、`\n`から`\r\n`への変換）、その後`git diff --ignore-cr-at-eol --stat`で意図した行のみが変更されたことを確認します。
+* ユーザーが接続ダイアログなどのUIのスクリーンショットを共有する場合は、それを使用して正確なラベルとフィールドを確認し、開いている`BECKY CHECK ME` フラグを解決します。 それは参考資料だけで、記事には入りません。
 
 ## 手順4:Workfront タスクの作成
 
@@ -92,6 +98,8 @@ Slack リンクが指定されている場合は、URLから`channel_id`と`mess
 1. 代わりに、短い`description`を含むタスクを最初に作成します。機能タイトル、リリース予定日、必要な通知、リクエストの1行の要約、完全なリクエストテキストがタスクの最初のコメントとして投稿されることに注意、およびSlack スレッドリンク。
 1. 次に、`comment-stream_create_comment` （`objectCode` `task`, `objectID`を介して、新しく作成されたタスクに関するコメントとして、完全な口語形式のSlack メッセージテキスト（すべてのテンプレートフィールド、言い換えではありません）を投稿します。このツールには、同等の長さの制限はありません。 `content` （プレーンテキスト）と`contentHTML` （単なる`<p>` タグではなく、見出し/リストで構造化）の両方を含めます。
 
+`DE:Release notes` フィールドのリリースノートの文言：「To {benefit}, we&#39;ve {change}」という形式で、ユーザー特典を使用して説明を開始します。 例えば、「人が会社を離脱したときに統合が壊れるのを防ぐために、私たちは…」を追加しました。
+
 `DE:Release notes` フィールドのリリースノート形式。 常に独自の行で`***FUSION***`から始まり、空白行、タイトルを入力します。これにより、メモが一目でFusionに属していることが示されます（core Workfrontとは異なります）。
 
 ```markdown
@@ -110,7 +118,7 @@ For more information, see [{Article title}](/help/workfront-fusion/{path-to-arti
 
 わかりやすい報告：
 
-* 作成したブランチ（ローカルにコミットされ、プッシュされず、プル要求が開かれていない – ステップ 2に従って）。
+* 作業したブランチ（手順2に従って、プルリクエストとしてコミット、プッシュ、または開いたものはありません）。
 * 変更したドキュメントファイルと追加したドキュメント。
 * 変更された記事がタスクの`Articles to update` フィールドに一覧表示されていることを確認します。
 * タスクの`Documentation Branch` フィールドに入力したブランチ名。
