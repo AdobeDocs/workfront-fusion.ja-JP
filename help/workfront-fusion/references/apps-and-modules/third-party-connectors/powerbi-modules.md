@@ -108,7 +108,7 @@ Microsoft Power BI コネクタでは、次の機能が使用されます。
 
 >[!IMPORTANT]
 >
->この接続タイプは、[ アプリ ](#apps) カテゴリのモジュールを除くすべての[!DNL Power BI] モジュールで使用できます。 Apps モジュールは、サービスプリンシパル認証をサポートしていません。 それらを使用するには、個人アカウントとの接続を作成します。
+>この接続タイプは、[&#x200B; アプリ &#x200B;](#apps) カテゴリのモジュールを除くすべての[!DNL Power BI] モジュールで使用できます。 Apps モジュールは、サービスプリンシパル認証をサポートしていません。 それらを使用するには、個人アカウントとの接続を作成します。
 
 * [サービスプリンシパルを使用してPower BIをWorkfront Fusionに接続するための前提条件](#prerequisites-to-connecting-power-bi-to-workfront-fusion-using-a-service-principal)
 * [Microsoft Entra IDでアプリ登録を作成する](#create-the-app-registration-in-microsoft-entra-id-service-principal)
@@ -131,7 +131,7 @@ Microsoft Power BI コネクタでは、次の機能が使用されます。
 1. アプリに明確で認識可能な名前を付けます。 例：`Workfront Fusion Power BI Integration`
 1. **[!UICONTROL リダイレクト URI]**&#x200B;を空白のままにします。 この接続には、ブラウザーを介してログインするユーザーは含まれません。
 1. Select **[!UICONTROL 登録]**。
-1. 引き続き[ クライアントシークレットの作成](#create-a-client-secret-service-principal)を続行します。
+1. 引き続き[&#x200B; クライアントシークレットの作成](#create-a-client-secret-service-principal)を続行します。
 
 #### クライアントシークレットの作成 {#create-a-client-secret-service-principal}
 
@@ -164,7 +164,7 @@ Microsoft Power BI コネクタでは、次の機能が使用されます。
     </tbody>
    </table>
 
-1. 引き続き[ サービスプリンシパルにPower BI](#give-the-service-principal-access-to-power-bi)へのアクセス権を付与します。
+1. 引き続き[&#x200B; サービスプリンシパルにPower BI](#give-the-service-principal-access-to-power-bi)へのアクセス権を付与します。
 
 #### サービスプリンシパルにPower BIへのアクセス権を付与する
 
@@ -918,7 +918,7 @@ Microsoft Entra IDにアプリを登録すると、そのIDのみが作成され
 
 >[!NOTE]
 >
->Apps モジュールは、サービスプリンシパル接続タイプをサポートしていません。 詳しくは、[ サービスプリンシパルを使用してPower BIをWorkfront Fusionに接続する](#connect-power-bi-to-workfront-fusion-using-a-service-principal)を参照してください。
+>Apps モジュールは、サービスプリンシパル接続タイプをサポートしていません。 詳しくは、[&#x200B; サービスプリンシパルを使用してPower BIをWorkfront Fusionに接続する](#connect-power-bi-to-workfront-fusion-using-a-service-principal)を参照してください。
 
 * [アプリを入手](#get-an-app)
 * [アプリのダッシュボードを取得](#get-an-apps-dashboard)
