@@ -22,7 +22,7 @@ ht-degree: 29%
 
 データ構造は、データ構造ページまたはデータ構造仕様を必要とするモジュールの設定から作成できます。
 
-サポートされているデータ型については、[ データ型](/help/workfront-fusion/references/mapping-panel/data-types/item-data-types.md)記事を参照してください。
+サポートされているデータ型については、[&#x200B; データ型](/help/workfront-fusion/references/mapping-panel/data-types/item-data-types.md)記事を参照してください。
 
 
 ## アクセス要件
@@ -63,7 +63,7 @@ ht-degree: 29%
 1. 左側のパネルで「**[!UICONTROL データ構造]**」をクリックします。
 1. （オプション）データ構造を作成するには、**データ構造を作成**&#x200B;をクリックします。
 
-   データ構造の作成方法については、「データストアの作成と管理」の「[ データ構造の設定](/help/workfront-fusion/create-scenarios/map-data/data-stores.md#set-up-the-data-structure)」を参照してください。
+   データ構造の作成方法については、「データストアの作成と管理」の「[&#x200B; データ構造の設定](/help/workfront-fusion/create-scenarios/map-data/data-stores.md#set-up-the-data-structure)」を参照してください。
 1. （オプション）リスト内のデータ構造を見つけるには、**[!UICONTROL 検索]** フィールドにその名前またはIDを入力します。
 1. （オプション）厳格モードが有効または無効になっている構造のみを表示するには、**厳格**&#x200B;列のヘッダーにあるドロップダウンをクリックしてリストをフィルタリングし、フィルタリングする厳格なステータスを選択します。
 1. （オプション）構造のフィールドとネストされたコンテンツを表示するには、その構造の「**[!UICONTROL 構造を表示]**」をクリックします。
@@ -89,6 +89,6 @@ ht-degree: 29%
 
 必ずしもデータ構造を構築する必要はありません。 Workfront Fusionは、既存のデータからデータ構造を生成できます。 データサンプルを指定すると、ジェネレーターはそのデータサンプルに基づいてデータ構造を自動的に作成します。 必要に応じて、作成したデータ構造を手動で変更できます。
 
-データ構造を生成するには、「[ データ ストアでデータ構造を設定する](/help/workfront-fusion/create-scenarios/map-data/data-stores.md#set-up-the-data-structure)」を参照してください。
+データ構造を生成するには、「[&#x200B; データ ストアでデータ構造を設定する](/help/workfront-fusion/create-scenarios/map-data/data-stores.md#set-up-the-data-structure)」を参照してください。
 
-![ データ構造ジェネレーター](assets/data-structure-generator-350x341.jpg)
+![&#x200B; データ構造ジェネレーター](assets/data-structure-generator-350x341.jpg)
