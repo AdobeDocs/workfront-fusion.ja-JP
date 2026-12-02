@@ -9,10 +9,10 @@ product_v2:
 feature_v2:
   - id: c3a155b4-a54b-4a82-a3d2-c8f0f971673e
     internal-label: Workfront Fusion
-source-git-commit: 06b6c3b3a37d2b66eae61951ffc0aaf558d1b180
+source-git-commit: 402f620bfda24f5fbda4d53a4e00e9d3cc3d2d70
 workflow-type: tm+mt
-source-wordcount: '1806'
-ht-degree: 20%
+source-wordcount: '1843'
+ht-degree: 19%
 ---
 # Workfront Fusion モジュール
 
@@ -62,7 +62,7 @@ Workfront Fusion コネクタを使用すると、シナリオ内から独自の
     <tbody> 
      <tr> 
       <td role="rowheader">[!UICONTROL Connection type]</td> 
-      <td>作成する接続のタイプを選択します。</td> 
+      <td>Selectは、どのようなタイプのつながりを構築するのかを決定します。</td> 
      </tr> 
      <tr> 
       <td role="rowheader">[!UICONTROL Connection name]</td> 
@@ -82,7 +82,7 @@ Workfront Fusion コネクタを使用すると、シナリオ内から独自の
      </tr> 
      <tr> 
       <td role="rowheader">[!UICONTROL Region]</td> 
-      <td>この接続のFusion領域を選択します。</td> 
+      <td>この接続のFusion リージョンはSelectです。</td> 
      </tr> 
     </tbody> 
    </table>
@@ -120,11 +120,11 @@ Workfront Fusion モジュールを設定すると、Workfront Fusionに以下�
   </tr> 
   <tr> 
    <td role="rowheader">監視</td> 
-   <td>モジュールで監視する変更のタイプを選択します。</td> 
+   <td><p>Select モジュールで監視する変化のタイプ：</p><ul><li><b>新しいレコードのみ</b>: レコードの作成時にシナリオを開始します。</li><li><b>更新されたレコードのみ</b>：既存のレコードが更新されたときにシナリオを開始します。</li><li><b>新規および更新されたレコード </b>: レコードが作成または更新されたときにシナリオを開始します。</li></ul></td> 
   </tr> 
   <tr> 
    <td role="rowheader">レコードタイプ</td> 
-   <td>監視するレコードタイプを選択します：<b> シナリオ </b>または<b>実行</b>。</td> 
+   <td>監視するレコードタイプはSelectです：<b> シナリオ </b>または<b>実行</b>。</td> 
   </tr> 
   <tr> 
    <td role="rowheader">シナリオ ID</td> 
@@ -168,7 +168,7 @@ Workfront Fusion モジュールを設定すると、Workfront Fusionに以下�
   </tr> 
   <tr> 
    <td role="rowheader">レコードタイプ</td> 
-   <td> 複製するレコードタイプを選択します。 </td> 
+   <td> Selectは、複製するレコードタイプです。 </td> 
   </tr> 
   <tr> 
    <td role="rowheader">シナリオ ID / フック ID / データ構造ID</td> 
@@ -245,11 +245,11 @@ Workfront Fusion モジュールを設定すると、Workfront Fusionに以下�
   </tr> 
   <tr> 
    <td role="rowheader">レコードタイプ</td> 
-   <td>リストを返すレコードのタイプを選択します。</td> 
+   <td>Select リストを返すレコードのタイプ。</td> 
   </tr> 
   <tr> 
    <td role="rowheader">フィールド</td> 
-   <td>結果に含めるフィールドを選択します。</td> 
+   <td>結果に含めるフィールドをSelectします。</td> 
   </tr> 
   <tr> 
    <td role="rowheader">プロパティ</td> 
@@ -265,11 +265,11 @@ Workfront Fusion モジュールを設定すると、Workfront Fusionに以下�
   </tr> 
   <tr> 
    <td role="rowheader">次で注文</td> 
-   <td>結果を並べ替えるフィールドを選択します。</td> 
+   <td>検索結果を並べ替えるフィールドをSelectします。</td> 
   </tr> 
   <tr> 
    <td role="rowheader">方向</td> 
-   <td>結果を昇順と降順のどちらで注文するかを選択します。</td> 
+   <td>Selectでは、結果を昇順と降順のどちらで表示するかを指定できます。</td> 
   </tr> 
  </tbody> 
 </table>
@@ -343,7 +343,7 @@ Workfront Fusion モジュールを設定すると、Workfront Fusionに以下�
   </tr> 
   <tr> 
    <td role="rowheader">ファイルタイプ</td> 
-   <td>ログを書き出すファイル形式を選択します。</td> 
+   <td>ログを書き出すファイル形式をSelectします。</td> 
   </tr> 
   <tr> 
    <td role="rowheader">プロパティ</td> 
@@ -359,11 +359,11 @@ Workfront Fusion モジュールを設定すると、Workfront Fusionに以下�
   </tr> 
   <tr> 
    <td role="rowheader">次で注文</td> 
-   <td>結果を並べ替えるフィールドを選択します。</td> 
+   <td>検索結果を並べ替えるフィールドをSelectします。</td> 
   </tr> 
   <tr> 
    <td role="rowheader">方向</td> 
-   <td>結果を昇順と降順のどちらで注文するかを選択します。</td> 
+   <td>Selectでは、結果を昇順と降順のどちらで表示するかを指定できます。</td> 
   </tr> 
  </tbody> 
 </table>
@@ -425,7 +425,7 @@ Workfront Fusion モジュールを設定すると、Workfront Fusionに以下�
    <td> <p>Workfront FusionをWorkfront Fusionに接続する方法については、この記事の「<a href="#connect-workfront-fusion-to-workfront-fusion" class="MCXref xref">Workfront FusionをWorkfront Fusionに接続</a>」を参照してください。</p> </td> 
   <tr> 
    <td role="rowheader">レコードタイプ</td> 
-   <td> 依存関係を取得するレコードタイプを選択します。 </td> 
+   <td> Select依存関係を取得するレコードのタイプ。 </td> 
   </tr> 
   <tr> 
    <td role="rowheader">シナリオ ID / フック ID</td> 
@@ -449,11 +449,11 @@ Workfront Fusion モジュールを設定すると、Workfront Fusionに以下�
   </tr> 
   <tr> 
    <td role="rowheader">レコードタイプ</td> 
-   <td>扶養家族を確認するレコードタイプを選択します。</td> 
+   <td>Selectは、依存関係を確認するレコードのタイプです。</td> 
   </tr> 
   <tr> 
    <td role="rowheader">種類</td> 
-   <td>確認する依存関係の種類を選択します。</td> 
+   <td>Selectを確認する依存関係の種類。</td> 
   </tr> 
   <tr> 
    <td role="rowheader">ID</td> 
@@ -492,11 +492,11 @@ Workfront Fusion モジュールを設定すると、Workfront Fusionに以下�
   </tr> 
   <tr> 
    <td role="rowheader">次で注文</td> 
-   <td>結果を並べ替えるフィールドを選択します。</td> 
+   <td>検索結果を並べ替えるフィールドをSelectします。</td> 
   </tr> 
   <tr> 
    <td role="rowheader">方向</td> 
-   <td>結果を昇順と降順のどちらで注文するかを選択します。</td> 
+   <td>Selectでは、結果を昇順と降順のどちらで表示するかを指定できます。</td> 
   </tr> 
  </tbody> 
 </table>
