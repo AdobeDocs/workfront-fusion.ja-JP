@@ -16,10 +16,10 @@ topic_v2:
     internal-label: Metadata
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 01689332f97c15b317e686d11a27cb4dc7e2e8bd
+source-git-commit: e1f947788b59c7bc668bb5f751b8726ed2fd3177
 workflow-type: tm+mt
-source-wordcount: '2614'
-ht-degree: 94%
+source-wordcount: '3277'
+ht-degree: 77%
 ---
 # [!DNL Power BI] モジュール
 
@@ -90,6 +90,122 @@ Microsoft Power BI コネクタでは、次の機能が使用されます。
   </tr>
  </tbody> 
  </table>
+
+## [!DNL Power BI] を Workfront Fusion に接続 {#connect-power-bi-to-workfront-fusion}
+
+* [個人アカウントを使用してPower BIをWorkfront Fusionに接続する](#connect-power-bi-to-workfront-fusion-using-a-personal-account)
+* [サービスプリンシパルを使用してPower BIをWorkfront Fusionに接続する](#connect-power-bi-to-workfront-fusion-using-a-service-principal)
+
+### 個人アカウントを使用してPower BIをWorkfront Fusionに接続する
+
+[!DNL Power BI] アカウントを個人アカウントでWorkfront Fusionに接続する方法については、[Adobe Workfront Fusionへの接続の作成 – 基本的な手順](/help/workfront-fusion/create-scenarios/connect-to-apps/connect-to-fusion-general.md)を参照してください。
+
+### サービスプリンシパルを使用してPower BIをWorkfront Fusionに接続する
+
+個人アカウントの代わりにサービスプリンシパル（アプリケーション API接続）を使用する接続を作成できます。 これは、接続を特定のユーザーではなく、アプリケーションまたはサービス IDとして実行する場合に便利です。 これは、例えば、その人が会社を辞めたり、パスワードを変更したりしても、統合が壊れないことで役立つ可能性があります。
+
++++ サービスプリンシパルを使用してPower BIをAdobe Workfront Fusionに接続する手順を表示するには、を展開します。
+
+>[!IMPORTANT]
+>
+>この接続タイプは、[&#x200B; アプリ &#x200B;](#apps) カテゴリのモジュールを除くすべての[!DNL Power BI] モジュールで使用できます。 Apps モジュールは、サービスプリンシパル認証をサポートしていません。 それらを使用するには、個人アカウントとの接続を作成します。
+
+* [サービスプリンシパルを使用してPower BIをWorkfront Fusionに接続するための前提条件](#prerequisites-to-connecting-power-bi-to-workfront-fusion-using-a-service-principal)
+* [Microsoft Entra IDでアプリ登録を作成する](#create-the-app-registration-in-microsoft-entra-id-service-principal)
+* [クライアントシークレットの作成](#create-a-client-secret-service-principal)
+* [接続の詳細を収集](#collect-your-connection-details-service-principal)
+* [サービスプリンシパルにPower BIへのアクセス権を付与する](#give-the-service-principal-access-to-power-bi)
+* [接続の作成](#create-the-connection-service-principal)
+
+#### サービスプリンシパルを使用してPower BIをWorkfront Fusionに接続するための前提条件
+
+この接続を作成するには、次のものが必要です。
+
+* **グローバル管理者**&#x200B;または&#x200B;**アプリケーション管理者**&#x200B;がMicrosoft Entra IDでアクセスし、アプリを登録します。 このアクセス権をお持ちでない場合は、IT チームまたはID チームの誰かにその手順を完了するように依頼してください。
+* Power BIへの管理者アクセス権を付与し、サービスプリンシパルにPower BI コンテンツへのアクセス権を付与します。 これは、多くの場合、Microsoft Entra IDを管理する人とは異なる人物です。
+
+#### Microsoft Entra ID （サービスプリンシパル）でのアプリ登録の作成 {#create-the-app-registration-in-microsoft-entra-id-service-principal}
+
+1. [!DNL Microsoft Entra]管理センターにログインします。
+1. **[!UICONTROL アプリ登録]** > **[!UICONTROL 新規登録]**&#x200B;に移動します。
+1. アプリに明確で認識可能な名前を付けます。 例：`Workfront Fusion Power BI Integration`
+1. **[!UICONTROL リダイレクト URI]**&#x200B;を空白のままにします。 この接続には、ブラウザーを介してログインするユーザーは含まれません。
+1. Select **[!UICONTROL 登録]**。
+1. 引き続き[&#x200B; クライアントシークレットの作成](#create-a-client-secret-service-principal)を続行します。
+
+#### クライアントシークレットの作成 {#create-a-client-secret-service-principal}
+
+1. 新しいアプリの登録で、**[!UICONTROL 証明書とシークレット]**&#x200B;に移動します。
+1. Select **[!UICONTROL 新しいクライアントシークレット]**&#x200B;を作成し、説明を追加して、有効期限を選択します。
+1. Select **[!UICONTROL 追加]**。
+1. 秘密鍵の&#x200B;**[!UICONTROL 値]**&#x200B;をすぐにコピーします。 1回だけ表示されます。 コピーする前に移動する場合は、新しいコピーを作成する必要があります。
+1. 引き続き[接続の詳細を収集](#collect-your-connection-details-service-principal)してください。
+
+#### 接続の詳細を収集する（サービスプリンシパル） {#collect-your-connection-details-service-principal}
+
+1. アプリ登録の&#x200B;**[!UICONTROL 概要]** ページから、次の値に注意してください。 モジュールで接続を作成する際に、これらの項目を入力します。
+
+   <table style="table-layout:auto">
+    <col>
+    <col>
+    <tbody>
+     <tr>
+      <td role="rowheader">[!UICONTROL テナント ID]</td>
+      <td>概要ページで、<b> ディレクトリ （テナント） ID</b>というラベルが付いています。</td>
+     </tr>
+     <tr>
+      <td role="rowheader">[!UICONTROL Client ID]</td>
+      <td>概要ページに「<b> アプリケーション （クライアント） ID</b>」というラベルが付いています。</td>
+     </tr>
+     <tr>
+      <td role="rowheader">[!UICONTROL Client Secret]</td>
+      <td><a href="#create-a-client-secret-service-principal" class="MCXref xref">でコピーした値は、クライアントシークレットを作成</a>します。</td>
+     </tr>
+    </tbody>
+   </table>
+
+1. 引き続き[&#x200B; サービスプリンシパルにPower BI](#give-the-service-principal-access-to-power-bi)へのアクセス権を付与します。
+
+#### サービスプリンシパルにPower BIへのアクセス権を付与する
+
+Microsoft Entra IDにアプリを登録すると、そのIDのみが作成されます。 アプリに[!DNL Power BI] データへのアクセス権はまだ付与されていません。 そのアクセス権を[!DNL Power BI]で付与します。
+
+手順については、Power BIのドキュメントを参照してください。
+
+#### 接続の作成 {#create-the-connection-service-principal}
+
+1. [!DNL Power BI] モジュールで、[!UICONTROL 接続] フィールドの横にある&#x200B;**[!UICONTROL 追加]**&#x200B;をクリックして、**[!UICONTROL 接続を作成]** ボックスを開きます。
+1. [!UICONTROL Connection type] フィールドで、**[!UICONTROL Microsoft Power BI （Application API）]**&#x200B;を選択します。
+1. 次のフィールドに入力します。
+
+   <table style="table-layout:auto">
+    <col>
+    <col>
+    <tbody>
+     <tr>
+      <td role="rowheader">[!UICONTROL Connection name]</td>
+      <td>作成する接続の名前を入力します。</td>
+     </tr>
+     <tr>
+      <td role="rowheader">[!UICONTROL テナント ID]</td>
+      <td>アプリ登録の概要ページから<b> ディレクトリ（テナント） ID</b>を入力します。</td>
+     </tr>
+     <tr>
+      <td role="rowheader">[!UICONTROL Client ID]</td>
+      <td>アプリ登録の概要ページから<b> アプリケーション （クライアント） ID</b>を入力します。</td>
+     </tr>
+     <tr>
+      <td role="rowheader">[!UICONTROL Client Secret]</td>
+      <td><a href="#create-a-client-secret-service-principal" class="MCXref xref"> クライアントシークレットの作成</a>でコピーしたクライアントシークレット値を入力します。</td>
+     </tr>
+    </tbody>
+   </table>
+
+1. 「**[!UICONTROL 続行]**」をクリックして接続を保存し、モジュールに戻ります。
+
+   すべてが正しく設定されていれば、接続は正常に検証されます。
+
++++
 
 ## [!DNL Power BI] モジュールとそのフィールド
 
@@ -421,7 +537,7 @@ Microsoft Power BI コネクタでは、次の機能が使用されます。
     </tr>
     <tr>
       <td role="rowheader">[!UICONTROL Enter a table]</td>
-      <td>オプションを選択またはマッピングして、調整するテーブルを含むデータセットを選択します。</td>
+      <td>Selectまたはマッピングを使用して、調整するテーブルを含むデータセットを選択します。</td>
     </tr>
     <tr>
       <td role="rowheader">[!UICONTROL Dataset ID]</td>
@@ -799,6 +915,10 @@ Microsoft Power BI コネクタでは、次の機能が使用されます。
 </table>
 
 ### アプリ
+
+>[!NOTE]
+>
+>Apps モジュールは、サービスプリンシパル接続タイプをサポートしていません。 詳しくは、[&#x200B; サービスプリンシパルを使用してPower BIをWorkfront Fusionに接続する](#connect-power-bi-to-workfront-fusion-using-a-service-principal)を参照してください。
 
 * [アプリを入手](#get-an-app)
 * [アプリのダッシュボードを取得](#get-an-apps-dashboard)
