@@ -17,9 +17,9 @@ feature_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 01689332f97c15b317e686d11a27cb4dc7e2e8bd
+source-git-commit: 725330f56308ddaff6f7f7587b318f72a9ae1a20
 workflow-type: tm+mt
-source-wordcount: '1227'
+source-wordcount: '1228'
 ht-degree: 35%
 ---
 # エラータイプ
@@ -71,7 +71,7 @@ Adobe Workfront Fusionでは、いくつかの基本的なエラータイプが�
     不完全な実行について詳しくは、[不完全な実行の表示と解決](/help/workfront-fusion/manage-scenarios/view-and-resolve-incomplete-executions.md)を参照してください。
   * このオプションが無効になっている場合、シナリオの実行はエラーで終了し、ロールバックフェーズに移ります。 その後、Workfront Fusionは、時間の間隔を増やしながらシナリオを繰り返し実行しようとします。 すべての試行が失敗した場合、Workfront Fusionはシナリオを無効にします。
 
-  不完全な実行の保存を許可する設定について詳しくは、「シナリオ設定の構成」の「[不完全な実行の保存を許可する](/help/workfront-fusion/create-scenarios/config-scenarios-settings/configure-scenario-settings.md#allow-storing-incomplete-executions)」を参照してください。
+  不完全な実行の保存を許可する設定について詳しくは、「シナリオ設定の設定」の「[不完全な実行の保存を許可する](/help/workfront-fusion/create-scenarios/config-scenarios-settings/configure-scenario-settings.md#allow-storing-of-incomplete-executions)」を参照してください。
 
 ### 時間間隔の増加
 
