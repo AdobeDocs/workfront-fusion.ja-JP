@@ -11,9 +11,9 @@ product_v2:
 feature_v2:
   - id: c3a155b4-a54b-4a82-a3d2-c8f0f971673e
     internal-label: Workfront Fusion
-source-git-commit: 850372a59529141a31a1a55035c55a3e506e69fb
+source-git-commit: 725330f56308ddaff6f7f7587b318f72a9ae1a20
 workflow-type: tm+mt
-source-wordcount: '516'
+source-wordcount: '517'
 ht-degree: 67%
 ---
 # Break ディレクティブによって処理されたエラーの解決
@@ -58,16 +58,16 @@ Break ディレクティブによってエラーが処理されると、不完�
 シナリオを再実行することで、未完了の実行を自動的に処理するようにシナリオを設定することもできます。 未完了の実行を処理するようにモジュールを設定するには、次の手順に従います。
 
 1. 左側のパネルの「**[!UICONTROL シナリオ]**」タブをクリックします。
-1. 回避策を追加するシナリオを選択します。
+1. 回避策を追加するシナリオをSelectします。
 1. シナリオの任意の場所をクリックして、シナリオエディターに入ります。
-1. **フローコントロール** アイコン ![&#x200B; フローコントロール &#x200B;](assets/flow-control-icon.png)をクリックし、**ブレーク**&#x200B;を選択します。
+1. **フローコントロール** アイコン ![ フローコントロール ](assets/flow-control-icon.png)をクリックし、**ブレーク**&#x200B;を選択します。
 1. Break モジュール内で、[!UICONTROL **自動的に実行を完了する**]&#x200B;オプションを有効にします。
 1. **試行回数**&#x200B;フィールドに、モジュールが実行を再試行する最大回数を入力またはマッピングします
 
    この数は 1 ～ 100 の範囲で指定する必要があります。
 1. **試行間隔**&#x200B;フィールドに、各再試行の間隔の分数を入力またはマッピングします。
 
-このオプションを有効にすると、エラーが発生した場合、試行間隔フィールドで指定された時間後に未完了の実行が取得され、元の入力データで実行されます。 この処理は、エラーなしでモジュールの実行が完了するか、指定された試行回数に達するまで繰り返されます。
+このオプションを有効にすると、エラーが発生した場合、]試行間隔[!UICONTROL フィールドで指定された時間後に未完了の実行が取得され、元の入力データで実行されます。 この処理は、エラーなしでモジュールの実行が完了するか、指定された試行回数に達するまで繰り返されます。
 
 >[!NOTE]
 >
@@ -82,4 +82,4 @@ Break ディレクティブによってエラーが処理されると、不完�
 
 ## リソース
 
-詳しくは、「シナリオ設定の構成」の「[不完全な実行の保存を許可する](/help/workfront-fusion/create-scenarios/config-scenarios-settings/configure-scenario-settings.md#allow-storing-incomplete-executions)」を参照してください。
+詳しくは、「シナリオ設定の構成」の「[不完全な実行の保存を許可する](/help/workfront-fusion/create-scenarios/config-scenarios-settings/configure-scenario-settings.md#allow-storing-of-incomplete-executions)」を参照してください。
