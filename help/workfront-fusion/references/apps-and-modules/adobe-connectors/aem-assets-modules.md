@@ -23,10 +23,10 @@ topic_v2:
     internal-label: Metadata
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 01689332f97c15b317e686d11a27cb4dc7e2e8bd
+source-git-commit: 21dd35cc2e766e508763ad8cc784803d9b6a4f8f
 workflow-type: tm+mt
-source-wordcount: '3825'
-ht-degree: 99%
+source-wordcount: '4406'
+ht-degree: 87%
 ---
 # Adobe Experience Manager Assets モジュール
 
@@ -111,15 +111,21 @@ Adobe Experience Manager Assets モジュールの接続を作成するには：
 
      この設定には、Adobe Admin Console からの情報が必要です。
 
-   * **AEM Assets Basic（Adobe Managed Services）**
+   * **AEM Assets Basic**
 
-     この設定には、ユーザー名とパスワードが必要です。
+     この設定はAdobe Managed Services用で、ユーザー名とパスワードが必要です。
+
+   * **AEM Assets Server-to-Server**
+
+     この設定には、AEM Developer ConsoleのOAuth サーバー間の資格情報が必要です。
 
 3. 作成する接続のタイプのフィールドに入力します。
 
    AEM Assets as a Cloud Service について詳しくは、[AEM Assets as a Cloud Service の接続の設定](#configure-the-connection-for-aem-assets-as-a-cloud-service)を参照してください。
 
-   AEM Assets Basic（Adobe Managed Services）について詳しくは、[AEM Assets Basic の接続の設定](#configure-the-connection-for-aemassets-basic-adobe-managed-services)を参照してください。
+   AEM Assets Basicについては、[AEM Assets Basicへの接続の設定](#configure-the-connection-for-aemassets-basic-adobe-managed-services)を参照してください。
+
+   AEM Assets Server-to-Serverについては、[AEM Assets Server-to-Server](#configure-the-connection-for-aem-assets-server-to-server)への接続の設定を参照してください。
 
 4. 「**続行**」をクリックして接続を保存し、モジュールに戻ります。
 
@@ -187,6 +193,10 @@ Adobe Experience Manager Assets モジュールの接続を作成するには：
                   <td role="rowheader">認証 URL</td>
                   <td>このアカウントの認証 URL を入力します。</td>
               </tr>
+              <tr>
+                  <td role="rowheader">信頼できるCA証明書（PEM）</td>
+                  <td>オプション。 「<b>詳細設定を表示</b>」をクリックして、このフィールドを表示します。 Adobe Experience Manager サーバーでプライベート認証局の証明書または自己署名証明書を使用する場合に使用します。 手順については、<a href="#trusted-ca-certificate-pem">信頼済みCA証明書（PEM） </a>を参照してください。</td>
+              </tr>
           </tbody>
       </table>
 
@@ -215,8 +225,101 @@ Adobe Experience Manager Assets モジュールの接続を作成するには：
                 <td role="rowheader">パスワード</td>
                 <td>この接続で使用する AEM Assets アカウントのパスワードを入力します。</td>
             </tr>
+            <tr>
+                <td role="rowheader">信頼できるCA証明書（PEM）</td>
+                <td>オプション。 「<b>詳細設定を表示</b>」をクリックして、このフィールドを表示します。 Adobe Experience Manager サーバーでプライベート認証局の証明書または自己署名証明書を使用する場合に使用します。 手順については、<a href="#trusted-ca-certificate-pem">信頼済みCA証明書（PEM） </a>を参照してください。</td>
+            </tr>
         </tbody>
     </table>
+
+### AEM Assets サーバー間の接続の設定 {#configure-the-connection-for-aem-assets-server-to-server}
+
+サーバー間接続は、次のモジュールで使用できます。
+
+* アップロードの完了
+* フォルダーまたはアセットのコピー
+* レコードの作成
+* フォルダー、アセットまたはレンディションの削除
+* フォルダー一覧の取得
+* 事前署名済みストレージの取得
+* アップロードの開始
+* フォルダーまたはアセットの移動
+* レコードの更新
+* アセットのアップロード
+
+>[!NOTE]
+>
+>モジュールでサーバー間接続を選択しても、AEMの権限は付与されません。 テクニカルアカウントは、関連する環境、フォルダー、操作に引き続きアクセスする必要があります。
+
+<table style="table-layout:auto"> 
+        <col/>
+        <col/>
+        <tbody>
+            <tr>
+                <td role="rowheader">接続名</td>
+                <td>この接続の名前を入力します。</td>
+            </tr>
+            <tr>
+                <td role="rowheader">末尾のスラッシュのないインスタンス URL</td>
+                <td>Adobe Experience Manager インスタンスの URL を入力します。 URL の末尾にスラッシュ <code>/</code> を含めないでください。</td>
+            </tr>
+            <tr>
+                <td role="rowheader">アカウントの詳細入力オプション</td>
+                <td>
+                    <p>Selectで資格情報を提供する方法：</p>
+                    <ul>
+                        <li><p><b>JSON</b>を指定します。資格情報をJSONとして貼り付けます。</p></li>
+                        <li><p><b>手動で入力</b>：各値を独自のフィールドに入力します。</p></li>
+                    </ul>
+                    <p>手動で設定した既存の接続は引き続き機能します。</p>
+                </td>
+            </tr>
+            <tr>
+                <td role="rowheader">JSON 形式のテクニカルアカウント詳細</td>
+                <td>
+                    <p>JSONを提供する場合は、クライアントシークレットの作成時にAEM Developer ConsoleからダウンロードしたOAuth サーバー間の資格情報を貼り付けます。 Workfront Fusionは、生のJSON、つまり<code>integration</code> オブジェクトにラップされたJSONを受け入れます。</p>
+                    <p>JSONには、次の内容を含める必要があります。</p>
+                    <ul>
+                        <li><p>IMS エンドポイントホスト名</p></li>
+                        <li><p>OAuth スコープ</p></li>
+                        <li><p>テクニカルアカウントクライアント ID</p></li>
+                        <li><p>クライアントの秘密値。 秘密鍵のIDではなく、値を使用します。</p></li>
+                    </ul>
+                </td>
+            </tr>
+            <tr>
+                <td role="rowheader">クライアント ID</td>
+                <td>手動で詳細を入力する場合は、AEM Developer Consoleからテクニカルアカウントクライアント IDを入力します。</td>
+            </tr>
+            <tr>
+                <td role="rowheader">クライアントシークレット</td>
+                <td>詳細を手動で入力する場合は、AEM Developer Consoleからクライアントシークレット値を入力します。 秘密鍵のIDではなく、値を入力します。</td>
+            </tr>
+            <tr>
+                <td role="rowheader">スコープ</td>
+                <td>詳細を手動で入力する場合は、接続のOAuth スコープを入力します。</td>
+            </tr>
+            <tr>
+                <td role="rowheader">信頼できるCA証明書（PEM）</td>
+                <td>オプション。 「<b>詳細設定を表示</b>」をクリックして、このフィールドを表示します。 Adobe Experience Manager サーバーでプライベート認証局の証明書または自己署名証明書を使用する場合に使用します。 手順については、<a href="#trusted-ca-certificate-pem">信頼済みCA証明書（PEM） </a>を参照してください。</td>
+            </tr>
+        </tbody>
+    </table>
+
+### 信頼できるCA証明書（PEM） {#trusted-ca-certificate-pem}
+
+AEM Assets as a Cloud Service、AEM Assets Basic、およびAEM Assets Server-to-Server接続には、それぞれオプションの高度フィールド **信頼済みCA証明書（PEM）**&#x200B;があります。 これにより、プライベート認証局または自己署名のAEM サーバー証明書を信頼できます。 これは主に、オンプレミスのAdobe Experience Manager サーバーを使用する場合に便利です。
+
+このフィールドを使用するには：
+
+* `BEGIN CERTIFICATE`行と`END CERTIFICATE`行を含む完全なパブリック PEM証明書を貼り付けます。
+* ルート CAや中間CAなど、複数の証明書を信頼するには、それらを同じフィールドに貼り付けます。
+* 秘密鍵を絶対に提供しない。
+* サーバーが通常は公開されている証明書を使用している場合は、フィールドを空のままにします。
+
+>[!NOTE]
+>
+>証明書の検証は引き続き有効です。 サーバー証明書は有効で、有効期限がなく、インスタンス URLのホスト名と一致している必要があります。 証明書を提供しても、ネットワーク許可リストに加える、認証、またはAEM権限は無視されません。
 
 
 ## Adobe Experience Manager Assets モジュールとそのフィールド
