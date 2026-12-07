@@ -37,6 +37,6 @@ Workfront Fusion での最近のバグ修正のリストについては、[Workf
 
 現在作業中：
 
-* 今後の Workfront Fusion の認証では、Adobe Identity Management System（IMS）の使用をさらに進めます。
+* 今後の Workfront Fusion の認証では、Adobe ID 管理システム（IMS）の使用をさらに進めます。
 * Workfront Fusion での未使用の web フックの扱い方を変更し、Fusion の拡張に伴うパフォーマンスへの影響を防ぎます。
 * その他のインフラストラクチャの機能強化。
