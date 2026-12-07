@@ -13,14 +13,16 @@ product_v2:
 feature_v2:
   - id: c3a155b4-a54b-4a82-a3d2-c8f0f971673e
     internal-label: Workfront Fusion
-source-git-commit: 01689332f97c15b317e686d11a27cb4dc7e2e8bd
+source-git-commit: e6c44343cd4939fde7be15aad396391a8667a426
 workflow-type: tm+mt
-source-wordcount: '575'
-ht-degree: 97%
+source-wordcount: '599'
+ht-degree: 93%
 ---
 # シナリオのスケジュール
 
 デフォルトでは、シナリオは 15 分ごとに実行されます。 アクティブ化されたシナリオを実行するタイミングと頻度を定義することで、これを変更できます。 Fusion シナリオは、5 分ごとに実行するようにスケジュールできます。
+
+シナリオのスケジュールされた実行が重複することはありません。 詳細については、「[ スケジュール済み実行](/help/workfront-fusion/create-scenarios/plan-a-scenario/speed-up-scenarios.md#scheduled-runs)」および「[ スケジュールに対するバッチ ](/help/workfront-fusion/create-scenarios/plan-a-scenario/speed-up-scenarios.md#batch-on-a-schedule)」を参照してください。シナリオの高速化の記事を参照してください。
 
 ## アクセス要件
 
@@ -54,7 +56,7 @@ ht-degree: 97%
 ## シナリオのスケジュール
 
 1. 左側のパネルで「**シナリオ**」タブをクリックします。
-1. スケジュールするシナリオを選択します。
+1. スケジュールするシナリオをSelectします。
 1. シナリオの詳細ページの右上隅で、**[!UICONTROL オプション]**／**[!UICONTROL スケジュール]**&#x200B;をクリックします。
 
    または

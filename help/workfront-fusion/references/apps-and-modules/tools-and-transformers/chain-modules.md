@@ -11,9 +11,9 @@ product_v2:
 feature_v2:
   - id: c3a155b4-a54b-4a82-a3d2-c8f0f971673e
     internal-label: Workfront Fusion
-source-git-commit: 01689332f97c15b317e686d11a27cb4dc7e2e8bd
+source-git-commit: e6c44343cd4939fde7be15aad396391a8667a426
 workflow-type: tm+mt
-source-wordcount: '913'
+source-wordcount: '930'
 ht-degree: 10%
 ---
 # チェーンモジュール
@@ -34,7 +34,7 @@ ht-degree: 10%
 
 >[!NOTE]
 >
->これらのモジュールを手動で設定する代わりに、シナリオ内の既存のモジュールを選択し、新しい子シナリオに移動できます。 手順については、[&#x200B; モジュールをチェーンに移動](/help/workfront-fusion/manage-scenarios/move-modules-to-a-chain.md)するを参照してください。
+>これらのモジュールを手動で設定する代わりに、シナリオ内の既存のモジュールを選択し、新しい子シナリオに移動できます。 手順については、[ モジュールをチェーンに移動](/help/workfront-fusion/manage-scenarios/move-modules-to-a-chain.md)するを参照してください。
 
 
 ## アクセス要件
@@ -84,7 +84,7 @@ ht-degree: 10%
 
    シナリオの入力データとして使用する新しいデータ構造を作成するには、「データ構造」フィールドの横にある「**追加**」をクリックし、データ構造を作成します。
 
-   データ構造の作成手順については、[&#x200B; データ構造](/help/workfront-fusion/references/mapping-panel/data-types/data-structures.md)を参照してください。
+   データ構造の作成手順については、[ データ構造](/help/workfront-fusion/references/mapping-panel/data-types/data-structures.md)を参照してください。
 
 1. 「**OK**」をクリックして、モジュールを保存します。
 
@@ -98,11 +98,11 @@ ht-degree: 10%
 >
 > 実稼動シナリオでこのモジュールを設定する前に、次の点を確認してください。
 >
-> * **火災と忘れが無効になっている場合、このシナリオでトリガーの最後のコミット（CTL）**&#x200B;を有効にしないでください。 CTLは、子レスポンスの待機中を一時停止し、制限のない再試行ループを作成すると、シナリオを再試行します。
+> * **FireとForgetが無効になっている場合、このシナリオで前回**&#x200B;のコミットトリガーを有効にしないでください。 トリガーの最後にコミットを実行すると、子レスポンスの待機中が一時停止し、制限のない再試行ループが生じる場合にシナリオが再試行されます。
 > * **このモジュールをイテレーター内に配置する場合は注意してください。** 大きなイテレーターの各項目に対して子シナリオをディスパッチすると、プラットフォームの負荷が大幅に増大します。 子シナリオのロジックをインライン化するか、イテレーター外で共有ルックアップを事前に計算することを検討してください。
 > * **失火と忘れ**&#x200B;は、親が子の実行または成功を確認できないことを意味します。 子の障害が個別に監視されている場合にのみ使用します。
 >
-> 完全な設計ガイダンスについては、[複数のシナリオを一緒にチェーン &#x200B;](https://experienceleague.adobe.com/ja/docs/workfront-fusion/using/create-scenarios/plan-a-scenario/chain-scenarios)するを参照してください。
+> 完全な設計ガイダンスについては、[複数のシナリオを一緒にチェーン ](https://experienceleague.adobe.com/en/docs/workfront-fusion/using/create-scenarios/plan-a-scenario/chain-scenarios)するを参照してください。
 
 >[!NOTE]
 >
@@ -122,6 +122,8 @@ ht-degree: 10%
 
 1. 子シナリオに渡す情報を子シナリオモジュールに入力またはマッピングします。
 1. （条件付き）子シナリオからの応答を待たずに親シナリオの実行を続行する場合は、**火と忘れ** オプションを有効にします。
+
+   詳しくは、「[ チェーン：待機または発砲を忘れる](/help/workfront-fusion/create-scenarios/plan-a-scenario/speed-up-scenarios.md#chain-wait-or-fire-and-forget)」を参照してください。シナリオの高速化の記事を参照してください。
 1. 「**OK**」をクリックして、モジュールを保存します。
 
 >[!NOTE]
@@ -146,6 +148,6 @@ ht-degree: 10%
 
    データの新しいデータ構造を作成するには、「データ構造」フィールドの横にある「**追加**」をクリックし、データ構造を作成します。
 
-   データ構造の作成手順については、[&#x200B; データ構造](/help/workfront-fusion/references/mapping-panel/data-types/data-structures.md)を参照してください。
+   データ構造の作成手順については、[ データ構造](/help/workfront-fusion/references/mapping-panel/data-types/data-structures.md)を参照してください。
 
 1. 「**OK**」をクリックして、モジュールを保存します。

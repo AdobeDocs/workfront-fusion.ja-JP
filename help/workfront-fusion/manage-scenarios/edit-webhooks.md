@@ -10,10 +10,10 @@ product_v2:
 feature_v2:
   - id: c3a155b4-a54b-4a82-a3d2-c8f0f971673e
     internal-label: Workfront Fusion
-source-git-commit: 01689332f97c15b317e686d11a27cb4dc7e2e8bd
+source-git-commit: e6c44343cd4939fde7be15aad396391a8667a426
 workflow-type: tm+mt
-source-wordcount: '302'
-ht-degree: 5%
+source-wordcount: '379'
+ht-degree: 4%
 ---
 # Web フックを編集
 
@@ -51,8 +51,16 @@ Webhookは、次のコネクタに対してのみ編集できます。
 
 ### Webhook リストからのWebhookの編集
 
-1. 左側のナビゲーションで、**Webhook** ![Webhook アイコン &#x200B;](assets/webhooks-icon.png)を選択します。
+1. 左側のナビゲーションで、**Webhook** ![Webhook アイコン ](assets/webhooks-icon.png)を選択します。
 1. 編集するWebhookの横にあるチェックボックスをクリックします。
 1. 画面下部の青いバナーで、**編集**&#x200B;をクリックします。
 1. Webhookに必要な編集を加えます。
 1. **保存**&#x200B;をクリックしてWebhookを保存し、Webhook リストに戻ります。
+
+## Webhookの優先順位を設定する
+
+ワーカープール内のすべてのシナリオは、1つのキューを共有します。 多くのシナリオでワーカーが競合する場合、優先度の高いWebhookからのメッセージが最初に処理されます。 既に進行中の実行は中断されません。
+
+Webhookの優先度は、**Webhook** ページの&#x200B;**優先度**&#x200B;列で設定します。 チーム管理者、組織の管理者、組織の所有者は、webhookの優先順位を変更できます。
+
+詳しくは、「シナリオの高速化」の記事の[Webhook priority](/help/workfront-fusion/create-scenarios/plan-a-scenario/speed-up-scenarios.md#webhook-priority)を参照してください。

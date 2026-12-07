@@ -11,16 +11,16 @@ product_v2:
 feature_v2:
   - id: c3a155b4-a54b-4a82-a3d2-c8f0f971673e
     internal-label: Workfront Fusion
-source-git-commit: 01689332f97c15b317e686d11a27cb4dc7e2e8bd
+source-git-commit: e6c44343cd4939fde7be15aad396391a8667a426
 workflow-type: tm+mt
-source-wordcount: '2290'
-ht-degree: 89%
+source-wordcount: '2317'
+ht-degree: 88%
 ---
 # [!UICONTROL ツール]
 
 [!DNL Adobe Workfront Fusion Tools] セクションには、シナリオを強化できる便利なモジュールがいくつか含まれています。
 
-[!UICONTROL &#x200B; ツール &#x200B;] モジュールは、アプリのリストから、または画面下部の[!UICONTROL &#x200B; ツール &#x200B;] アイコン ![&#x200B; ツールアイコン &#x200B;](/help/workfront-fusion/references/apps-and-modules/assets/tools-icon-small.png)から利用できます。
+[!UICONTROL  ツール ] モジュールは、アプリのリストから、または画面下部の[!UICONTROL  ツール ] アイコン ![ ツールアイコン ](/help/workfront-fusion/references/apps-and-modules/assets/tools-icon-small.png)から利用できます。
 
 ## アクセス要件
 
@@ -92,7 +92,7 @@ ht-degree: 89%
 
 このモジュールは、[!UICONTROL 変数を設定]または[!UICONTROL 複数の変数を設定]モジュールによって以前に作成された値を取得します。
 
-このモジュールは、[!UICONTROL 複数の変数を取得]モジュールが配置されている場所とは異なるルートに変数が設定されている場合でも、シナリオ内の任意の場所に設定された変数を読み取ることができます。 唯一の要件は、[!UICONTROL ツール]／[!UICONTROL 変数の設定]または[!UICONTROL ツール]／[!UICONTROL 複数の変数の設定]モジュールが、[!UICONTROL ツール]／[!UICONTROL 複数変数の取得]モジュールの前に実行されることです。 モジュールの実行順序について詳しくは、[&#x200B; ルーターモジュールの追加とルートの設定](/help/workfront-fusion/create-scenarios/add-modules/router-module.md)を参照してください。
+このモジュールは、[!UICONTROL 複数の変数を取得]モジュールが配置されている場所とは異なるルートに変数が設定されている場合でも、シナリオ内の任意の場所に設定された変数を読み取ることができます。 唯一の要件は、[!UICONTROL ツール]／[!UICONTROL 変数の設定]または[!UICONTROL ツール]／[!UICONTROL 複数の変数の設定]モジュールが、[!UICONTROL ツール]／[!UICONTROL 複数変数の取得]モジュールの前に実行されることです。 モジュールの実行順序について詳しくは、[ ルーターモジュールの追加とルートの設定](/help/workfront-fusion/create-scenarios/add-modules/router-module.md)を参照してください。
 
 <table style="table-layout:auto">
     <tr>
@@ -115,7 +115,7 @@ ht-degree: 89%
 
 このモジュールは、[!UICONTROL 変数の設定]または[!UICONTROL 複数の変数の設定]モジュールによって以前に作成された値を取得します。
 
-このモジュールは、[!UICONTROL 変数の取得]モジュールが配置されている場所とは異なるルートに変数が設定されている場合でも、シナリオ内の任意の場所に設定された変数を読み取ることができます。 唯一の要件は、[!UICONTROL ツール]／[!UICONTROL 変数の設定]または[!UICONTROL ツール]／[!UICONTROL 複数の変数の設定]モジュールが、[!UICONTROL ツール]／[!UICONTROL 変数の取得]モジュールの前に実行されることです。 モジュールの実行順序について詳しくは、[&#x200B; ルーターモジュールの追加とルートの設定](/help/workfront-fusion/create-scenarios/add-modules/router-module.md)を参照してください。
+このモジュールは、[!UICONTROL 変数の取得]モジュールが配置されている場所とは異なるルートに変数が設定されている場合でも、シナリオ内の任意の場所に設定された変数を読み取ることができます。 唯一の要件は、[!UICONTROL ツール]／[!UICONTROL 変数の設定]または[!UICONTROL ツール]／[!UICONTROL 複数の変数の設定]モジュールが、[!UICONTROL ツール]／[!UICONTROL 変数の取得]モジュールの前に実行されることです。 モジュールの実行順序について詳しくは、[ ルーターモジュールの追加とルートの設定](/help/workfront-fusion/create-scenarios/add-modules/router-module.md)を参照してください。
 
 <table style="table-layout:auto"> 
  <col> 
@@ -138,7 +138,7 @@ ht-degree: 89%
  <tbody> 
   <tr> 
    <td role="rowheader">[!UICONTROL Reset a value]</td> 
-   <td> <p>モジュールで値をリセットするタイミングを選択します。 これは、値を最初の値からやり直す場合です。</p> 
+   <td> <p>値をリセットする場合は、Selectを使用します。 これは、値を最初の値からやり直す場合です。</p> 
     <ul> 
      <li>[!UICONTROL After one cycle]</li> 
      <li>[!UICONTROL After one scenario run]</li> 
@@ -228,6 +228,8 @@ ht-degree: 89%
 このモジュールにより、シナリオのフローを最大 300 秒（5 分）まで遅延することができます。
 
 この機能は、例えば、[!DNL target] サービスサーバーの読み込みの負荷を下げたり、SMS やメールの一括送信時に人間の動作を模倣したりする場合に有効です。
+
+スリープシナリオには、ワーカープール内の他のシナリオでは利用できないワーカーが保持されます。 詳しくは、「シナリオの高速化」の記事の「[ スリープ ](/help/workfront-fusion/create-scenarios/plan-a-scenario/speed-up-scenarios.md#sleeps)」を参照してください。
 
 <table style="table-layout:auto"> 
  <col> 
