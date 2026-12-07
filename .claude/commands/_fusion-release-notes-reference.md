@@ -1,9 +1,8 @@
 ---
 source-git-commit: 67301a4e3c16eaed28f92a1be7556c5574308429
 workflow-type: tm+mt
-source-wordcount: '360'
-ht-degree: 0%
-
+source-wordcount: '369'
+ht-degree: 2%
 ---
 # Fusion リリースノートのリファレンス例
 
