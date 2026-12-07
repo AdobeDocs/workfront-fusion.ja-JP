@@ -63,40 +63,40 @@ ht-degree: 4%
 
 ![3つのシナリオにより、1つの共有キューにメッセージが配置される一方、フリーワーカーはそれぞれ次のメッセージを受け取ります](assets/speed-shared-queue-and-workers.gif)
 
-ワーカープールについて詳しくは、[ ワーカープール ](/help/workfront-fusion/set-up-and-manage-workfront-fusion/licensing-operations-overview/worker-pools.md)を参照してください。
+ワーカープールについて詳しくは、[&#x200B; ワーカープール &#x200B;](/help/workfront-fusion/set-up-and-manage-workfront-fusion/licensing-operations-overview/worker-pools.md)を参照してください。
 
 ## コンテンツベロシティの向上
 
 シナリオをスピードアップするには、次の方法があります。
 
-* **並列ワーカーを使用：**&#x200B;これは通常のフローで、[ シナリオがワーカーを共有する方法](#how-scenarios-share-workers)で説明されています。 すべてのフリーワーカーは次のメッセージを受け取ります。
+* **並列ワーカーを使用：**&#x200B;これは通常のフローで、[&#x200B; シナリオがワーカーを共有する方法](#how-scenarios-share-workers)で説明されています。 すべてのフリーワーカーは次のメッセージを受け取ります。
 * **連続処理をオフにします：** シナリオでは、空いているワーカーの数だけ使用できます。 詳しくは、[連続処理](#sequential-processing)を参照してください。
-* **より大きなバッチを処理：**&#x200B;呼び出しまたは実行ごとに、より多くのメッセージを処理します。 詳細については、「[ スケジュールに対するバッチ ](#batch-on-a-schedule)」を参照してください。
+* **より大きなバッチを処理：**&#x200B;呼び出しまたは実行ごとに、より多くのメッセージを処理します。 詳細については、「[&#x200B; スケジュールに対するバッチ &#x200B;](#batch-on-a-schedule)」を参照してください。
 * **スリープを削除または短縮：**&#x200B;すべてのスリープには、何もしないワーカーが含まれています。 詳しくは、[Sleeps](#sleeps)を参照してください。
 
-シナリオ設定の変更方法について詳しくは、[ シナリオ設定の設定](/help/workfront-fusion/create-scenarios/config-scenarios-settings/configure-scenario-settings.md)を参照してください。
+シナリオ設定の変更方法について詳しくは、[&#x200B; シナリオ設定の設定](/help/workfront-fusion/create-scenarios/config-scenarios-settings/configure-scenario-settings.md)を参照してください。
 
 ### スケジュールに沿ったバッチ
 
 APIが5のバルクでファイルを受け入れると、1分ごとにスケジュールされたシナリオは、1回の実行ごとに5つのファイルを読み込みます。 スループットは、間隔ごとのバッチサイズですが、パイルの大きさにもとづいています。
 
-![ シナリオは1分ごとに実行され、1回の実行ごとに5つのファイルをインポートします](assets/speed-scheduled-batching.gif)
+![&#x200B; シナリオは1分ごとに実行され、1回の実行ごとに5つのファイルをインポートします](assets/speed-scheduled-batching.gif)
 
-スケジュール設定について詳しくは、[ シナリオのスケジュール ](/help/workfront-fusion/create-scenarios/config-scenarios-settings/schedule-a-scenario.md)を参照してください。
+スケジュール設定について詳しくは、[&#x200B; シナリオのスケジュール &#x200B;](/help/workfront-fusion/create-scenarios/config-scenarios-settings/schedule-a-scenario.md)を参照してください。
 
 ## シナリオの速度を下げる方法または制御する方法
 
 ### 順次処理
 
-通常、フリーワーカーはメッセージを並行して受け取ります。 Webhook ベースのシナリオは、代わりに順次実行できます。 [!UICONTROL  シーケンシャル処理]を有効にすると、シナリオは最大1人のワーカーを予約するので、多くのワーカーが空いている場合でも、一度に1つのメッセージで順番に動作します。 1,000件のメッセージがキューに入れられ、最後の1件は999件のメッセージが待ちます。
+通常、フリーワーカーはメッセージを並行して受け取ります。 Webhook ベースのシナリオは、代わりに順次実行できます。 [!UICONTROL &#x200B; シーケンシャル処理]を有効にすると、シナリオは最大1人のワーカーを予約するので、多くのワーカーが空いている場合でも、一度に1つのメッセージで順番に動作します。 1,000件のメッセージがキューに入れられ、最後の1件は999件のメッセージが待ちます。
 
 ![1,000 ドットのグリッドは、順次処理を表示するために1つずつ塗りつぶされます](assets/speed-sequential-processing.gif)
 
-設定について詳しくは、「シナリオ設定の設定」の「[ シーケンシャル処理](/help/workfront-fusion/create-scenarios/config-scenarios-settings/configure-scenario-settings.md#sequential-processing)」を参照してください。
+設定について詳しくは、「シナリオ設定の設定」の「[&#x200B; シーケンシャル処理](/help/workfront-fusion/create-scenarios/config-scenarios-settings/configure-scenario-settings.md#sequential-processing)」を参照してください。
 
 ### 順次バッチ処理
 
-並行Webhook シナリオは、ターゲットシステムには高速すぎる可能性があり、シーケンシャルのシナリオは遅すぎる可能性があります。 [!UICONTROL  シーケンシャル処理]を有効にしますが、[!UICONTROL  サイクルの最大数]を設定することで、各実行でキューからバッチを取り出します。 このシナリオでは、引き続き1人のワーカーが予約され、1回に1回の呼び出しが行われ、バッチサイズによって速度が設定されます。 ターゲットシステムは、一度に複数のコールを見ることはありません。
+並行Webhook シナリオは、ターゲットシステムには高速すぎる可能性があり、シーケンシャルのシナリオは遅すぎる可能性があります。 [!UICONTROL &#x200B; シーケンシャル処理]を有効にしますが、[!UICONTROL &#x200B; サイクルの最大数]を設定することで、各実行でキューからバッチを取り出します。 このシナリオでは、引き続き1人のワーカーが予約され、1回に1回の呼び出しが行われ、バッチサイズによって速度が設定されます。 ターゲットシステムは、一度に複数のコールを見ることはありません。
 
 次の例では、一度に4回の呼び出しで並行して処理する場合、20件のメッセージに10秒、5秒の順次バッチ処理で16秒、および順次処理する場合は40秒かかります。
 
@@ -110,7 +110,7 @@ APIが5のバルクでファイルを受け入れると、1分ごとにスケジ
 
 ![長期実行がまだ実行中の間、スケジュールのチェックマークが保留される](assets/speed-scheduled-runs.gif)
 
-スケジュール設定について詳しくは、[ シナリオのスケジュール ](/help/workfront-fusion/create-scenarios/config-scenarios-settings/schedule-a-scenario.md)を参照してください。
+スケジュール設定について詳しくは、[&#x200B; シナリオのスケジュール &#x200B;](/help/workfront-fusion/create-scenarios/config-scenarios-settings/schedule-a-scenario.md)を参照してください。
 
 ### データストアでの公正なキュー
 
@@ -133,7 +133,7 @@ DAMなどのターゲットシステムが一度に1回の書き込みを受け�
 
 `rank = max(round, project's last rank) + 1`
 
-データストアの作成方法について詳しくは、[ データストアの作成と管理](/help/workfront-fusion/create-scenarios/map-data/data-stores.md)を参照してください。 データストアでレコードを追加、検索、更新する方法について詳しくは、[ データストアモジュール ](/help/workfront-fusion/references/apps-and-modules/tools-and-transformers/data-store-modules.md)を参照してください。 Dispatcher シナリオのスケジュール方法について詳しくは、[ シナリオのスケジュール ](/help/workfront-fusion/create-scenarios/config-scenarios-settings/schedule-a-scenario.md)を参照してください。
+データストアの作成方法について詳しくは、[&#x200B; データストアの作成と管理](/help/workfront-fusion/create-scenarios/map-data/data-stores.md)を参照してください。 データストアでレコードを追加、検索、更新する方法について詳しくは、[&#x200B; データストアモジュール &#x200B;](/help/workfront-fusion/references/apps-and-modules/tools-and-transformers/data-store-modules.md)を参照してください。 Dispatcher シナリオのスケジュール方法について詳しくは、[&#x200B; シナリオのスケジュール &#x200B;](/help/workfront-fusion/create-scenarios/config-scenarios-settings/schedule-a-scenario.md)を参照してください。
 
 ### スリープ
 
@@ -141,11 +141,11 @@ DAMなどのターゲットシステムが一度に1回の書き込みを受け�
 
 シーケンシャルシナリオでは、ワーカーは1人しかいないので、スリープごとにキュー全体が遅れます。 次の例では、各メッセージは2秒の作業を行い、スリープは3秒加算されます。 1人のワーカーでは、1,000通のメッセージがスリープせずに33分、スリープせずに83分かかります。
 
-![ スリープモジュールを使用するシナリオと使用しないシナリオ ](assets/speed-sleeps-sequential.gif)
+![&#x200B; スリープモジュールを使用するシナリオと使用しないシナリオ &#x200B;](assets/speed-sleeps-sequential.gif)
 
 順次処理がなければ、他のワーカーは作業を続けます。 同じ4人のワーカーでは、キューのクリア速度は2.5倍遅くなり、8分20秒ではなく20分50秒かかります。 各スリーピングワーカーは、プール内の他のすべてのシナリオでも使用できません。
 
-![ スリープモジュールを持つ複数のワーカーと持たないワーカーを使用するシナリオ ](assets/speed-sleeps-not-sequential.gif)
+![&#x200B; スリープモジュールを持つ複数のワーカーと持たないワーカーを使用するシナリオ &#x200B;](assets/speed-sleeps-not-sequential.gif)
 
 Sleep モジュールについて詳しくは、「ツール モジュール」の「[Sleep](/help/workfront-fusion/references/apps-and-modules/tools-and-transformers/tools-modules.md#sleep)」を参照してください。
 
@@ -162,7 +162,7 @@ Sleep モジュールについて詳しくは、「ツール モジュール」�
 
 ![親シナリオは、Webhook応答モジュールを持つ子シナリオと持たない子シナリオを呼び出します](assets/speed-http-to-child-webhook.gif)
 
-カスタム Webhookの作成方法とWebhook応答モジュールの追加方法について詳しくは、[Webhook](/help/workfront-fusion/references/apps-and-modules/universal-connectors/webhooks-updated.md)を参照してください。 HTTP モジュールの設定方法について詳しくは、[HTTP モジュール ](/help/workfront-fusion/references/apps-and-modules/universal-connectors/http-modules.md)を参照してください。 5分間のWebhook応答タイムアウトについて詳しくは、[Fusion パフォーマンスガードレール ](/help/workfront-fusion/references/scenarios/fusion-performance-guardrails.md#webhooks)を参照してください。
+カスタム Webhookの作成方法とWebhook応答モジュールの追加方法について詳しくは、[Webhook](/help/workfront-fusion/references/apps-and-modules/universal-connectors/webhooks-updated.md)を参照してください。 HTTP モジュールの設定方法について詳しくは、[HTTP モジュール &#x200B;](/help/workfront-fusion/references/apps-and-modules/universal-connectors/http-modules.md)を参照してください。 5分間のWebhook応答タイムアウトについて詳しくは、[Fusion パフォーマンスガードレール &#x200B;](/help/workfront-fusion/references/scenarios/fusion-performance-guardrails.md#webhooks)を参照してください。
 
 ### チェーン：wait or fire and forget
 
@@ -174,7 +174,7 @@ Sleep モジュールについて詳しくは、「ツール モジュール」�
 
 ![子シナリオを待っている親シナリオと火災および忘れ去り](assets/speed-chain-connector.gif)の比較
 
-連鎖シナリオの仕組みについて詳しくは、[複数のシナリオを連鎖させる](/help/workfront-fusion/create-scenarios/plan-a-scenario/chain-scenarios.md)を参照してください。 チェーンモジュールの設定方法について詳しくは、[ チェーンモジュール ](/help/workfront-fusion/references/apps-and-modules/tools-and-transformers/chain-modules.md)を参照してください。 シナリオタイムアウトについて詳しくは、[Fusionのパフォーマンスガードレール ](/help/workfront-fusion/references/scenarios/fusion-performance-guardrails.md#scenarios)を参照してください。
+連鎖シナリオの仕組みについて詳しくは、[複数のシナリオを連鎖させる](/help/workfront-fusion/create-scenarios/plan-a-scenario/chain-scenarios.md)を参照してください。 チェーンモジュールの設定方法について詳しくは、[&#x200B; チェーンモジュール &#x200B;](/help/workfront-fusion/references/apps-and-modules/tools-and-transformers/chain-modules.md)を参照してください。 シナリオタイムアウトについて詳しくは、[Fusionのパフォーマンスガードレール &#x200B;](/help/workfront-fusion/references/scenarios/fusion-performance-guardrails.md#scenarios)を参照してください。
 
 ### イテレーターとアグリゲーター
 
@@ -184,7 +184,7 @@ Sleep モジュールについて詳しくは、「ツール モジュール」�
 
 ![1件あたりの呼び出し、アグリゲーターと1件の一括呼び出しで処理された8件の項目](assets/speed-iterator-and-aggregator.gif)
 
-詳しくは、[ イテレーターモジュール ](/help/workfront-fusion/references/modules/iterator-module.md)および[ アグリゲーターモジュール ](/help/workfront-fusion/references/modules/aggregator-module.md)を参照してください。
+詳しくは、[&#x200B; イテレーターモジュール &#x200B;](/help/workfront-fusion/references/modules/iterator-module.md)および[&#x200B; アグリゲーターモジュール &#x200B;](/help/workfront-fusion/references/modules/aggregator-module.md)を参照してください。
 
 ### 子シナリオへのファン・アウト
 
@@ -194,7 +194,7 @@ Sleep モジュールについて詳しくは、「ツール モジュール」�
 
 1回の実行でイテレーターが処理した![20個のアイテム。子シナリオに展開し、各子を待ちます](assets/speed-fan-out.gif)
 
-チェーンモジュールとHTTP モジュールの設定方法について詳しくは、[ チェーンモジュール ](/help/workfront-fusion/references/apps-and-modules/tools-and-transformers/chain-modules.md)および[HTTP モジュール ](/help/workfront-fusion/references/apps-and-modules/universal-connectors/http-modules.md)を参照してください。
+チェーンモジュールとHTTP モジュールの設定方法について詳しくは、[&#x200B; チェーンモジュール &#x200B;](/help/workfront-fusion/references/apps-and-modules/tools-and-transformers/chain-modules.md)および[HTTP モジュール &#x200B;](/help/workfront-fusion/references/apps-and-modules/universal-connectors/http-modules.md)を参照してください。
 
 ### Webhook priority
 

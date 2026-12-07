@@ -22,7 +22,7 @@ ht-degree: 93%
 
 デフォルトでは、シナリオは 15 分ごとに実行されます。 アクティブ化されたシナリオを実行するタイミングと頻度を定義することで、これを変更できます。 Fusion シナリオは、5 分ごとに実行するようにスケジュールできます。
 
-シナリオのスケジュールされた実行が重複することはありません。 詳細については、「[ スケジュール済み実行](/help/workfront-fusion/create-scenarios/plan-a-scenario/speed-up-scenarios.md#scheduled-runs)」および「[ スケジュールに対するバッチ ](/help/workfront-fusion/create-scenarios/plan-a-scenario/speed-up-scenarios.md#batch-on-a-schedule)」を参照してください。シナリオの高速化の記事を参照してください。
+シナリオのスケジュールされた実行が重複することはありません。 詳細については、「[&#x200B; スケジュール済み実行](/help/workfront-fusion/create-scenarios/plan-a-scenario/speed-up-scenarios.md#scheduled-runs)」および「[&#x200B; スケジュールに対するバッチ &#x200B;](/help/workfront-fusion/create-scenarios/plan-a-scenario/speed-up-scenarios.md#batch-on-a-schedule)」を参照してください。シナリオの高速化の記事を参照してください。
 
 ## アクセス要件
 
