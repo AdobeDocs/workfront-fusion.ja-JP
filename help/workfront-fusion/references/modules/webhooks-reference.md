@@ -11,10 +11,10 @@ product_v2:
 feature_v2:
   - id: c3a155b4-a54b-4a82-a3d2-c8f0f971673e
     internal-label: Workfront Fusion
-source-git-commit: 01689332f97c15b317e686d11a27cb4dc7e2e8bd
+source-git-commit: e6c44343cd4939fde7be15aad396391a8667a426
 workflow-type: tm+mt
-source-wordcount: '1311'
-ht-degree: 26%
+source-wordcount: '1344'
+ht-degree: 25%
 ---
 # インスタントトリガー（webhook）
 
@@ -108,7 +108,7 @@ Webhook領域でWebhookのリストを表示できます。
 
 ![&#x200B; スケジュール設定](assets/schedule-setting.png)
 
-「`Immediately`」を選択すると、Workfront Fusionがサービスから新しいイベントを受信したときに、すぐにシナリオを実行できます。 これらのイベントは直ちにキューに送信され、データを受信するのと同じ順序で、シナリオで一度に1つずつ処理されます。
+Select `Immediately`を使用すると、Workfront Fusionがサービスから新しいイベントを受け取ったときに、すぐにシナリオを実行できます。 これらのイベントは直ちにキューに送信され、データを受信するのと同じ順序で、シナリオで一度に1つずつ処理されます。
 
 シナリオが実行されると、キュー内で待機している保留中のイベントの合計量がカウントされ、シナリオは保留中のイベントがある数だけサイクルを実行し、1 サイクルにつき1つのイベントを処理します。
 
@@ -177,6 +177,8 @@ Workfront Fusion は、Webhook ペイロードを30 日間保存します。 作
 ## カスタム Web フック
 
 独自の Web フックを作成できます。 詳しくは、[Web フック](/help/workfront-fusion/references/apps-and-modules/universal-connectors/webhooks-updated.md)を参照してください。
+
+子シナリオでカスタム Webhookを呼び出す方法と、親シナリオが応答を待機するかどうかについて詳しくは、「[HTTP](/help/workfront-fusion/create-scenarios/plan-a-scenario/speed-up-scenarios.md#call-a-child-scenario-with-http)を使用して子シナリオを呼び出す」を参照してください。
 
 ## リソース
 

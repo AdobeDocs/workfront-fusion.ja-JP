@@ -12,10 +12,10 @@ product_v2:
 feature_v2:
   - id: c3a155b4-a54b-4a82-a3d2-c8f0f971673e
     internal-label: Workfront Fusion
-source-git-commit: 725330f56308ddaff6f7f7587b318f72a9ae1a20
+source-git-commit: e6c44343cd4939fde7be15aad396391a8667a426
 workflow-type: tm+mt
-source-wordcount: '1950'
-ht-degree: 30%
+source-wordcount: '2005'
+ht-degree: 29%
 ---
 # シナリオ設定の指定
 
@@ -102,6 +102,8 @@ ht-degree: 30%
 >[!NOTE]
 >
 >各ペイロードが処理されるたびに、次のペイロードが開始される前に自動処理の遅延が発生します。
+
+シーケンシャル処理では、シナリオは一度に1人のワーカーに制限され、遅くなる可能性があります。 詳しくは、「シナリオの高速化」の記事の「[&#x200B; シーケンシャル処理](/help/workfront-fusion/create-scenarios/plan-a-scenario/speed-up-scenarios.md#sequential-processing)」を参照してください。
 
 **不完全な実行**:「不完全な実行」も有効になっている場合、シナリオの実行中にエラーが発生した場合、シナリオは一時停止されます。 その後、次のいずれかが発生します。
 
@@ -213,6 +215,8 @@ Workfront/監視レコードモジュールの最大サイクル数は`10`に設
 このページについて詳しくは、[&#x200B; シナリオの詳細](/help/workfront-fusion/get-started-with-fusion/navigate-fusion/scenario-details.md)を参照してください。
 
 >[!ENDSHADEBOX]
+
+シナリオの実行速度を制御するシーケンシャル処理で最大サイクル数を使用する方法については、「シナリオの高速化」の記事「[&#x200B; シーケンシャルバッチ &#x200B;](/help/workfront-fusion/create-scenarios/plan-a-scenario/speed-up-scenarios.md#sequential-batching)」を参照してください。
 
 ### 連続エラー数
 

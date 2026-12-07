@@ -14,10 +14,10 @@ feature_v2:
 topic_v2:
   - id: c1579802-ddd4-4214-8a91-97b2066abe11
     internal-label: Troubleshooting
-source-git-commit: 01689332f97c15b317e686d11a27cb4dc7e2e8bd
+source-git-commit: e6c44343cd4939fde7be15aad396391a8667a426
 workflow-type: tm+mt
-source-wordcount: '616'
-ht-degree: 32%
+source-wordcount: '636'
+ht-degree: 31%
 ---
 # [!UICONTROL &#x200B; イテレーター] モジュール
 
@@ -57,6 +57,8 @@ ht-degree: 32%
 一般イテレーターモジュールには、1つのフィールド「[!UICONTROL 配列]」フィールドがあります。 このフィールドには、変換または個別のバンドルに分割する配列が含まれます。
 
 ![&#x200B; イテレーターの設定](assets/set-up-iterator.jpg)
+
+イテレーターとアグリゲーターがシナリオの速度にどのような影響を与えるかについて詳しくは、「シナリオのスピードアップ」の記事の[&#x200B; イテレーターとアグリゲーター](/help/workfront-fusion/create-scenarios/plan-a-scenario/speed-up-scenarios.md#iterator-and-aggregator)を参照してください。
 
 その他のコネクタには、そのイテレーターに固有のイテレーターモジュールが含まれる場合があります。 これにはSource モジュールフィールドが含まれています。このフィールドを使用すると、反復する配列を出力するモジュールを選択できます。
 

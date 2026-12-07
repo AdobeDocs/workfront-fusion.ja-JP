@@ -3,9 +3,9 @@ user-guide-title: Adobe Workfront Fusion ドキュメント
 breadcrumb-title: Adobe Workfront Fusion
 user-guide-description: 組織で Adobe Workfront Fusion を実装し、効果的に使用する方法を学ぶには、本ドキュメント、チュートリアル、その他のリソースを使用します。
 nudge: true
-source-git-commit: d8a4d29bc8884fe565350cd270f87744e6764ecb
+source-git-commit: b019326033b723009e641739eeecbab4ce70df57
 workflow-type: tm+mt
-source-wordcount: '2877'
+source-wordcount: '2880'
 ht-degree: 45%
 ---
 
@@ -266,6 +266,7 @@ ht-degree: 45%
   * シナリオの計画 {#plan-a-scenario}
     * [シナリオの計画：記事インデックス](/help/workfront-fusion/create-scenarios/plan-a-scenario/plan-a-scenario-toc.md)
     * [複数のシナリオの連結](/help/workfront-fusion/create-scenarios/plan-a-scenario/chain-scenarios.md)
+    * [シナリオのスピードアップ](/help/workfront-fusion/create-scenarios/plan-a-scenario/speed-up-scenarios.md)
     * [シナリオ計画に関するよくある質問](/help/workfront-fusion/create-scenarios/plan-a-scenario/faq.md)
     * [ビデオの概要](/help/workfront-fusion/create-scenarios/plan-a-scenario/fusion-basics-videos.md)
     * [シナリオ作成のワークフロー](/help/workfront-fusion/create-scenarios/plan-a-scenario/create-a-scenario-workflow.md)

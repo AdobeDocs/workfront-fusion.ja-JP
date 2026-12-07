@@ -14,9 +14,9 @@ feature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 01689332f97c15b317e686d11a27cb4dc7e2e8bd
+source-git-commit: e6c44343cd4939fde7be15aad396391a8667a426
 workflow-type: tm+mt
-source-wordcount: '810'
+source-wordcount: '834'
 ht-degree: 21%
 ---
 # [!UICONTROL アグリゲーター]モジュール
@@ -101,6 +101,8 @@ ht-degree: 21%
 >
 >ソースモジュールと[!UICONTROL Aggregator] モジュールの間でモジュールによって生成されたバンドルは、[!UICONTROL Aggregator] モジュールによって出力されません。 これらのバンドルは、[!UICONTROL Aggregator]の後のフローのモジュールからアクセスできません。 ソースモジュールと[!UICONTROL Aggregator] モジュールの間でモジュールによって出力されたバンドルのデータが必要な場合は、必ず[!UICONTROL Aggregator] モジュールの設定（[!UICONTROL Array aggregator] モジュールの設定の[!UICONTROL 集計フィールド &#x200B;] フィールドなど）に指定された項目を含めてください。
 
+
+アグリゲーターがシナリオの呼び出し回数を減らす方法について詳しくは、「シナリオの高速化」の記事「[&#x200B; イテレーターとアグリゲーター](/help/workfront-fusion/create-scenarios/plan-a-scenario/speed-up-scenarios.md#iterator-and-aggregator)」を参照してください。
 
 ## アグリゲーターの仕組みの例
 

@@ -16,10 +16,10 @@ topic_v2:
     internal-label: Customer experience
   - id: c1579802-ddd4-4214-8a91-97b2066abe11
     internal-label: Troubleshooting
-source-git-commit: 01689332f97c15b317e686d11a27cb4dc7e2e8bd
+source-git-commit: e6c44343cd4939fde7be15aad396391a8667a426
 workflow-type: tm+mt
-source-wordcount: '1366'
-ht-degree: 69%
+source-wordcount: '1394'
+ht-degree: 68%
 ---
 # データストアの作成と管理
 
@@ -40,6 +40,8 @@ ht-degree: 69%
 Workfront Fusion のデータストアの紹介ビデオについては、以下を参照してください。
 
 * [データストア](https://video.tv.adobe.com/v/3427029/){target=_blank}
+
+データストアを使用して公正な順序でレコードを処理する例については、「[&#x200B; データストア内の公正なキュー](/help/workfront-fusion/create-scenarios/plan-a-scenario/speed-up-scenarios.md#fair-queue-in-a-data-store)」のシナリオの高速化の記事を参照してください。
 
 ## アクセス要件
 
@@ -72,7 +74,7 @@ Workfront Fusion のデータストアの紹介ビデオについては、以下
 
 ## 利用可能なデータスペース
 
-組織が新しいWorkfront プランモデル（Select、Prime、Ultimate パッケージ）を利用している場合、組織のプランは、Fusion インスタンスで使用可能なデータストアのサイズと数に影響します。
+組織が新しいWorkfront プランモデル（Select、Prime、Ultimate パッケージ）を利用している場合、組織のプランは、Fusion インスタンスで利用可能なデータストアのサイズと数に影響します。
 
 ### Ultimate プラン
 
