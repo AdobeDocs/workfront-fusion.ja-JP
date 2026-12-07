@@ -3,10 +3,10 @@ user-guide-title: Adobe Workfront Fusion ドキュメント
 breadcrumb-title: Adobe Workfront Fusion
 user-guide-description: 組織で Adobe Workfront Fusion を実装し、効果的に使用する方法を学ぶには、本ドキュメント、チュートリアル、その他のリソースを使用します。
 nudge: true
-source-git-commit: 68aa16c3b829de52b427aae747e44f3adb1fd6ae
+source-git-commit: d8a4d29bc8884fe565350cd270f87744e6764ecb
 workflow-type: tm+mt
-source-wordcount: '2868'
-ht-degree: 46%
+source-wordcount: '2877'
+ht-degree: 45%
 ---
 
 # Adobe Workfront Fusion ドキュメント {#using}
@@ -15,6 +15,7 @@ ht-degree: 46%
 * Fusion リリースアクティビティ {#fusion-release-activity}
   * [Adobe Workfront Fusion リリースアクティビティ](/help/workfront-fusion/fusion-product-releases/fusion-release-activity.md)
   * Fusion リリース - 2026 {#fusion-releases-2026}
+    * [Workfront Fusion リリースアクティビティ：2026年12月7日の週](/help/workfront-fusion/fusion-product-releases/fusion-releases-2026/fusion-2026-12-7.md)
     * [Workfront Fusion リリースアクティビティ：2026年11月30日の週](/help/workfront-fusion/fusion-product-releases/fusion-releases-2026/fusion-2026-11-30.md)
     * [Workfront Fusion リリースアクティビティ：2026年11月23日の週](/help/workfront-fusion/fusion-product-releases/fusion-releases-2026/fusion-2026-11-23.md)
     * [Workfront Fusion リリースアクティビティ：2026年11月16日の週](/help/workfront-fusion/fusion-product-releases/fusion-releases-2026/fusion-2026-11-16.md)
