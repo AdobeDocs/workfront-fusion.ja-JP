@@ -63,7 +63,7 @@ ht-degree: 50%
 モジュールの入力フィールドに出力項目を割り当てるには：
 
 1. 左側のパネルの「**[!UICONTROL シナリオ]**」タブをクリックします。
-1. データをマッピングするシナリオを選択します。
+1. データをマッピングするシナリオをSelectします。
 1. シナリオの任意の場所をクリックして、シナリオエディターに入ります。
 1. 前のモジュールまたはモジュールの出力を処理するモジュールをクリックします。
 1. 表示されるモジュール設定パネルで、前のモジュールから出力された項目の値を使用するフィールドをクリックします。
@@ -72,14 +72,14 @@ ht-degree: 50%
 
 1. （オプション）マッピングパネルで特定のフィールドを検索するには、マッピングパネルの検索バーをクリックし、検索する語句を入力します。 リストに表示されるフィールドをクリックします。
 
-   検索結果には検索語が含まれ、大文字と小文字は区別されません。
+   検索結果には検索語が含まれ、大文字と小文字を区別しません。
 1. コレクションの要素である値を選択するには、そのコレクションの横にある矢印をクリックし、表示される要素を選択します。
 
-   ![&#x200B; コレクション要素](/help/workfront-fusion/get-started-with-fusion/understand-fusion/assets/new-collection-dropdown.png)
+   ![ コレクション要素](/help/workfront-fusion/get-started-with-fusion/understand-fusion/assets/new-collection-dropdown.png)
 
 1. マッピングパネルから項目をクリックして、フィールドに挿入します。
 
-詳しくは、[&#x200B; モジュールの設定](/help/workfront-fusion/create-scenarios/add-modules/configure-a-modules-settings.md)を参照してください。
+詳しくは、[ モジュールの設定](/help/workfront-fusion/create-scenarios/add-modules/configure-a-modules-settings.md)を参照してください。
 
 
 ## トラブルシューティング
