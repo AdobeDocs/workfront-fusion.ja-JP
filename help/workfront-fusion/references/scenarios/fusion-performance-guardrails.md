@@ -11,10 +11,10 @@ product_v2:
 feature_v2:
   - id: c3a155b4-a54b-4a82-a3d2-c8f0f971673e
     internal-label: Workfront Fusion
-source-git-commit: 01689332f97c15b317e686d11a27cb4dc7e2e8bd
+source-git-commit: c2d18c84c10ee46bc67e41cd11bb04f0d58acd75
 workflow-type: tm+mt
-source-wordcount: '1445'
-ht-degree: 72%
+source-wordcount: '1366'
+ht-degree: 76%
 ---
 # Fusion パフォーマンスガードレール
 
@@ -34,7 +34,7 @@ ht-degree: 72%
   >
   > チェーンを使用すると、ワークフローを40分以上実行できますが、これはサポートされる回避策ではなく、設計リスクシグナルとして扱う必要があります。 複数の長時間実行中の子シナリオにまたがる親シナリオには、全体的なタイムアウト境界はありません。 子シナリオがハングするか、プラットフォームの問題が発生した場合、親はエラーなしで無期限に待機し、自動回復は行われません。
   >
-  > シナリオデザインで40分の制限を回避するためにチェーンが必要な場合は、実稼動にデプロイする前にアーキテクチャを確認してください。 設計ガイダンスについては、[複数のシナリオをまとめる](https://experienceleague.adobe.com/ja/docs/workfront-fusion/using/create-scenarios/plan-a-scenario/chain-scenarios)を参照してください。
+  > シナリオデザインで40分の制限を回避するためにチェーンが必要な場合は、実稼動にデプロイする前にアーキテクチャを確認してください。 設計ガイダンスについては、[複数のシナリオをまとめる](https://experienceleague.adobe.com/en/docs/workfront-fusion/using/create-scenarios/plan-a-scenario/chain-scenarios)を参照してください。
 * シナリオのブループリントの最大サイズは **5 MB** ですが、シナリオのサイズは **3 MB** 以下にすることをお勧めします。
 
   多数のフィールドを持つデータを作成または更新するアプリモジュールは、非常に大きなブループリントが発生する可能性があります。
@@ -44,14 +44,6 @@ ht-degree: 72%
 
 * シナリオ内のモジュール数にキャップはありませんが、150 を超えるモジュールを持つシナリオは、Workfront Fusion システムのパフォーマンスに悪影響を与えます。 このため、150 を超えるモジュールを使用したシナリオの作成はお勧めしません。
 * シナリオ名は120文字以内で指定できます。
-
-## 連鎖したシナリオ
-
-* シナリオチェーン機能はBetaにあり、ミッションクリティカルなワークフローには推奨されません。 Betaの機能では、動作が変更され、エッジケースが完全に処理されない場合があります。
-
-  安定した統合を実現するには、HTTP リクエストモジュールを使用してWebhookを介して2番目のシナリオをトリガーすることを検討してください。 このパターンは、完全にサポートされているプリミティブを使用し、各シナリオに独立した実行制御を与えます。
-
-  チェーン付きシナリオを使用する場合は、[複数のシナリオを一緒にチェーン &#x200B;](/help/workfront-fusion/create-scenarios/plan-a-scenario/chain-scenarios.md)する記事の設計ガイダンスと制約を確認してください。
 
 ## 操作
 

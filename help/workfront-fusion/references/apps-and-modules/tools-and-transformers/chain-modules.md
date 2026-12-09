@@ -11,20 +11,12 @@ product_v2:
 feature_v2:
   - id: c3a155b4-a54b-4a82-a3d2-c8f0f971673e
     internal-label: Workfront Fusion
-source-git-commit: e6c44343cd4939fde7be15aad396391a8667a426
+source-git-commit: c2d18c84c10ee46bc67e41cd11bb04f0d58acd75
 workflow-type: tm+mt
-source-wordcount: '930'
-ht-degree: 10%
+source-wordcount: '858'
+ht-degree: 11%
 ---
 # チェーンモジュール
-
->[!IMPORTANT]
->
->この機能はBetaにあり、ミッションクリティカルな実稼動ワークフローには推奨されません。 Betaの機能では、動作が変更され、エッジケースが完全に処理されない場合があります。
->
->安定した統合を実現するには、HTTP リクエストモジュールを使用してWebhookを介して2番目のシナリオをトリガーすることを検討してください。このパターンでは、完全にサポートされているプリミティブを使用し、各シナリオに独立した実行制御を与えます。
->
->チェーン付きシナリオを使用する場合は、[複数のシナリオをまとめて](/help/workfront-fusion/create-scenarios/plan-a-scenario/chain-scenarios.md)設計ガイダンスを確認してください。
 
 チェーンモジュールを使用すると、1つのシナリオを別のシナリオに接続できます。
 
@@ -34,7 +26,7 @@ ht-degree: 10%
 
 >[!NOTE]
 >
->これらのモジュールを手動で設定する代わりに、シナリオ内の既存のモジュールを選択し、新しい子シナリオに移動できます。 手順については、[&#x200B; モジュールをチェーンに移動](/help/workfront-fusion/manage-scenarios/move-modules-to-a-chain.md)するを参照してください。
+>これらのモジュールを手動で設定する代わりに、シナリオ内の既存のモジュールを選択し、新しい子シナリオに移動できます。 手順については、[ モジュールをチェーンに移動](/help/workfront-fusion/manage-scenarios/move-modules-to-a-chain.md)するを参照してください。
 
 
 ## アクセス要件
@@ -84,7 +76,7 @@ ht-degree: 10%
 
    シナリオの入力データとして使用する新しいデータ構造を作成するには、「データ構造」フィールドの横にある「**追加**」をクリックし、データ構造を作成します。
 
-   データ構造の作成手順については、[&#x200B; データ構造](/help/workfront-fusion/references/mapping-panel/data-types/data-structures.md)を参照してください。
+   データ構造の作成手順については、[ データ構造](/help/workfront-fusion/references/mapping-panel/data-types/data-structures.md)を参照してください。
 
 1. 「**OK**」をクリックして、モジュールを保存します。
 
@@ -102,7 +94,7 @@ ht-degree: 10%
 > * **このモジュールをイテレーター内に配置する場合は注意してください。** 大きなイテレーターの各項目に対して子シナリオをディスパッチすると、プラットフォームの負荷が大幅に増大します。 子シナリオのロジックをインライン化するか、イテレーター外で共有ルックアップを事前に計算することを検討してください。
 > * **失火と忘れ**&#x200B;は、親が子の実行または成功を確認できないことを意味します。 子の障害が個別に監視されている場合にのみ使用します。
 >
-> 完全な設計ガイダンスについては、[複数のシナリオを一緒にチェーン &#x200B;](https://experienceleague.adobe.com/ja/docs/workfront-fusion/using/create-scenarios/plan-a-scenario/chain-scenarios)するを参照してください。
+> 完全な設計ガイダンスについては、[複数のシナリオを一緒にチェーン ](https://experienceleague.adobe.com/en/docs/workfront-fusion/using/create-scenarios/plan-a-scenario/chain-scenarios)するを参照してください。
 
 >[!NOTE]
 >
@@ -123,7 +115,7 @@ ht-degree: 10%
 1. 子シナリオに渡す情報を子シナリオモジュールに入力またはマッピングします。
 1. （条件付き）子シナリオからの応答を待たずに親シナリオの実行を続行する場合は、**火と忘れ** オプションを有効にします。
 
-   詳しくは、「[&#x200B; チェーン：待機または発砲を忘れる](/help/workfront-fusion/create-scenarios/plan-a-scenario/speed-up-scenarios.md#chain-wait-or-fire-and-forget)」を参照してください。シナリオの高速化の記事を参照してください。
+   詳しくは、「[ チェーン：待機または発砲を忘れる](/help/workfront-fusion/create-scenarios/plan-a-scenario/speed-up-scenarios.md#chain-wait-or-fire-and-forget)」を参照してください。シナリオの高速化の記事を参照してください。
 1. 「**OK**」をクリックして、モジュールを保存します。
 
 >[!NOTE]
@@ -148,6 +140,6 @@ ht-degree: 10%
 
    データの新しいデータ構造を作成するには、「データ構造」フィールドの横にある「**追加**」をクリックし、データ構造を作成します。
 
-   データ構造の作成手順については、[&#x200B; データ構造](/help/workfront-fusion/references/mapping-panel/data-types/data-structures.md)を参照してください。
+   データ構造の作成手順については、[ データ構造](/help/workfront-fusion/references/mapping-panel/data-types/data-structures.md)を参照してください。
 
 1. 「**OK**」をクリックして、モジュールを保存します。
