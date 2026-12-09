@@ -11,10 +11,10 @@ product_v2:
 feature_v2:
   - id: c3a155b4-a54b-4a82-a3d2-c8f0f971673e
     internal-label: Workfront Fusion
-source-git-commit: 01689332f97c15b317e686d11a27cb4dc7e2e8bd
+source-git-commit: c2d18c84c10ee46bc67e41cd11bb04f0d58acd75
 workflow-type: tm+mt
-source-wordcount: '1445'
-ht-degree: 72%
+source-wordcount: '1366'
+ht-degree: 76%
 ---
 # Fusion パフォーマンスガードレール
 
@@ -44,14 +44,6 @@ ht-degree: 72%
 
 * シナリオ内のモジュール数にキャップはありませんが、150 を超えるモジュールを持つシナリオは、Workfront Fusion システムのパフォーマンスに悪影響を与えます。 このため、150 を超えるモジュールを使用したシナリオの作成はお勧めしません。
 * シナリオ名は120文字以内で指定できます。
-
-## 連鎖したシナリオ
-
-* シナリオチェーン機能はBetaにあり、ミッションクリティカルなワークフローには推奨されません。 Betaの機能では、動作が変更され、エッジケースが完全に処理されない場合があります。
-
-  安定した統合を実現するには、HTTP リクエストモジュールを使用してWebhookを介して2番目のシナリオをトリガーすることを検討してください。 このパターンは、完全にサポートされているプリミティブを使用し、各シナリオに独立した実行制御を与えます。
-
-  チェーン付きシナリオを使用する場合は、[複数のシナリオを一緒にチェーン &#x200B;](/help/workfront-fusion/create-scenarios/plan-a-scenario/chain-scenarios.md)する記事の設計ガイダンスと制約を確認してください。
 
 ## 操作
 

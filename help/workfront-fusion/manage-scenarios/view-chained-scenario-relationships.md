@@ -10,20 +10,12 @@ product_v2:
 feature_v2:
   - id: c3a155b4-a54b-4a82-a3d2-c8f0f971673e
     internal-label: Workfront Fusion
-source-git-commit: cc160f0e8c2465b4f102b6d1755088335b2a9fe5
+source-git-commit: c2d18c84c10ee46bc67e41cd11bb04f0d58acd75
 workflow-type: tm+mt
-source-wordcount: '554'
-ht-degree: 18%
+source-wordcount: '482'
+ht-degree: 21%
 ---
 # チェーンされたシナリオ関係を表示および管理する
-
->[!IMPORTANT]
->
->この機能はBetaにあり、ミッションクリティカルな実稼動ワークフローには推奨されません。 Betaの機能では、動作が変更され、エッジケースが完全に処理されない場合があります。
->
->安定した統合を実現するには、HTTP リクエストモジュールを使用してWebhookを介して2番目のシナリオをトリガーすることを検討してください。このパターンでは、完全にサポートされているプリミティブを使用し、各シナリオに独立した実行制御を与えます。
->
->チェーン付きシナリオを使用する場合は、[複数のシナリオをまとめて](/help/workfront-fusion/create-scenarios/plan-a-scenario/chain-scenarios.md)設計ガイダンスを確認してください。
 
 親シナリオと子シナリオ間の関係のマップを作成できます。 マップを使用して、チェーン内の様々なシナリオにジャンプすることもできます。
 
