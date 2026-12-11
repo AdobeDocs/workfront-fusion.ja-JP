@@ -11,9 +11,9 @@ product_v2:
 feature_v2:
   - id: c3a155b4-a54b-4a82-a3d2-c8f0f971673e
     internal-label: Workfront Fusion
-source-git-commit: c2d18c84c10ee46bc67e41cd11bb04f0d58acd75
+source-git-commit: d42b8322e18353d4e0e8313b112880e36e29ab1b
 workflow-type: tm+mt
-source-wordcount: '1701'
+source-wordcount: '1652'
 ht-degree: 9%
 ---
 # 複数のシナリオの連結
@@ -24,13 +24,13 @@ ht-degree: 9%
 
 親シナリオが子シナリオがデータを返すのを待っている場合、その時間は親シナリオのタイムアウトに対してカウントされません。 例えば、親シナリオは5つの子シナリオを呼び出し、それぞれが実行するのに10分かかり、合計50分かかります。 親シナリオ自体のモジュールの実行には15分かかります。 合計65分が経過しても、親シナリオはタイムアウトしません。これは、タイムアウト制限の40分を超えています。
 
-タイムアウトを含むFusionのパフォーマンスガードレールについて詳しくは、[Fusionのパフォーマンスガードレール &#x200B;](/help/workfront-fusion/references/scenarios/fusion-performance-guardrails.md)を参照してください。
+タイムアウトを含むFusionのパフォーマンスガードレールについて詳しくは、[Fusionのパフォーマンスガードレール ](/help/workfront-fusion/references/scenarios/fusion-performance-guardrails.md)を参照してください。
 
-連鎖シナリオを使用して処理を高速化する方法について詳しくは、「[連鎖：待機または待機と無視](/help/workfront-fusion/create-scenarios/plan-a-scenario/speed-up-scenarios.md#chain-wait-or-fire-and-forget)」および「[子シナリオへのファン・アウト &#x200B;](/help/workfront-fusion/create-scenarios/plan-a-scenario/speed-up-scenarios.md#fan-out-to-child-scenarios)」を参照してください。
+連鎖シナリオを使用して処理を高速化する方法について詳しくは、「[連鎖：待機または待機と無視](/help/workfront-fusion/create-scenarios/plan-a-scenario/speed-up-scenarios.md#chain-wait-or-fire-and-forget)」および「[子シナリオへのファン・アウト ](/help/workfront-fusion/create-scenarios/plan-a-scenario/speed-up-scenarios.md#fan-out-to-child-scenarios)」を参照してください。
 
-チェーンモジュールの設定方法については、[&#x200B; チェーンモジュール &#x200B;](/help/workfront-fusion/references/apps-and-modules/tools-and-transformers/chain-modules.md)を参照してください。
+チェーンモジュールの設定方法については、[ チェーンモジュール ](/help/workfront-fusion/references/apps-and-modules/tools-and-transformers/chain-modules.md)を参照してください。
 
-シナリオ内の既存のモジュールを選択して新しい子シナリオに移行する方法については、[&#x200B; モジュールをチェーンに移動](/help/workfront-fusion/manage-scenarios/move-modules-to-a-chain.md)するを参照してください。
+シナリオ内の既存のモジュールを選択して新しい子シナリオに移行する方法については、[ モジュールをチェーンに移動](/help/workfront-fusion/manage-scenarios/move-modules-to-a-chain.md)するを参照してください。
 
 ## 親シナリオと子シナリオ
 
@@ -43,9 +43,9 @@ ht-degree: 9%
 
 Workfront Fusionでは、データ構造を使用して、親シナリオから子シナリオに情報を転送します。 データ構造は、子シナリオで設定されます。 親シナリオから子シナリオを選択すると、子シナリオの入力として使用されるデータ構造のフィールドが親シナリオに表示されます。 これらのフィールドに値をマッピングできます。このフィールドは、トリガーされたときに子シナリオに渡されます。
 
-親シナリオと子シナリオで設定するモジュールについて詳しくは、[&#x200B; チェーンモジュール &#x200B;](/help/workfront-fusion/references/apps-and-modules/tools-and-transformers/chain-modules.md)を参照してください。
+親シナリオと子シナリオで設定するモジュールについて詳しくは、[ チェーンモジュール ](/help/workfront-fusion/references/apps-and-modules/tools-and-transformers/chain-modules.md)を参照してください。
 
-データ構造について詳しくは、[&#x200B; データ構造](/help/workfront-fusion/references/mapping-panel/data-types/data-structures.md)を参照してください。
+データ構造について詳しくは、[ データ構造](/help/workfront-fusion/references/mapping-panel/data-types/data-structures.md)を参照してください。
 
 ## データフロー
 
@@ -67,7 +67,7 @@ Workfront Fusionでは、データ構造を使用して、親シナリオから�
 
 * **時間の延長**：合計処理時間が1つのシナリオの実行制限の40分を超える大規模なバッチ操作にチェーンを使用できます。 ただし、このパターンは慎重に扱ってください。複数の長時間実行中の子シナリオに連鎖する親シナリオには、全体的なタイムアウト境界はありません。 子シナリオがハングしたり、プラットフォームの問題が発生した場合、親はエラーを表示することなく無期限に待機します。
 
-  チェーンを使用して実行時間を延長する前に、バッチサイズを小さくできるか、頻度を増やすか、長いシーケンシャルチェーンを避けるために設計を再構築するかを検討します。 以下の[&#x200B; ベストプラクティス &#x200B;](#best-practices)を参照してください。
+  チェーンを使用して実行時間を延長する前に、バッチサイズを小さくできるか、頻度を増やすか、長いシーケンシャルチェーンを避けるために設計を再構築するかを検討します。 以下の[ ベストプラクティス ](#best-practices)を参照してください。
 
 * **イテレーターの置き換え** イテレーターを子シナリオに置き換えると、イテレーションでメモリ不足エラーが発生する複雑な操作など、メモリ使用量を削減できます。 複雑な操作のために別のシナリオを作成し、イテレータを子シナリオモジュールの呼び出しに置き換えることができます
 
@@ -115,10 +115,6 @@ Workfront Fusionでは、データ構造を使用して、親シナリオから�
 ### エラー処理を使用して応答を確保する
 
 親シナリオは子シナリオからの応答を待ってから続行できるので、エラーが発生した場合でも応答を提供するように子シナリオが構築されていることを確認する必要があります。
-
-### 「トリガーを最後に確定（CTL）」設定は使用しないでください
-
-チェーン付きシナリオで「トリガーを最後に確定（CTL）」設定を使用することはお勧めしません。 チェーンを使用するシナリオで再試行動作が必要な場合は、定義された最大再試行回数を持つエラー処理ルートを使用して明示的に実装します。
 
 ### ネスティングの深さを制限
 
