@@ -164,9 +164,9 @@ AIの最終的な回答をテキストとして返し、その回答を生成し
    <td><p>デフォルトでは、このモジュールはAdobe独自のAI サービスを使用してプロンプトを処理します。キーを選択する必要はありません。</p><p>代わりに独自のAI プロバイダーを使用するには、既存のLLM キーを選択するか、<b>追加</b>をクリックして次の情報を入力して新しいLLM キーを作成します。</p>
     <ul>
      <li><b> キー名</b>：新しいキーの名前を入力します。</li>
-     <li><b>LLM</b>：このキーが関連付けられている大規模言語モデルを選択します。 サポートされているプロバイダーは、OpenAI、Anthropic Claude、Amazon Bedrockです。</li>
+     <li><b>LLM</b>:Selectは、このキーが関連付けられている大規模言語モデルです。 サポートされているプロバイダーは、OpenAI、Anthropic Claude、Amazon Bedrockです。</li>
      <li><b> キー</b>：選択したプロバイダーのAPI キーを入力するか、マッピングします。</li>
-     <li><b> モデル </b>: キーで使用するLLM モデルを選択します。</li>
+     <li><b> モデル </b>: キーが使用するLLM モデルをSelectします。</li>
      <li><b>その他のフィールド </b>: LLMに必要なその他のフィールドの値を入力します。</li>
     </ul>
    </td>
@@ -243,6 +243,6 @@ AIは、プロンプトが実際に要求した場合にのみ、書き込み、
 ## Reference links used while compiling this
 
 * Adobe Marketo Engage MCP server (developer documentation):
-  https://experienceleague.adobe.com/ja/docs/marketo-developer/marketo/mcp-server
+  https://experienceleague.adobe.com/en/docs/marketo-developer/marketo/mcp-server
 
   -->
