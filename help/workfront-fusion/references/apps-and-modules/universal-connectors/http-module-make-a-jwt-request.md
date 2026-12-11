@@ -94,7 +94,7 @@ Adobe Workfront Fusion ライセンスについて詳しくは、[Adobe Workfron
      <tr>
       <td role="rowheader"><p>アルゴリズム</p></td>
       <td>
-       <p>接続の署名アルゴリズムを選択します。</p>
+       <p>Selectは、接続の署名アルゴリズムです。</p>
        <ul>
         <li><code>HS256</code></li>
         <li><code>HS384</code></li>
@@ -140,7 +140,7 @@ Adobe Workfront Fusion ライセンスについて詳しくは、[Adobe Workfron
  <tbody>
   <tr>
    <td role="rowheader"><p>[!UICONTROL Connection]</p></td>
-   <td><p>既存のJWT接続を選択するか、新しいJWT接続を作成します。</p></td>
+   <td><p>既存のJWT接続をSelectするか、新しいJWT接続を作成します。</p></td>
   </tr>
   <tr>
    <td role="rowheader"><p>[!UICONTROL URL]</p></td>

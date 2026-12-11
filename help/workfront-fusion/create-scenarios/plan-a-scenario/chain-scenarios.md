@@ -11,9 +11,9 @@ product_v2:
 feature_v2:
   - id: c3a155b4-a54b-4a82-a3d2-c8f0f971673e
     internal-label: Workfront Fusion
-source-git-commit: c2d18c84c10ee46bc67e41cd11bb04f0d58acd75
+source-git-commit: d42b8322e18353d4e0e8313b112880e36e29ab1b
 workflow-type: tm+mt
-source-wordcount: '1701'
+source-wordcount: '1652'
 ht-degree: 9%
 ---
 # 複数のシナリオの連結
@@ -115,10 +115,6 @@ Workfront Fusionでは、データ構造を使用して、親シナリオから�
 ### エラー処理を使用して応答を確保する
 
 親シナリオは子シナリオからの応答を待ってから続行できるので、エラーが発生した場合でも応答を提供するように子シナリオが構築されていることを確認する必要があります。
-
-### 「トリガーを最後に確定（CTL）」設定は使用しないでください
-
-チェーン付きシナリオで「トリガーを最後に確定（CTL）」設定を使用することはお勧めしません。 チェーンを使用するシナリオで再試行動作が必要な場合は、定義された最大再試行回数を持つエラー処理ルートを使用して明示的に実装します。
 
 ### ネスティングの深さを制限
 
