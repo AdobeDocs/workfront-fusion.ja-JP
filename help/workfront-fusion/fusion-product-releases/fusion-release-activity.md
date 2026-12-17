@@ -23,9 +23,9 @@ feature_v2:
 subfeature_v2:
   - id: a29813d3-f0cc-4b60-9396-13b558370803
     internal-label: Product announcements
-source-git-commit: d8a4d29bc8884fe565350cd270f87744e6764ecb
+source-git-commit: 3e8e8c5cc9f8459cabcd997245b5f2162baf8b98
 workflow-type: tm+mt
-source-wordcount: '1712'
+source-wordcount: '1721'
 ht-degree: 79%
 ---
 # Adobe Workfront Fusion リリースアクティビティの概要
@@ -36,6 +36,7 @@ Adobe Workfront Fusion は、アプリと web サービスをシームレスに�
 
 ### 2026年12月
 
+* [Workfront Fusion リリースアクティビティ：2026年12月14日の週](/help/workfront-fusion/fusion-product-releases/fusion-releases-2026/fusion-2026-12-14.md)
 * [Workfront Fusion リリースアクティビティ：2026年12月7日の週](/help/workfront-fusion/fusion-product-releases/fusion-releases-2026/fusion-2026-12-7.md)
 
 ### 2026年11月
