@@ -16,10 +16,10 @@ feature_v2:
 topic_v2:
   - id: a004cc84-67b9-4a33-a3a7-8ec7273ef4dc
     internal-label: Metadata
-source-git-commit: 759bfd6f1cf59e597053db18c69f4aa724f60049
+source-git-commit: 6baa067b8dd78044868c6fbb6a93365fb47cec84
 workflow-type: tm+mt
-source-wordcount: '549'
-ht-degree: 87%
+source-wordcount: '557'
+ht-degree: 86%
 ---
 # Fusion アプリケーションとそのモジュールの参照：記事インデックス
 
@@ -49,6 +49,7 @@ Fusion には、アドビの多くの製品とサービス用コネクターが�
 
 * [Adobe App Builder モジュール](/help/workfront-fusion/references/apps-and-modules/adobe-connectors/adobe-app-builder.md)
 * [Adobe Acrobat Sign モジュール](/help/workfront-fusion/references/apps-and-modules/adobe-connectors/adobe-sign-modules.md)
+* [Acrobatモジュールのアナライザ](/help/workfront-fusion/references/apps-and-modules/adobe-connectors/analyzer-in-acrobat-modules.md)
 * [Adobe Authenticator モジュール](/help/workfront-fusion/references/apps-and-modules/adobe-connectors/adobe-authenticator-modules.md)
 * [Adobe Campaign モジュール](/help/workfront-fusion/references/apps-and-modules/adobe-connectors/adobe-campaign-classic-connector.md)
 * [Adobe Content Tagger modules](/help/workfront-fusion/references/apps-and-modules/adobe-connectors/content-tagging-modules.md)
@@ -105,6 +106,7 @@ Fusion には、多くのサードパーティアプリケーション用コネ�
 * [メールモジュール](/help/workfront-fusion/references/apps-and-modules/third-party-connectors/email-modules.md)
 * [Figma モジュール](/help/workfront-fusion/references/apps-and-modules/third-party-connectors/figma-modules.md)
 * [GitHub モジュール](/help/workfront-fusion/references/apps-and-modules/third-party-connectors/github.md)
+* [GitHub Copilot エージェントモジュール](/help/workfront-fusion/references/apps-and-modules/third-party-connectors/github-copilot-agent-modules.md)
 * [GitLab モジュール](/help/workfront-fusion/references/apps-and-modules/third-party-connectors/gitlab-modules.md)
 * [Gmail モジュール](/help/workfront-fusion/references/apps-and-modules/third-party-connectors/gmail-modules.md)
 * [Google カレンダーモジュール](/help/workfront-fusion/references/apps-and-modules/third-party-connectors/google-calendar-modules.md)

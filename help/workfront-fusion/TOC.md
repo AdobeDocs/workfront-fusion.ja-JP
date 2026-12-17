@@ -3,9 +3,9 @@ user-guide-title: Adobe Workfront Fusion ドキュメント
 breadcrumb-title: Adobe Workfront Fusion
 user-guide-description: 組織で Adobe Workfront Fusion を実装し、効果的に使用する方法を学ぶには、本ドキュメント、チュートリアル、その他のリソースを使用します。
 nudge: true
-source-git-commit: b019326033b723009e641739eeecbab4ce70df57
+source-git-commit: 6baa067b8dd78044868c6fbb6a93365fb47cec84
 workflow-type: tm+mt
-source-wordcount: '2880'
+source-wordcount: '2897'
 ht-degree: 45%
 ---
 
@@ -15,6 +15,7 @@ ht-degree: 45%
 * Fusion リリースアクティビティ {#fusion-release-activity}
   * [Adobe Workfront Fusion リリースアクティビティ](/help/workfront-fusion/fusion-product-releases/fusion-release-activity.md)
   * Fusion リリース - 2026 {#fusion-releases-2026}
+    * [Workfront Fusion リリースアクティビティ：2026年12月14日の週](/help/workfront-fusion/fusion-product-releases/fusion-releases-2026/fusion-2026-12-14.md)
     * [Workfront Fusion リリースアクティビティ：2026年12月7日の週](/help/workfront-fusion/fusion-product-releases/fusion-releases-2026/fusion-2026-12-7.md)
     * [Workfront Fusion リリースアクティビティ：2026年11月30日の週](/help/workfront-fusion/fusion-product-releases/fusion-releases-2026/fusion-2026-11-30.md)
     * [Workfront Fusion リリースアクティビティ：2026年11月23日の週](/help/workfront-fusion/fusion-product-releases/fusion-releases-2026/fusion-2026-11-23.md)
@@ -417,6 +418,7 @@ ht-degree: 45%
     * Adobe コネクター {#adobe-connectors}
       * [Adobe App Builder モジュール](/help/workfront-fusion/references/apps-and-modules/adobe-connectors/adobe-app-builder.md)
       * [Adobe Acrobat Sign モジュール](/help/workfront-fusion/references/apps-and-modules/adobe-connectors/adobe-sign-modules.md)
+      * [Acrobatモジュールのアナライザ](/help/workfront-fusion/references/apps-and-modules/adobe-connectors/analyzer-in-acrobat-modules.md)
       * [Adobe Authenticator モジュール](/help/workfront-fusion/references/apps-and-modules/adobe-connectors/adobe-authenticator-modules.md)
       * [Adobe Campaign モジュール](/help/workfront-fusion/references/apps-and-modules/adobe-connectors/adobe-campaign-classic-connector.md)
       * [Adobe Content Tagger modules](/help/workfront-fusion/references/apps-and-modules/adobe-connectors/content-tagging-modules.md)
@@ -469,6 +471,7 @@ ht-degree: 45%
       * [メールモジュール](/help/workfront-fusion/references/apps-and-modules/third-party-connectors/email-modules.md)
       * [Figma モジュール](/help/workfront-fusion/references/apps-and-modules/third-party-connectors/figma-modules.md)
       * [GitHub モジュール](/help/workfront-fusion/references/apps-and-modules/third-party-connectors/github.md)
+      * [GitHub Copilot エージェントモジュール](/help/workfront-fusion/references/apps-and-modules/third-party-connectors/github-copilot-agent-modules.md)
       * [GitLab モジュール](/help/workfront-fusion/references/apps-and-modules/third-party-connectors/gitlab-modules.md)
       * [Gmail モジュール](/help/workfront-fusion/references/apps-and-modules/third-party-connectors/gmail-modules.md)
       * [Google カレンダーモジュール](/help/workfront-fusion/references/apps-and-modules/third-party-connectors/google-calendar-modules.md)
