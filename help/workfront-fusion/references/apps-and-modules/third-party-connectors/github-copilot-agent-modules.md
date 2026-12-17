@@ -160,14 +160,14 @@ Workfront Fusionは、[!DNL GitHub]が使用可能な更新トークンを発行
  <tbody>
   <tr>
    <td role="rowheader">[!UICONTROL Authentication]</td>
-   <td>使用する接続の種類はSelectです：<b>[!UICONTROL GitHub OAuth]</b> （デフォルト）または<b>[!UICONTROL GitHubきめ細かいトークン ]</b>。</td>
+   <td>使用する接続の種類はSelectです：<b>[!UICONTROL GitHub OAuth]</b> （デフォルト）または<b>[!UICONTROL GitHubきめ細かいトークン &#x200B;]</b>。</td>
   </tr>
   <tr>
    <td role="rowheader">[!UICONTROL Connection]</td>
    <td>Selectは、選択した種類の[!DNL GitHub]接続です。 [!DNL GitHub Copilot Agent]をWorkfront Fusionに接続する手順については、この記事の「<a href="#connect-github-copilot-agent-to-workfront-fusion" class="MCXref xref">GitHub Copilot AgentをWorkfront Fusionに接続する</a>」を参照してください。</td>
   </tr>
   <tr>
-   <td role="rowheader">[!UICONTROL プロンプト ]</td>
+   <td role="rowheader">[!UICONTROL プロンプト &#x200B;]</td>
    <td>
     <p>送信するテキストを入力またはマッピングします。 プロンプトは空白にできず、UTF-8 データの32 KiBを超えることはできません。 制限は、文字ではなくバイトに基づいています。</p>
     <p>プロンプトが[!DNL GitHub]および[!DNL Copilot]に送信されます。</p>
@@ -178,7 +178,7 @@ Workfront Fusionは、[!DNL GitHub]が使用可能な更新トークンを発行
    <td>Selectモデル。 モデルのリストは、[!DNL GitHub] アカウントによって異なります。 デフォルトは<b>[!UICONTROL Automatic]</b>です。 <b>[!UICONTROL Automatic]</b>を選択した場合、どのモデルが使用されたかはモジュールから報告されません。</td>
   </tr>
   <tr>
-   <td role="rowheader">[!UICONTROL実行モード ]</td>
+   <td role="rowheader">[!UICONTROL 実行モード &#x200B;]</td>
    <td>
     <p>モジュールの実行方法をSelectで指定します。</p>
     <ul>
@@ -190,11 +190,11 @@ Workfront Fusionは、[!DNL GitHub]が使用可能な更新トークンを発行
    </td>
   </tr>
   <tr>
-   <td role="rowheader">[!UICONTROL GitHub リポジトリ ]</td>
+   <td role="rowheader">[!UICONTROL GitHub リポジトリ &#x200B;]</td>
    <td><b>[!UICONTROL Start on GitHub]</b>を選択した場合は、フォーム <code>owner/repository</code>にリポジトリを入力します。 URLやGitLab リポジトリは入力しないでください。</td>
   </tr>
   <tr>
-   <td role="rowheader">[!UICONTROL ブランチ ]</td>
+   <td role="rowheader">[!UICONTROL ブランチ &#x200B;]</td>
    <td><b>[!UICONTROL Start on GitHub]</b>を選択した場合は、タスクに関連付ける[!DNL GitHub] ブランチの名前を入力します。 このフィールドを空白のままにすると、デフォルトのブランチが使用されます。 このフィールドはブランチを作成しません。</td>
   </tr>
  </tbody>
@@ -242,55 +242,55 @@ Workfront Fusionは、[!DNL GitHub]が使用可能な更新トークンを発行
    <td><b>説明</b></td>
   </tr>
   <tr>
-   <td role="rowheader">[!UICONTROL実行ID]</td>
+   <td role="rowheader">[!UICONTROL 実行ID]</td>
    <td>はい</td>
    <td>はい</td>
    <td>Wait in Fusionの場合は、ローカルセッションのIDです。 GitHubで開始するには、送信された[!DNL GitHub] タスクのID。</td>
   </tr>
   <tr>
-   <td role="rowheader">[!UICONTROL コネクタのステータス ]</td>
+   <td role="rowheader">[!UICONTROL コネクタのステータス &#x200B;]</td>
    <td><code>completed</code></td>
    <td><code>submitted</code></td>
    <td>モジュールの結果。 これは、[!DNL GitHub] タスクの最終状態ではありません。</td>
   </tr>
   <tr>
-   <td role="rowheader">[!UICONTROL応答テキスト （待機） ]</td>
+   <td role="rowheader">[!UICONTROL 応答テキスト （待機） &#x200B;]</td>
    <td>はい</td>
    <td>いいえ</td>
    <td>[!DNL Copilot]が生成したテキスト。</td>
   </tr>
   <tr>
-   <td role="rowheader">[!UICONTROL リクエスト済みモデル （待機） ]</td>
+   <td role="rowheader">[!UICONTROL リクエスト済みモデル （待機） &#x200B;]</td>
    <td>はい</td>
    <td>いいえ</td>
    <td>リクエストされたモデルのID。 <code>auto</code>かもしれません。 [!DNL GitHub]が使用したモデルとは限りません。</td>
   </tr>
   <tr>
-   <td role="rowheader">[!UICONTROL GitHub リポジトリ ]</td>
+   <td role="rowheader">[!UICONTROL GitHub リポジトリ &#x200B;]</td>
    <td>いいえ</td>
    <td>はい</td>
    <td>入力したリポジトリ。</td>
   </tr>
   <tr>
-   <td role="rowheader">[!UICONTROL GitHub タスク URL （指定された場合） ]</td>
+   <td role="rowheader">[!UICONTROL GitHub タスク URL （指定された場合） &#x200B;]</td>
    <td>いいえ</td>
    <td>時々</td>
    <td>[!DNL GitHub]がタスクを提供する場合のタスクのURL。 実行IDからタスク URLを作成しないでください。</td>
   </tr>
   <tr>
-   <td role="rowheader">[!UICONTROLは次の場所で開始しました]</td>
+   <td role="rowheader">[!UICONTROL は次の場所で開始しました]</td>
    <td>はい</td>
    <td>いいえ</td>
    <td>操作が開始されたとき。</td>
   </tr>
   <tr>
-   <td role="rowheader">[!UICONTROL Completed at （Wait） ]</td>
+   <td role="rowheader">[!UICONTROL Completed at （Wait） &#x200B;]</td>
    <td>はい</td>
    <td>いいえ</td>
    <td>回答が完了した時点です。</td>
   </tr>
   <tr>
-   <td role="rowheader">[!UICONTROL Submitted at （Start） ]</td>
+   <td role="rowheader">[!UICONTROL Submitted at （Start） &#x200B;]</td>
    <td>いいえ</td>
    <td>はい</td>
    <td>タスクが提出されたとき。 タスクが完了したのは時間ではありません。</td>
@@ -312,18 +312,18 @@ Workfront Fusionは、[!DNL GitHub]が使用可能な更新トークンを発行
  <tbody>
   <tr>
    <td role="rowheader">[!UICONTROL Authentication]</td>
-   <td>使用する接続の種類はSelectです：<b>[!UICONTROL GitHub OAuth]</b>または<b>[!UICONTROL GitHubきめ細かいトークン ]</b>。</td>
+   <td>使用する接続の種類はSelectです：<b>[!UICONTROL GitHub OAuth]</b>または<b>[!UICONTROL GitHubきめ細かいトークン &#x200B;]</b>。</td>
   </tr>
   <tr>
    <td role="rowheader">[!UICONTROL Connection]</td>
    <td>Selectは[!DNL GitHub]接続です。 [!DNL GitHub] IDは、タスクとリポジトリを表示できる必要があります。</td>
   </tr>
   <tr>
-   <td role="rowheader">[!UICONTROL GitHub リポジトリ ]</td>
+   <td role="rowheader">[!UICONTROL GitHub リポジトリ &#x200B;]</td>
    <td>タスクが含まれているリポジトリをフォーム <code>owner/repository</code>に入力します。</td>
   </tr>
   <tr>
-   <td role="rowheader">[!UICONTROL実行ID]</td>
+   <td role="rowheader">[!UICONTROL 実行ID]</td>
    <td>タスクの開始時に<b>[!UICONTROL Process a prompt]</b> モジュールが返した実行IDを入力またはマッピングします。</td>
   </tr>
  </tbody>
@@ -336,11 +336,11 @@ Workfront Fusionは、[!DNL GitHub]が使用可能な更新トークンを発行
  <col>
  <tbody>
   <tr>
-   <td role="rowheader">[!UICONTROL実行ID]</td>
+   <td role="rowheader">[!UICONTROL 実行ID]</td>
    <td>リクエストした実行ID。</td>
   </tr>
   <tr>
-   <td role="rowheader">[!UICONTROL GitHub リポジトリ ]</td>
+   <td role="rowheader">[!UICONTROL GitHub リポジトリ &#x200B;]</td>
    <td>選択したリポジトリ。</td>
   </tr>
   <tr>
@@ -352,7 +352,7 @@ Workfront Fusionは、[!DNL GitHub]が使用可能な更新トークンを発行
    <td>タスクの状態は、[!DNL GitHub]が報告するとまったく同じです。 このフィールドは、使用可能な状態がない場合は返されません。 欠落またはアイドル状態は、タスクが完了したことを意味しません。</td>
   </tr>
   <tr>
-   <td role="rowheader">[!UICONTROLは次の場所で開始しました]</td>
+   <td role="rowheader">[!UICONTROL は次の場所で開始しました]</td>
    <td>タスクが開始されたことを[!DNL GitHub]が報告した時間。</td>
   </tr>
   <tr>
