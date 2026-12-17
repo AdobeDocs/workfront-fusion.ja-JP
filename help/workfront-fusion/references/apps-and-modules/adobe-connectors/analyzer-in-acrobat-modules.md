@@ -142,7 +142,7 @@ Adobe Workfront Fusion ライセンスについて詳しくは、[Adobe Workfron
 * [抽出された値の取得](#get-extracted-values)
 * [ドキュメントをアップロード](#upload-a-document)
 
-#### [!UICONTROL  ドキュメントを検索]
+#### [!UICONTROL &#x200B; ドキュメントを検索]
 
 このモジュールは、ドキュメントを検索するか、処理ステータスを取得します。
 
@@ -175,7 +175,7 @@ Adobe Workfront Fusion ライセンスについて詳しくは、[Adobe Workfron
    <td>ドキュメントの送信元のコネクタのIDを入力またはマッピングします。</td> 
   </tr> 
   <tr> 
-   <td role="rowheader">[!UICONTROL属性ID]</td>
+   <td role="rowheader">[!UICONTROL 属性ID]</td>
    <td>ドキュメントをフィルタリングする各属性について、<b>項目を追加</b>をクリックし、属性のIDを入力またはマッピングします。</td> 
   </tr> 
   <tr> 
@@ -208,7 +208,7 @@ Adobe Workfront Fusion ライセンスについて詳しくは、[Adobe Workfron
  </tbody> 
 </table>
 
-#### [!UICONTROL  ドキュメントをアップロード ]
+#### [!UICONTROL &#x200B; ドキュメントをアップロード &#x200B;]
 
 このモジュールは、処理用に文書を[!DNL Analyzer in Acrobat]にアップロードします。
 
