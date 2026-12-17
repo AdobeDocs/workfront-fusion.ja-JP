@@ -16,10 +16,10 @@ topic_v2:
     internal-label: Metadata
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: cb90aa39325068566e17bbb102969a537e527dc2
+source-git-commit: 76135cf3f4591ad9462c59ba780abd5fd492f8cf
 workflow-type: tm+mt
-source-wordcount: '4353'
-ht-degree: 15%
+source-wordcount: '4415'
+ht-degree: 14%
 ---
 # Veeva Vault モジュール
 
@@ -75,7 +75,7 @@ Veeva Vault モジュールを使用するには、Veeva Vault アカウント�
 
 Veeva Vault モジュール内から直接Veeva Vault アカウントへの接続を作成できます。
 
-接続を作成する際に、パスワードを使用するか、OAuth2認証を使用するかを選択できます。
+接続を作成する際に、パスワードを使用するか、OAuth2認証を使用するかを選択できます。 OAuth2接続タイプは2つあります。 1つはクライアント資格情報の付与タイプを使用し、もう1つは認証コードの付与タイプを使用します。
 
 ### ユーザー名とパスワードを使用してVeeva Vaultに接続
 
@@ -114,8 +114,15 @@ Veeva Vault モジュール内から直接Veeva Vault アカウントへの接�
 
 ### OAuth2認証を使用してVeeva Vaultに接続する
 
+Veeva Vaultには2つのOAuth2接続タイプがあります。 Select認証要件に一致する接続タイプ：
+
+* `Veeva Oauth 2`: クライアント資格情報の付与タイプを使用します。
+* `Veeva Oauth 2 (authorization code)`：認証コード付与タイプを使用します。
+
+フィールドは両方の接続タイプで同じです。
+
 1. どのVeeva Vault モジュールでも、「接続」フィールドの横にある「**追加**」をクリックします。
-1. 「**接続タイプ**」フィールドで「`Veeva Oauth 2`」を選択します。
+1. **接続タイプ** フィールドで、`Veeva Oauth 2`または`Veeva Oauth 2 (authorization code)`を選択します。
 1. 次のフィールドに入力します。
 
    <table style="table-layout:auto"> 
@@ -128,7 +135,7 @@ Veeva Vault モジュール内から直接Veeva Vault アカウントへの接�
       </tr> 
       <tr> 
        <td role="rowheader">認証サーバープロバイダー</td> 
-       <td> <p>この認証に使用するプロバイダーを選択します。</p> 
+       <td> <p>Selectこの認証に使用するプロバイダー。</p> 
        <p><b> メモ：</b> Veeva Vaultは、AzureがAuthorization Server Providerとして選択されている場合、Azure AD クライアント資格情報を使用します。</p>
        </td> 
       </tr> 
@@ -234,11 +241,11 @@ Veeva Vault モジュールを設定すると、Workfront Fusionには以下の�
   </tr> 
   <tr> 
    <td role="rowheader"> <p>タイプ</p> </td> 
-   <td> <p>ドキュメント、バインダー、またはテンプレートを作成するかどうかを選択します。</p> </td> 
+   <td> <p>ドキュメント、バインダー、テンプレートのいずれを作成する場合でも、Selectを使用します。</p> </td> 
   </tr> 
   <tr> 
-   <td role="rowheader">  <p>フィールドを選択</p> </td> 
-   <td> <p>データを入力するフィールドを選択し、それらのフィールドにデータを入力します。</td> 
+   <td role="rowheader">  <p>Select フィールド</p> </td> 
+   <td> <p>データを入力するフィールドをSelectし、それらのフィールドにデータを入力します。</td> 
   </tr> 
  </tbody> 
 </table>
@@ -261,7 +268,7 @@ Veeva Vault モジュールを設定すると、Workfront Fusionには以下の�
   </tr> 
   <tr> 
    <td role="rowheader"><p>バージョン</p> </td> 
-   <td> <p>リレーションシップを作成するバージョンのIDを選択またはマッピングします。</td> 
+   <td> <p>リレーションシップを作成するバージョンのIDをSelectまたはマッピングします。</td> 
   </tr> 
   <tr> 
    <td role="rowheader"> <p>ターゲットドキュメント ID</p> </td> 
@@ -309,7 +316,7 @@ Veeva Vault モジュールを設定すると、Workfront Fusionには以下の�
  <tbody> 
   <tr> 
    <td role="rowheader">注釈タイプ </td> 
-   <td> <p>作成する注釈のタイプを選択します。</p> </td> 
+   <td> <p>Selectは、作成する注釈の種類です。</p> </td> 
   </tr> 
   <tr> 
    <td role="rowheader"> <p>タイプ</p> </td> 
@@ -344,8 +351,8 @@ Veeva Vault モジュールを設定すると、Workfront Fusionには以下の�
    <td> <p>参照を使用すると、注釈で外部ソースを参照できます。 注釈に追加する各参照について、<b>項目を追加</b>をクリックし、参照のタイプ、文書のバージョン ID、および注釈を入力します。</p> </td> 
   </tr> 
   <tr> 
-   <td role="rowheader"> <p>フィールドを選択</p> </td> 
-   <td> <p>値を指定するフィールドを選択し、各フィールドに値を入力します。 使用可能なフィールドは、注釈タイプによって異なります。</p> </td> 
+   <td role="rowheader"> <p>Select フィールド</p> </td> 
+   <td> <p>値を指定するフィールドをSelectし、各フィールドに値を入力します。 使用可能なフィールドは、注釈タイプによって異なります。</p> </td> 
   </tr> 
  </tbody> 
 </table>
@@ -365,7 +372,7 @@ Veeva Vault モジュールを設定すると、Workfront Fusionには以下の�
   </tr> 
   <tr> 
    <td role="rowheader"> <p>タイプ</p> </td> 
-   <td> <p>テンプレートとドキュメントのどちらを作成するかを選択します。</p> </td> 
+   <td> <p>テンプレートとドキュメントのどちらを作成する場合でも、Selectを使用します。</p> </td> 
   </tr> 
   <tr> 
    <td role="rowheader">  <p>ファイルデータ</p> </td> 
@@ -388,7 +395,7 @@ Veeva Vault モジュールを設定すると、Workfront Fusionには以下の�
   </tr> 
   <tr> 
    <td role="rowheader"> <p>入力タイプ</p> </td> 
-   <td> <p>これらの関係を作成するために提供する入力のタイプを選択します。</p> <ul><li>CSV</li><li>JSON</li></ul></td> 
+   <td> <p>Selectは、これらの関係を作成するために提供する入力タイプです。</p> <ul><li>CSV</li><li>JSON</li></ul></td> 
   </tr> 
   <tr> 
    <td role="rowheader"> <p>ファイルデータ</p> </td> 
@@ -452,11 +459,11 @@ Veeva Vault モジュールを設定すると、Workfront Fusionには以下の�
   </tr> 
   <tr> 
    <td role="rowheader"> <p>タイプ</p> </td> 
-   <td> <p>ドキュメント、バインダー、またはテンプレートを削除するかどうかを選択します。</p> </td> 
+   <td> <p>ドキュメント、バインダー、テンプレートのいずれを削除する場合でも、Selectを使用します。</p> </td> 
   </tr> 
   <tr> 
    <td role="rowheader"><p>文書ID / バインダーID / テンプレート名</p> </td> 
-   <td> <p>削除する項目を選択します。</td> 
+   <td> <p>削除する項目をSelectします。</td> 
   </tr> 
  </tbody> 
 </table>
@@ -479,7 +486,7 @@ Veeva Vault モジュールを設定すると、Workfront Fusionには以下の�
   </tr> 
   <tr> 
    <td role="rowheader"><p>バージョン</p> </td> 
-   <td> <p>リレーションシップを削除するバージョンのIDを選択またはマッピングします。</td> 
+   <td> <p>リレーションシップを削除するバージョンのIDをSelectまたはマッピングします。</td> 
   </tr> 
   <tr> 
    <td role="rowheader"><p>関係ID</p> </td> 
@@ -529,7 +536,7 @@ Veeva Vault モジュールを設定すると、Workfront Fusionには以下の�
   </tr> 
   <tr> 
    <td role="rowheader"> <p>入力タイプ</p> </td> 
-   <td> <p>これらの関係を削除するために提供する入力のタイプを選択します。</p> <ul><li>CSV</li><li>JSON</li></ul></td> 
+   <td> <p>Selectは、これらのリレーションシップを削除するために提供する入力タイプです。</p> <ul><li>CSV</li><li>JSON</li></ul></td> 
   </tr> 
   <tr> 
    <td role="rowheader"> <p>ファイルデータ</p> </td> 
@@ -556,11 +563,11 @@ Veeva Vault モジュールを設定すると、Workfront Fusionには以下の�
   </tr> 
   <tr> 
    <td role="rowheader"> <p>タイプ</p> </td> 
-   <td> <p>ドキュメントまたはテンプレートをダウンロードするかどうかを選択します。</p> </td> 
+   <td> <p>ドキュメントまたはテンプレートをダウンロードするかどうかに関するSelect。</p> </td> 
   </tr> 
   <tr> 
    <td role="rowheader"> <p>ダウンロードタイプ</p> </td> 
-   <td> <p>ドキュメントをダウンロードするか、ドキュメントのバージョンをダウンロードするかを選択します。</p> </td> 
+   <td> <p>Selectを使用して、ドキュメントをダウンロードするか、ドキュメントのバージョンをダウンロードするかを指定します。</p> </td> 
   </tr> 
   <tr> 
    <td role="rowheader"><p>文書ID / テンプレート名</p> </td> 
@@ -591,7 +598,7 @@ Veeva Vault モジュールを設定すると、Workfront Fusionには以下の�
   </tr> 
   <tr> 
    <td role="rowheader"> <p>タイプ</p> </td> 
-   <td> <p>ドキュメント、バインダー、またはテンプレートを削除するかどうかを選択します。</p> </td> 
+   <td> <p>ドキュメント、バインダー、テンプレートのいずれを削除する場合でも、Selectを使用します。</p> </td> 
   </tr> 
   <tr> 
    <td role="rowheader"><p>ソース</p> </td> 
@@ -626,11 +633,11 @@ Veeva Vault モジュールを設定すると、Workfront Fusionには以下の�
   </tr> 
   <tr> 
    <td role="rowheader"> <p>タイプ</p> </td> 
-   <td> <p>ドキュメント、バインダー、またはテンプレートのデータを取得するかどうかを選択します。</p> </td> 
+   <td> <p>Select ドキュメント、バインダー、またはテンプレートのデータを取得するかどうか。</p> </td> 
   </tr> 
   <tr> 
    <td role="rowheader"><p>文書ID / バインダーID / テンプレート名</p> </td> 
-   <td> <p>データを取得するフィールドを選択します。</td> 
+   <td> <p>データを取得するフィールドをSelectします。</td> 
   </tr> 
  </tbody> 
 </table>
@@ -649,11 +656,11 @@ Veeva Vault モジュールを設定すると、Workfront Fusionには以下の�
   </tr> 
   <tr> 
    <td role="rowheader"> <p>ドキュメント ID</p> </td> 
-   <td> <p>注釈を取得するドキュメントを選択するか、マッピングします。 </p> </td> 
+   <td> <p>注釈を取得するドキュメントをSelectまたはマップします。 </p> </td> 
   </tr> 
   <tr> 
    <td role="rowheader"><p>バージョン</p> </td> 
-   <td> <p>注釈を取得するバージョンのIDを選択またはマッピングします。</td> 
+   <td> <p>Selectを使用するか、注釈を取得するバージョンのIDをマッピングします。</td> 
   </tr> 
   <tr> 
    <td role="rowheader">返される注釈の最大数</td> 
@@ -676,11 +683,11 @@ Veeva Vault モジュールを設定すると、Workfront Fusionには以下の�
   </tr> 
   <tr> 
    <td role="rowheader"> <p>ドキュメント ID</p> </td> 
-   <td> <p>関係を取得するドキュメントを選択またはマッピングします。 </p> </td> 
+   <td> <p>関連を取得するドキュメントをSelectまたはマップ化します。 </p> </td> 
   </tr> 
   <tr> 
    <td role="rowheader"><p>バージョン</p> </td> 
-   <td> <p>関係を取得するバージョンのIDを選択またはマッピングします。</td> 
+   <td> <p>Selectまたはリレーションシップを取得するバージョンのIDをマッピングします。</td> 
   </tr> 
   <tr> 
    <td role="rowheader">返される関係の最大数</td> 
@@ -703,19 +710,19 @@ Veeva Vault モジュールを設定すると、Workfront Fusionには以下の�
   </tr> 
   <tr> 
    <td role="rowheader"> <p>タイプ</p> </td> 
-   <td> <p>ドキュメントまたはバインダーに対してアクションを実行するかどうかを選択します。</p> </td> 
+   <td> <p>ドキュメントまたはバインダーに対してアクションを実行するかどうかに関するSelect。</p> </td> 
   </tr> 
   <tr> 
    <td role="rowheader"><p>ドキュメント/バインダー</p> </td> 
-   <td> <p>アクションを実行するドキュメントまたはバインダーを選択します。</td> 
+   <td> <p>アクションを実行するドキュメントまたはバインダーをSelectします。</td> 
   </tr> 
   <tr> 
    <td role="rowheader"><p>ドキュメントのバージョン/バインダーバージョン</p> </td> 
-   <td> <p>アクションを実行するドキュメントまたはバインダーを選択します。</td> 
+   <td> <p>アクションを実行するドキュメントまたはバインダーをSelectします。</td> 
   </tr> 
   <tr> 
    <td role="rowheader"><p>アクション</p> </td> 
-   <td> <p>ドキュメントまたはバインダーで実行するアクションを選択します。</td> 
+   <td> <p>Select ドキュメントまたはバインダーに対して実行するアクション。</td> 
   </tr> 
  </tbody> 
 </table>
@@ -734,7 +741,7 @@ Veeva Vault モジュールを設定すると、Workfront Fusionには以下の�
   </tr> 
   <tr> 
    <td role="rowheader"> <p>タイプ</p> </td> 
-   <td> <p>ドキュメント、バインダー、テンプレートのいずれかを一覧表示するかどうかを選択します。</p> </td> 
+   <td> <p>Selectでは、ドキュメント、バインダ、テンプレートのいずれを一覧表示するかを指定できます。</p> </td> 
   </tr> 
   <tr> 
    <td role="rowheader">返される結果の最大数</td> 
@@ -795,7 +802,7 @@ Veeva Vault モジュールを設定すると、Workfront Fusionには以下の�
   </tr> 
   <tr> 
    <td role="rowheader"> <p>タイプ</p> </td> 
-   <td> <p>テンプレートとドキュメントのどちらを作成するかを選択します</p> </td> 
+   <td> <p>Selectでは、テンプレートやドキュメントなどの</p> </td> 
   </tr> 
   <tr> 
    <td role="rowheader">  <p>ファイルデータ</p> </td> 
@@ -818,7 +825,7 @@ Veeva Vault モジュールを設定すると、Workfront Fusionには以下の�
   </tr> 
   <tr> 
    <td role="rowheader"> <p>タイプ</p> </td> 
-   <td> <p>ドキュメント、ドキュメントのバージョン、バインダーまたはテンプレートを作成するかどうかを選択します。</p> </td> 
+   <td> <p>Select ドキュメント、ドキュメントバージョン、バインダー、テンプレートのいずれを作成する場合でも指定できます。</p> </td> 
   </tr> 
   <tr> 
    <td role="rowheader"> <p>ID/名前</p> </td> 
@@ -829,8 +836,8 @@ Veeva Vault モジュールを設定すると、Workfront Fusionには以下の�
    <td> <p>更新するオブジェクトのIDまたは名前を入力またはマッピングします。</p> </td> 
   </tr> 
    <tr> 
-   <td role="rowheader">  <p>フィールドを選択</p> </td> 
-   <td> <p>データを入力するフィールドを選択し、それらのフィールドにデータを入力します。</td> 
+   <td role="rowheader">  <p>Select フィールド</p> </td> 
+   <td> <p>データを入力するフィールドをSelectし、それらのフィールドにデータを入力します。</td> 
   </tr> 
  </tbody> 
 </table>
@@ -857,7 +864,7 @@ Veeva Vault モジュールを設定すると、Workfront Fusionには以下の�
   </tr> 
   <tr> 
    <td role="rowheader"> <p>タイプ</p> </td> 
-   <td> <p>レコードを作成またはコピーするか、レコードをディープコピーするかを選択します。</p> </td> 
+   <td> <p>Select レコードを作成またはコピーするか、レコードをディープコピーするかどうか。</p> </td> 
   </tr> 
   <tr> 
    <td role="rowheader">移行モード</td> 
@@ -896,15 +903,15 @@ Veeva Vault モジュールを設定すると、Workfront Fusionには以下の�
   </tr> 
   <tr> 
    <td role="rowheader"> <p>タイプ</p> </td> 
-   <td> <p>レコードを削除するか、レコードをカスケードで削除するかを選択します。</p> </td> 
+   <td> <p>レコードを削除するか、レコードをカスケードで削除するかをSelectします。</p> </td> 
   </tr> 
   <tr> 
    <td role="rowheader">オブジェクト名</td> 
-   <td>削除するオブジェクトを選択します。</td> 
+   <td>削除するオブジェクトをSelectします。</td> 
   </tr> 
   <tr> 
    <td role="rowheader">レコード ID</td> 
-   <td>削除するレコードのIDを選択します。</td> 
+   <td>Select削除するレコードのID。</td> 
   </tr> 
   <tr> 
    <td role="rowheader">外部 ID</td> 
@@ -927,11 +934,11 @@ Veeva Vault モジュールを設定すると、Workfront Fusionには以下の�
   </tr> 
   <tr> 
    <td role="rowheader">オブジェクト名</td> 
-   <td>メタデータを取得するオブジェクトを選択します。</td> 
+   <td>メタデータを取得するオブジェクトをSelectします。</td> 
   </tr> 
   <tr> 
    <td role="rowheader">レコード ID</td> 
-   <td>メタデータを取得するレコードのIDを選択します。</td> 
+   <td>Select メタデータを取得するレコードのID。</td> 
   </tr> 
  </tbody> 
 </table>
@@ -950,7 +957,7 @@ Veeva Vault モジュールを設定すると、Workfront Fusionには以下の�
   </tr> 
   <tr> 
    <td role="rowheader"> <p>ローカライズされたラベルの取得</p> </td> 
-   <td> <p>ラベルおよびlabel_plural オブジェクトフィールドのローカライズされた（翻訳済みの）文字列を取得するには、「はい」を選択します。</p> </td> 
+   <td> <p>Selectはい：label フィールドおよびlabel_plural オブジェクトフィールドのローカライズされた（翻訳済みの）文字列を取得します。</p> </td> 
   </tr> 
   <tr> 
    <td role="rowheader">返される結果の最大数</td> 
@@ -975,7 +982,7 @@ Veeva Vault モジュールを設定すると、Workfront Fusionには以下の�
   </tr> 
   <tr> 
    <td role="rowheader"> <p>タイプ</p> </td> 
-   <td> <p>レコードを作成またはコピーするか、レコードをディープコピーするかを選択します。</p> </td> 
+   <td> <p>Select レコードを作成またはコピーするか、レコードをディープコピーするかどうか。</p> </td> 
   </tr> 
   <tr> 
    <td role="rowheader">移行モード</td> 
@@ -991,7 +998,7 @@ Veeva Vault モジュールを設定すると、Workfront Fusionには以下の�
   </tr> 
   <tr> 
    <td role="rowheader">レコード ID</td> 
-   <td>更新するレコードのIDを選択します。</td> 
+   <td>Select更新するレコードのID。</td> 
   </tr> 
   <tr> 
    <td role="rowheader">状態</td> 
@@ -1089,7 +1096,7 @@ Veeva Vault モジュールを設定すると、Workfront Fusionには以下の�
   </tr> 
   <tr> 
    <td role="rowheader">トリガーなし</td> 
-   <td>レコードまたはドキュメントのトリガーをバイパスするには、「はい」を選択します。</td> 
+   <td>レコードまたはドキュメントのトリガーをバイパスするには、Selectはい。</td> 
   </tr> 
  </tbody> 
 </table>
@@ -1116,7 +1123,7 @@ Veeva Vault モジュールを設定すると、Workfront Fusionには以下の�
   </tr> 
   <tr> 
    <td role="rowheader">タイプ</td> 
-   <td> <p>成功したジョブと失敗したジョブのどちらを取得するかを選択します。</p> </td> 
+   <td> <p>成功したジョブと失敗したジョブのどちらを取得するかをSelectします。</p> </td> 
   </tr> 
  </tbody> 
 </table>
@@ -1137,7 +1144,7 @@ Veeva Vault モジュールを設定すると、Workfront Fusionには以下の�
   </tr> 
   <tr> 
    <td role="rowheader">ホームディレクトリを選択</td> 
-   <td>アイテムを一覧表示するホームディレクトリを選択します。</td> 
+   <td>Select アイテムを一覧表示するホームディレクトリ。</td> 
   </tr> 
   <tr> 
    <td role="rowheader">Order</td> 
@@ -1145,7 +1152,7 @@ Veeva Vault モジュールを設定すると、Workfront Fusionには以下の�
   </tr> 
   <tr> 
    <td role="rowheader">トリガーなし</td> 
-   <td>レコードまたはドキュメントのトリガーをバイパスするには、「はい」を選択します。</td> 
+   <td>レコードまたはドキュメントのトリガーをバイパスするには、Selectはい。</td> 
   </tr> 
  </tbody> 
 </table>
@@ -1187,7 +1194,7 @@ Veeva Vault モジュールを設定すると、Workfront Fusionには以下の�
   </tr> 
   <tr> 
    <td role="rowheader">Body type</td> 
-   <td> <p>リクエストで送信する本文のタイプを選択します。</p>
+   <td> <p>Select リクエストで送信する本文のタイプ：</p>
      <ul>
        <li><code>urlencoded</code></li>
        <li><code>multipart_form_data</code></li>
@@ -1260,7 +1267,7 @@ Veeva Vault モジュールを設定すると、Workfront Fusionには以下の�
   </tr> 
   <tr> 
    <td role="rowheader"> <p>タイプ</p> </td> 
-   <td> <p>テンプレートとドキュメントのどちらを作成するかを選択します</p> </td> 
+   <td> <p>Selectでは、テンプレートやドキュメントなどの</p> </td> 
   </tr> 
   <tr> 
    <td role="rowheader">  <p>ファイルデータ</p> </td> 
@@ -1283,7 +1290,7 @@ Veeva Vault モジュールを設定すると、Workfront Fusionには以下の�
   </tr> 
   <tr> 
    <td role="rowheader"> <p>監査タイプ</p> </td> 
-   <td> <p>データを取得する監査タイプを選択します。</p> </td> 
+   <td> <p>Select データを取得する監査タイプ。</p> </td> 
   </tr> 
   <tr> 
    <td role="rowheader"> <p>開始日</p> </td> 
@@ -1295,7 +1302,7 @@ Veeva Vault モジュールを設定すると、Workfront Fusionには以下の�
   </tr> 
   <tr> 
    <td role="rowheader"> <p>結果URL </p> </td> 
-   <td> <p>結果のCSVをダウンロードするURLを取得する場合は、「CSV」を選択します。</p> </td> 
+   <td> <p>結果のCSVをダウンロードするためのURLを取得する場合は、Select CSV。</p> </td> 
   </tr> 
   <tr> 
    <td role="rowheader">返される結果の最大数</td> 
