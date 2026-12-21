@@ -16,15 +16,15 @@ feature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 01689332f97c15b317e686d11a27cb4dc7e2e8bd
+source-git-commit: 7252a103ae60c7f21453caa069fd3fdb6013f8c1
 workflow-type: tm+mt
-source-wordcount: '6779'
-ht-degree: 41%
+source-wordcount: '6923'
+ht-degree: 40%
 ---
 
 # Adobe Workfront プランニングモジュール
 
-[!DNL Adobe Workfront Planning] モジュールを使用すると、Workfront Planningでイベントが発生したときにシナリオをトリガーできます。 レコードを作成、読み取り、更新、削除したり、[!DNL Adobe Workfront Planning] アカウントへのカスタム API の呼び出しを実行したりできます。
+[!DNL Adobe Workfront Planning] モジュールを使用すると、Workfront Planningでイベントが発生したときにシナリオをトリガーできます。 レコードを作成、読み取り、更新、削除したり、[!DNL Adobe Workfront Planning] アカウントへのカスタム API 呼び出しを実行したりできます。
 
 ## アクセス要件
 
@@ -82,14 +82,15 @@ Adobe Workfront Planning コネクタでは、次の機能が使用されます�
  </tbody> 
  </table>
 
-## Workfront PlanningとWorkfront Fusionの連携
+## Workfront Planningとの連携の作成と管理 {#connect-workfront-planning-to-workfront-fusion}
 
 Workfront Planning コネクタは、OAuth 2.0を使用してWorkfront Planningに接続します。
 
-Workfront Planning Fusion モジュール内から直接Workfront Planning アカウントへの接続を作成できます。
+Workfront Planning Fusion モジュール内から直接Workfront Planning アカウントへの接続を作成できます。 接続を作成した後で編集できます。
 
 * [クライアント IDとクライアントシークレットを使用してWorkfront Planningに接続する](#connect-to-workfront-planning-using-client-id-and-client-secret)
 * [サーバー間接続を使用したWorkfront Planningへの接続](#connect-to-workfront--planning-using-a-server-to-server-connection)
+* [Workfront Planning接続の編集](#edit-a-workfront-planning-connection)
 
 ### クライアント IDとクライアントシークレットを使用してWorkfront Planningに接続する
 
@@ -105,7 +106,7 @@ Workfront Planning Fusion モジュール内から直接Workfront Planning ア�
       <tr>
         <td role="rowheader">[!UICONTROL Connection type]</td>
         <td>
-          <p><b>Adobe Workfront認証</b>接続を選択します。</p>
+          <p>Select <b>Adobe Workfront auth</b>接続。</p>
         </td>
       </tr>
       <tr>
@@ -205,12 +206,25 @@ Workfront Planning Fusion モジュール内から直接Workfront Planning ア�
 >* Workfront API への OAuth 2.0 接続は API キーに依存しなくなりました。
 >* Workfront サンドボックス環境への接続を作成するには、その環境で OAuth2 アプリケーションを作成し、接続でそのアプリケーションによって生成されたクライアント ID とクライアントシークレットを使用する必要があります。
 
+### Workfront Planning接続の編集
+
+Workfront計画では、Adobe Workfront接続を使用するため、Adobe Workfront接続を編集することは、それを使用するすべてのWorkfront計画シナリオにも適用されます。 シナリオは同じ接続を使用し続けます。
+
+<!-- BECKY CHECK ME: The wiki says Workfront Planning uses the Adobe Workfront connections (Adobe Workfront auth and Server-to-Server), and does not list the Planning 'Client ID and Client secret' connection type. Confirm that Planning connections can be edited and which types. -->
+
+| 接続タイプ | 編集できるフィールド | 新しい値のチェック方法 |
+| --- | --- | --- |
+| Adobe Workfront認証 | インスタンス名、インスタンスレーン。 詳細：クライアント ID、クライアント秘密鍵、スコープ、ホスト プレフィックス、IMS レーン | 新しい設定でAdobeにログインするログインウィンドウが開きます。 |
+| Adobe Workfront Server-to-Server | インスタンス名、インスタンスレーン、クライアント ID、クライアントシークレット、スコープ。 Advanced: ホスト プレフィックス、IMS レーン | 新しい値を持つ新しいトークンをAdobe IMSからリクエストします。 ログインウィンドウが開きません。 |
+
+接続を編集する手順については、「接続を管理する」の「[接続を編集する](/help/workfront-fusion/create-scenarios/connect-to-apps/manage-connections.md#edit-a-connection)」を参照してください。
+
 ## [!DNL Adobe Workfront Planning] バージョン 2 モジュールとそのフィールド
 
 >[!IMPORTANT]
 >
 >この節のモジュールは、Workfront Planning V2 コネクタに属しています。
->Workfront Planning V1 コネクタのモジュールについては、[[!DNL Adobe Workfront Planning]  バージョン 1 モジュールとそのフィールド &#x200B;](#adobe-workfront-planning-version-1-modules-and-their-fields)を参照してください。
+>Workfront Planning V1 コネクタのモジュールについては、[[!DNL Adobe Workfront Planning]  バージョン 1 モジュールとそのフィールド ](#adobe-workfront-planning-version-1-modules-and-their-fields)を参照してください。
 
 Workfront計画モジュールを設定すると、Workfront Fusionに次のフィールドが表示されます。 これらと共に、アプリやサービスのアクセスレベルなどの要因に応じて、追加の Workfront フィールドが表示される場合があります。 モジュール内の太字のタイトルは、必須フィールドを示します。
 
@@ -260,7 +274,7 @@ Workfront計画モジュールを設定すると、Workfront Fusionに次のフ�
       <td role="rowheader">
         <p>色</p>
       </td>
-      <td>新しいレコードタイプを表すために使用するカラーを選択します</td> 
+      <td>Selectは、新しいレコードタイプを表すために使用する色です</td> 
     </tr>
     <tr>
       <td role="rowheader">
@@ -356,7 +370,7 @@ Workfront計画モジュールを設定すると、Workfront Fusionに次のフ�
       <td role="rowheader">
         <p>[!UICONTROL Workspace]</p>
       </td>
-      <td>更新するワークスペースを選択します。</td> 
+      <td>更新するワークスペースをSelectします。</td> 
     </tr>
     <tr>
       <td role="rowheader">
@@ -374,7 +388,7 @@ Workfront計画モジュールを設定すると、Workfront Fusionに次のフ�
       <td role="rowheader">
         <p>色</p>
       </td>
-      <td>新しいレコードタイプを表すために使用するカラーを選択します</td> 
+      <td>Selectは、新しいレコードタイプを表すために使用する色です</td> 
     </tr>
     <tr>
       <td role="rowheader">
@@ -398,7 +412,7 @@ Workfront計画モジュールを設定すると、Workfront Fusionに次のフ�
       <td role="rowheader">
         <p>レコードタイプセクション/上書き</p>
       </td>
-      <td>既存のセクションをモジュールのセクションに置き換えるかどうかを選択します。 いいえ場合は、モジュールのセクションが既存のセクションのリストに追加されます。</td> 
+      <td>既存のセクションをモジュールのセクションに置き換えるかどうかをSelectします。 いいえ場合は、モジュールのセクションが既存のセクションのリストに追加されます。</td> 
     </tr>
   </tbody>
 </table>
@@ -430,7 +444,7 @@ Workfront計画モジュールを設定すると、Workfront Fusionに次のフ�
       <td role="rowheader">
         <p>[!UICONTROL Workspace]</p>
       </td>
-      <td>レコードタイプを作成するワークスペースを選択します。</td> 
+      <td>レコードタイプを作成するワークスペースをSelectします。</td> 
     </tr>
     <tr>
       <td role="rowheader">
@@ -454,7 +468,7 @@ Workfront計画モジュールを設定すると、Workfront Fusionに次のフ�
       <td role="rowheader">
         <p>色</p>
       </td>
-      <td>新しいレコードタイプを表すために使用するカラーを選択します</td> 
+      <td>Selectは、新しいレコードタイプを表すために使用する色です</td> 
     </tr>
     <tr>
       <td role="rowheader">
@@ -502,11 +516,11 @@ Workfront計画モジュールを設定すると、Workfront Fusionに次のフ�
       <td role="rowheader">
         <p>[!UICONTROL Workspace]</p>
       </td>
-      <td>ワークスペースを選択します。 モジュールは、このワークスペースに追加できるグローバルレコードタイプを返します。</td> 
+      <td>Selectワークスペース。 モジュールは、このワークスペースに追加できるグローバルレコードタイプを返します。</td> 
     </tr>
     <tr>
       <td role="rowheader">
-        <p>[!UICONTROL 返されるレコードの最大数]</p>
+        <p>[!UICONTROL返されるレコードの最大数]</p>
       </td>
       <td>1回の実行サイクル中にモジュールが返す最大レコードタイプ数を入力またはマッピングします。</td> 
     </tr>
@@ -550,11 +564,11 @@ Workfront計画モジュールを設定すると、Workfront Fusionに次のフ�
       <td role="rowheader">
         <p>[!UICONTROL Workspace]</p>
       </td>
-      <td>レコードタイプを取得するワークスペースを選択します。</td> 
+      <td>レコードタイプを取得するワークスペースをSelectします。</td> 
     </tr>
     <tr>
       <td role="rowheader">
-        <p>[!UICONTROL 返されるレコードの最大数]</p>
+        <p>[!UICONTROL返されるレコードの最大数]</p>
       </td>
       <td>1回の実行サイクル中にモジュールが返す最大レコードタイプ数を入力またはマッピングします。</td> 
     </tr>
@@ -598,13 +612,13 @@ Workfront計画モジュールを設定すると、Workfront Fusionに次のフ�
       <td role="rowheader">
         <p>[!UICONTROL Workspace]</p>
       </td>
-      <td>レコードタイプを更新するワークスペースを選択します。</td> 
+      <td>レコードタイプを更新するワークスペースをSelectします。</td> 
     </tr>
     <tr>
       <td role="rowheader">
         <p>[!UICONTROL レコードタイプ]</p>
       </td>
-      <td>レコードタイプを更新するワークスペースを選択します。</td> 
+      <td>レコードタイプを更新するワークスペースをSelectします。</td> 
     </tr>
     <tr>
       <td role="rowheader">
@@ -634,7 +648,7 @@ Workfront計画モジュールを設定すると、Workfront Fusionに次のフ�
       <td role="rowheader">
         <p>色</p>
       </td>
-      <td>新しいレコードタイプを表すために使用するカラーを選択します</td> 
+      <td>Selectは、新しいレコードタイプを表すために使用する色です</td> 
     </tr>
     <tr>
       <td role="rowheader">
@@ -646,7 +660,7 @@ Workfront計画モジュールを設定すると、Workfront Fusionに次のフ�
       <td role="rowheader">
         <p>Workspace IDでリンク可能/上書き</p>
       </td>
-      <td>既存のワークスペースをモジュールのワークスペースに置き換えるかどうかを選択します。 ない場合は、モジュールのワークスペースが既存のワークスペースのリストに追加されます。</td> 
+      <td>Select既存のワークスペースをモジュールのワークスペースに置き換えるかどうかを指定します。 ない場合は、モジュールのワークスペースが既存のワークスペースのリストに追加されます。</td> 
     </tr>
     <tr>
       <td role="rowheader">
@@ -658,7 +672,7 @@ Workfront計画モジュールを設定すると、Workfront Fusionに次のフ�
       <td role="rowheader">
         <p>動的レコードタイプの作成/上書きを許可</p>
       </td>
-      <td>既存のオブジェクトをモジュールのオブジェクトに置き換えるかどうかを選択します。 いいえ場合は、モジュールのオブジェクトが既存のオブジェクトのリストに追加されます。</td> 
+      <td>Select既存のオブジェクトをモジュールのオブジェクトに置き換えるかどうかを指定します。 いいえ場合は、モジュールのオブジェクトが既存のオブジェクトのリストに追加されます。</td> 
     </tr>
   </tbody>
 </table>
@@ -694,7 +708,7 @@ Workfront計画モジュールを設定すると、Workfront Fusionに次のフ�
       <td role="rowheader">
         <p>[!UICONTROL Workspace]</p>
       </td>
-      <td>レコードを作成するワークスペースを選択します。</td> 
+      <td>レコードを作成するワークスペースをSelectします。</td> 
     </tr>
     <tr>
       <td role="rowheader">
@@ -704,9 +718,9 @@ Workfront計画モジュールを設定すると、Workfront Fusionに次のフ�
     </tr>
     <tr>
       <td role="rowheader">
-        <p>マッピングするフィールドを選択</p>
+        <p>マッピングするSelect フィールド</p>
       </td>
-      <td>モジュールの作成時に値を指定するフィールドを選択します。</td> 
+      <td>モジュールの作成時に値を指定するフィールドをSelectします。</td> 
     </tr>
     <tr>
       <td role="rowheader">
@@ -735,7 +749,7 @@ Workfront計画モジュールを設定すると、Workfront Fusionに次のフ�
       <td role="rowheader">
         <p>[!UICONTROL Workspace]</p>
       </td>
-      <td>レコードを作成するワークスペースを選択します。</td> 
+      <td>レコードを作成するワークスペースをSelectします。</td> 
     </tr>
     <tr>
       <td role="rowheader">
@@ -810,13 +824,13 @@ Workfront計画モジュールを設定すると、Workfront Fusionに次のフ�
       <td role="rowheader">
         <p>[!UICONTROL Workspace]</p>
       </td>
-      <td>取得するレコードを含むワークスペースを選択します。</td> 
+      <td>取得するレコードを含むワークスペースをSelectします。</td> 
     </tr>
     <tr>
       <td role="rowheader">
         <p>[!UICONTROL レコードタイプ]</p>
       </td>
-      <td>返すレコードのタイプを選択します。</td> 
+      <td>Select返すレコードのタイプ。</td> 
     </tr>
     <tr>
       <td role="rowheader">
@@ -843,25 +857,25 @@ Workfront計画モジュールを設定すると、Workfront Fusionに次のフ�
       <td role="rowheader">
         <p>[!UICONTROL Workspace]</p>
       </td>
-      <td>移動するレコードを含むワークスペースを選択します。</td> 
+      <td>移動するレコードを含むワークスペースをSelectします。</td> 
     </tr>
     <tr>
       <td role="rowheader">
         <p>[!UICONTROL レコードタイプ]</p>
       </td>
-      <td>移動するレコードのタイプを選択します。</td> 
+      <td>Select移動するレコードのタイプ。</td> 
     </tr>
     <tr>
       <td role="rowheader">
         <p>[!UICONTROL ワークスペース]</p>
       </td>
-      <td>移動するレコードを含むワークスペースを選択します。</td> 
+      <td>移動するレコードを含むワークスペースをSelectします。</td> 
     </tr>
     <tr>
       <td role="rowheader">
         <p>[!UICONTROL ワークスペース]</p>
       </td>
-      <td>移動するレコードを含むワークスペースを選択します。</td> 
+      <td>移動するレコードを含むワークスペースをSelectします。</td> 
     </tr>
   </tbody>
 </table>
@@ -882,19 +896,19 @@ Workfront計画モジュールを設定すると、Workfront Fusionに次のフ�
       <td role="rowheader">
         <p>[!UICONTROL Workspace]</p>
       </td>
-      <td>取得するレコードを含むワークスペースを選択します。</td> 
+      <td>取得するレコードを含むワークスペースをSelectします。</td> 
     </tr>
     <tr>
       <td role="rowheader">
         <p>[!UICONTROL レコードタイプ]</p>
       </td>
-      <td>取得するレコードを含むレコードタイプを選択します。</td> 
+      <td>Select取得するレコードを含むレコードタイプ。</td> 
     </tr>
     <tr>
       <td role="rowheader">
-        <p>マッピングするフィールドを選択</p>
+        <p>マッピングするSelect フィールド</p>
       </td>
-      <td>値を更新するフィールドを選択します。</td> 
+      <td>以前に値を更新するフィールドをSelectします。</td> 
     </tr>
     <tr>
       <td role="rowheader">
@@ -923,13 +937,13 @@ Workfront計画モジュールを設定すると、Workfront Fusionに次のフ�
       <td role="rowheader">
         <p>[!UICONTROL Workspace]</p>
       </td>
-      <td>取得するレコードを含むワークスペースを選択します。</td> 
+      <td>取得するレコードを含むワークスペースをSelectします。</td> 
     </tr>
     <tr>
       <td role="rowheader">
         <p>[!UICONTROL レコードタイプ]</p>
       </td>
-      <td>取得するレコードを含むレコードタイプを選択します。</td> 
+      <td>Select取得するレコードを含むレコードタイプ。</td> 
     </tr>
     <tr>
       <td role="rowheader">
@@ -957,7 +971,7 @@ Workfront計画モジュールを設定すると、Workfront Fusionに次のフ�
       <td role="rowheader">
         <p>[!UICONTROL Workspace]</p>
       </td>
-      <td>更新するレコードを含むワークスペースを選択します。</td> 
+      <td>更新するレコードを含むワークスペースをSelectします。</td> 
     </tr>
     <tr>
       <td role="rowheader">
@@ -973,9 +987,9 @@ Workfront計画モジュールを設定すると、Workfront Fusionに次のフ�
     </tr>
     <tr>
       <td role="rowheader">
-        <p>マッピングするフィールドを選択</p>
+        <p>マッピングするSelect フィールド</p>
       </td>
-      <td>値を更新するフィールドを選択します。</td> 
+      <td>以前に値を更新するフィールドをSelectします。</td> 
     </tr>
     <tr>
       <td role="rowheader">
@@ -1006,7 +1020,7 @@ Workfront計画モジュールを設定すると、Workfront Fusionに次のフ�
       <td role="rowheader">
         <p>[!UICONTROL Workspace]</p>
       </td>
-      <td>更新するレコードを含むワークスペースを選択します。</td> 
+      <td>更新するレコードを含むワークスペースをSelectします。</td> 
     </tr>
     <tr>
       <td role="rowheader">
@@ -1053,13 +1067,13 @@ Workfront計画モジュールを設定すると、Workfront Fusionに次のフ�
       <td role="rowheader">
         <p>[!UICONTROL Workspace]</p>
       </td>
-      <td>フィールドを作成するワークスペースを選択します。</td> 
+      <td>フィールドを作成するワークスペースをSelectします。</td> 
     </tr>
     <tr>
       <td role="rowheader">
         <p>[!UICONTROL レコードタイプ]</p>
       </td>
-      <td>フィールドを作成するレコードタイプを選択します。</td> 
+      <td>Select フィールドを作成するレコードタイプ。</td> 
     </tr>
     <tr>
       <td role="rowheader">
@@ -1077,7 +1091,7 @@ Workfront計画モジュールを設定すると、Workfront Fusionに次のフ�
       <td role="rowheader">
         <p>フィールドタイプ</p>
       </td>
-      <td>フィールドのデータタイプを選択します。</td> 
+      <td>Selectは、フィールドのデータタイプです。</td> 
     </tr>
     <tr>
       <td role="rowheader">
@@ -1146,17 +1160,17 @@ Workfront計画モジュールを設定すると、Workfront Fusionに次のフ�
       <td role="rowheader">
         <p>[!UICONTROL Workspace]</p>
       </td>
-      <td>返すフィールドを含むワークスペースを選択します。</td> 
+      <td>返すフィールドを含むワークスペースをSelectします。</td> 
     </tr>
     <tr>
       <td role="rowheader">
         <p>[!UICONTROL レコードタイプ]</p>
       </td>
-      <td>フィールドを返すレコードタイプを選択します。</td> 
+      <td>Select フィールドを返すレコードタイプ。</td> 
     </tr>
     <tr>
       <td role="rowheader">
-        <p>[!UICONTROL 返されるフィールドの最大数]</p>
+        <p>[!UICONTROL返されるフィールドの最大数]</p>
       </td>
       <td>1回の実行サイクル中にモジュールが返す最大フィールド数を入力またはマッピングします。</td> 
     </tr>
@@ -1177,19 +1191,19 @@ Workfront計画モジュールを設定すると、Workfront Fusionに次のフ�
     </tr>
     <tr>
       <td role="rowheader">
-        <p>[!UICONTROL リソースタイプ &#x200B;]</p>
+        <p>[!UICONTROL リソースタイプ ]</p>
       </td>
-      <td>更新するフィールドを含むリソースタイプを選択します。</td> 
+      <td>Select更新するフィールドを含むリソースタイプ。</td> 
     </tr>
     <tr>
       <td role="rowheader">
         <p>[!UICONTROL Field ID]</p>
       </td>
-      <td>更新するフィールドを選択します。</td> 
+      <td>更新するフィールドをSelectします。</td> 
     </tr>
     <tr>
       <td role="rowheader">
-        <p>[!UICONTROL 表示名]</p>
+        <p>[!UICONTROL表示名]</p>
       </td>
       <td>フィールドの名前を入力またはマッピングします。</td> 
     </tr>
@@ -1201,7 +1215,7 @@ Workfront計画モジュールを設定すると、Workfront Fusionに次のフ�
     </tr>
     <tr>
       <td role="rowheader">
-        <p>[!UICONTROL その他のパラメーター]</p>
+        <p>[!UICONTROLその他のパラメーター]</p>
       </td>
       <td>他のフィールドパラメーターの値を入力します。 使用可能なパラメーターは、選択したフィールドによって異なります。</td> 
     </tr>
@@ -1233,13 +1247,13 @@ Workfront計画モジュールを設定すると、Workfront Fusionに次のフ�
       <td role="rowheader">
         <p>[!UICONTROL Workspace]</p>
       </td>
-      <td>ビューを作成するワークスペースを選択します。</td> 
+      <td>ビューを作成するワークスペースをSelectします。</td> 
     </tr>
     <tr>
       <td role="rowheader">
         <p>[!UICONTROL レコードタイプ]</p>
       </td>
-      <td>ビューを作成するレコードタイプを選択します。</td> 
+      <td>ビューを作成するレコードタイプをSelectします。</td> 
     </tr>
     <tr>
       <td role="rowheader">
@@ -1251,7 +1265,7 @@ Workfront計画モジュールを設定すると、Workfront Fusionに次のフ�
       <td role="rowheader">
         <p>表示タイプ</p>
       </td>
-      <td>新しいビューが表、タイムライン、またはカレンダービューのどれかを選択します。</td> 
+      <td>Select新しいビューがテーブル、タイムライン、またはカレンダービューのどちらであるか。</td> 
     </tr>
     <tr>
       <td role="rowheader">
@@ -1326,17 +1340,17 @@ Workfront計画モジュールを設定すると、Workfront Fusionに次のフ�
       <td role="rowheader">
         <p>[!UICONTROL Workspace]</p>
       </td>
-      <td>取得するビューを含むワークスペースを選択します。</td> 
+      <td>取得するビューを含むワークスペースをSelectします。</td> 
     </tr>
     <tr>
       <td role="rowheader">
         <p>[!UICONTROL レコードタイプ]</p>
       </td>
-      <td>取得するビューを含むレコードタイプを選択します。</td> 
+      <td>Select取得するビューを含むレコードタイプ。</td> 
     </tr>
     <tr>
       <td role="rowheader">
-        <p>[!UICONTROL 返されるビューの最大数]</p>
+        <p>[!UICONTROL返されるビューの最大数]</p>
       </td>
       <td>1回の実行サイクル中にモジュールが返す最大ビュー数を入力またはマッピングします。</td> 
     </tr>
@@ -1359,19 +1373,19 @@ Workfront計画モジュールを設定すると、Workfront Fusionに次のフ�
       <td role="rowheader">
         <p>[!UICONTROL Workspace]</p>
       </td>
-      <td>ビューを更新するワークスペースを選択します。</td> 
+      <td>ビューを更新するワークスペースをSelectします。</td> 
     </tr>
     <tr>
       <td role="rowheader">
         <p>[!UICONTROL レコードタイプ]</p>
       </td>
-      <td>ビューを更新するレコードタイプを選択します。</td> 
+      <td>ビューを更新するレコードタイプをSelectします。</td> 
     </tr>
     <tr>
       <td role="rowheader">
         <p>ビュー ID</p>
       </td>
-      <td>更新するビューを選択します。</td> 
+      <td>更新するビューをSelectします。</td> 
     </tr>
     <tr>
       <td role="rowheader">
@@ -1406,7 +1420,7 @@ Workfront計画モジュールを設定すると、Workfront Fusionに次のフ�
     </tr>
     <tr>
       <td role="rowheader">
-        <p>[!UICONTROL リソースタイプ &#x200B;]</p>
+        <p>[!UICONTROL リソースタイプ ]</p>
       </td>
       <td>削除するWorkspaceのIDを入力またはマッピングします。</td> 
     </tr>
@@ -1439,9 +1453,9 @@ Workfront計画モジュールを設定すると、Workfront Fusionに次のフ�
     </tr>
     <tr>
       <td role="rowheader">
-        <p>[!UICONTROL リソースタイプ &#x200B;]</p>
+        <p>[!UICONTROL リソースタイプ ]</p>
       </td>
-      <td>情報を取得するリソースのタイプを選択します。</td> 
+      <td>Select情報を取得するリソースのタイプ。</td> 
     </tr>
     <tr>
       <td role="rowheader">
@@ -1466,9 +1480,9 @@ Workfront計画モジュールを設定すると、Workfront Fusionに次のフ�
     </tr>
     <tr>
       <td role="rowheader">
-        <p>[!UICONTROL リソースタイプ &#x200B;]</p>
+        <p>[!UICONTROL リソースタイプ ]</p>
       </td>
-      <td>権限を取得するリソースタイプを選択します。</td> 
+      <td>Select権限を取得するリソースタイプ。</td> 
     </tr>
     <tr>
       <td role="rowheader">
@@ -1493,9 +1507,9 @@ Workfront計画モジュールを設定すると、Workfront Fusionに次のフ�
     </tr>
     <tr>
       <td role="rowheader">
-        <p>[!UICONTROL リソースタイプ &#x200B;]</p>
+        <p>[!UICONTROL リソースタイプ ]</p>
       </td>
-      <td>情報を取得するリソースのタイプを選択します。</td> 
+      <td>Select情報を取得するリソースのタイプ。</td> 
     </tr>
     <tr>
       <td role="rowheader">
@@ -1520,9 +1534,9 @@ Workfront計画モジュールを設定すると、Workfront Fusionに次のフ�
     </tr>
     <tr>
       <td role="rowheader">
-        <p>[!UICONTROL リソースタイプ &#x200B;]</p>
+        <p>[!UICONTROL リソースタイプ ]</p>
       </td>
-      <td>アクセスリクエストを作成または更新するリソースのタイプを選択します。</td> 
+      <td>Select アクセスリクエストを作成または更新するリソースのタイプ。</td> 
     </tr>
     <tr>
       <td role="rowheader">
@@ -1643,11 +1657,11 @@ Workfront計画モジュールを設定すると、Workfront Fusionに次のフ�
     </tr>
     <tr>
       <td role="rowheader">[!UICONTROL Objects to watch]</td>
-      <td>新しいレコード、更新されたレコード、新しいレコードと更新されたレコードの両方、または削除されたレコードを監視するかどうかを選択します。</td>
+      <td>新しいレコード、更新されたレコード、新しいレコードと更新されたレコードの両方、または削除されたレコードを視聴するかどうかにSelectを使用します。</td>
     </tr>
     <tr>
-      <td role="rowheader">[!UICONTROL 設定タイプ &#x200B;]</td>
-      <td>シンプルな設定と高度な設定のどちらかを選択します。 <p>高度な設定について詳しくは、この記事の「<a href="#example-of-advanced-logic-in-the-watch-events-module" class="MCXref xref" >監視イベントモジュールの高度なロジックの例</a>」を参照してください。</td>
+      <td role="rowheader">[!UICONTROL設定タイプ ]</td>
+      <td>Selectは、シンプルな設定と高度な設定のどちらでも使用できます。 <p>高度な設定について詳しくは、この記事の「<a href="#example-of-advanced-logic-in-the-watch-events-module" class="MCXref xref" >監視イベントモジュールの高度なロジックの例</a>」を参照してください。</td>
     </tr>
     <tr>
       <td role="rowheader">[!UICONTROL State]</td>
@@ -1683,7 +1697,7 @@ Workfront計画モジュールを設定すると、Workfront Fusionに次のフ�
       </td>
     </tr>
     <tr>
-      <td role="rowheader">[!UICONTROL カスタム トークン &#x200B;]</td>
+      <td role="rowheader">[!UICONTROL カスタム トークン ]</td>
       <td>
        <p>（オプション） [!UICONTROL Enable secured hook]が[!UICONTROL Yes]に設定されている場合、独自のトークン値を入力してWebhookを保護できます。 このフィールドを空白のままにすると、Fusionが自動的にトークンを生成します。</p>
       </td>
@@ -1703,7 +1717,7 @@ Workfront計画モジュールを設定すると、Workfront Fusionに次のフ�
 >[!IMPORTANT]
 >
 >このセクションのモジュールは、Workfront Planning V1 コネクタに属しています。
->Workfront Planning V2 コネクタのモジュールについては、[[!DNL Adobe Workfront Planning]  バージョン 2 モジュールとそのフィールド &#x200B;](#adobe-workfront-planning-version-2-modules-and-their-fields)を参照してください。
+>Workfront Planning V2 コネクタのモジュールについては、[[!DNL Adobe Workfront Planning]  バージョン 2 モジュールとそのフィールド ](#adobe-workfront-planning-version-2-modules-and-their-fields)を参照してください。
 
 Workfront計画モジュールを設定すると、Workfront Fusionに次のフィールドが表示されます。 これらと共に、アプリやサービスのアクセスレベルなどの要因に応じて、追加の Workfront フィールドが表示される場合があります。 モジュール内の太字のタイトルは、必須フィールドを示します。
 
@@ -1885,7 +1899,7 @@ Workfront計画モジュールを設定すると、Workfront Fusionに次のフ�
       <td role="rowheader">
         <p>[!UICONTROL Record type]</p>
       </td>
-      <td>検索するレコードタイプを選択します。</td> 
+      <td>Select検索するレコードタイプ。</td> 
     </tr>
     <tr>
       <td role="rowheader">
@@ -1897,7 +1911,7 @@ Workfront計画モジュールを設定すると、Workfront Fusionに次のフ�
       <td role="rowheader">
         <p>[!UICONTROL Condition for filters]</p>
       </td>
-      <td>フィルターの条件を選択します。<ul><li><b>AND</b><p>モジュールは、選択したフィールド値の<b>all</b>を満たすレコードを返します。</p></li><li><b>または</b><p>モジュールは、選択したフィールド値の<b>any</b>を満たすレコードを返します。</p></li></ul></td> 
+      <td>Select フィルターの条件：<ul><li><b>AND</b><p>モジュールは、選択したフィールド値の<b>all</b>を満たすレコードを返します。</p></li><li><b>または</b><p>モジュールは、選択したフィールド値の<b>any</b>を満たすレコードを返します。</p></li></ul></td> 
     </tr>
     <tr>
       <td role="rowheader">
@@ -2025,7 +2039,7 @@ Workfront計画モジュールを設定すると、Workfront Fusionに次のフ�
     </tr>
     <tr>
       <td role="rowheader">[!UICONTROL Workspace]</td>
-      <td>取得するレコードタイプを含むワークスペースを選択またはマッピングします。</td>
+      <td>Selectまたは取得するレコードタイプを含むワークスペースをマッピングします。</td>
     </tr>
   </tbody>
 </table>
@@ -2072,7 +2086,7 @@ Workfront計画モジュールを設定すると、Workfront Fusionに次のフ�
 )
 ```
 
-JSONata モジュールの使用について詳しくは、[JSONata モジュール &#x200B;](/help/workfront-fusion/references/apps-and-modules/tools-and-transformers/jsonata-module.md)を参照してください。
+JSONata モジュールの使用について詳しくは、[JSONata モジュール ](/help/workfront-fusion/references/apps-and-modules/tools-and-transformers/jsonata-module.md)を参照してください。
 
 ## 監視イベントモジュールの高度なロジックの例
 

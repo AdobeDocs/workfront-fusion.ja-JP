@@ -25,10 +25,10 @@ topic_v2:
     internal-label: Customer experience
   - id: c1579802-ddd4-4214-8a91-97b2066abe11
     internal-label: Troubleshooting
-source-git-commit: d3bb4ef202fd92ab7663ad5c2816c70e8bab6685
+source-git-commit: 7252a103ae60c7f21453caa069fd3fdb6013f8c1
 workflow-type: tm+mt
-source-wordcount: '7773'
-ht-degree: 89%
+source-wordcount: '7943'
+ht-degree: 87%
 ---
 # Adobe Workfront モジュール
 
@@ -82,15 +82,16 @@ Adobe Workfront Fusion Adobe Workfront コネクターを使用すると、Workf
 
 +++
 
-## Workfront から Workfront Fusion への接続
+## Workfrontとの連携の構築と管理 {#connect-workfront-to-workfront-fusion}
 
-Workfront アカウントへの接続を Workfront Fusion モジュール内から直接作成できます。
+Workfront アカウントへの接続を Workfront Fusion モジュール内から直接作成できます。 接続を作成した後で編集できます。
 
 新しい接続や再認証した接続は、Adobe アカウント（Adobe IMSまたはExperience Cloud ログイン）でログインします。 Workfront OAuth2 アプリケーションは使用しません。
 
 * [Adobe アカウントを使用してWorkfrontに接続する](#connect-to-workfront-using-your-adobe-account)
 * [既存の接続の再認証](#reauthorize-an-existing-connection)
 * [サーバー間接続を使用した Workfront への接続](#connect-to-workfront-using-a-server-to-server-connection)
+* [Workfront接続の編集](#edit-a-workfront-connection)
 
 ### Adobe アカウントを使用してWorkfrontに接続する
 
@@ -128,7 +129,7 @@ Workfront アカウントへの接続を Workfront Fusion モジュール内か�
         </td>
       </tr>
       <tr>
-        <td role="rowheader">[!UICONTROL スコープ &#x200B;] <i> （オプション） </i></td>
+        <td role="rowheader">[!UICONTROL スコープ ] <i> （オプション） </i></td>
         <td>この接続の追加の範囲を入力します。 デフォルトのスコープを使用するには、このフィールドを空のままにします。</td>
       </tr>
       <tr>
@@ -211,6 +212,20 @@ Workfront アカウントへの接続を Workfront Fusion モジュール内か�
 >
 >* Workfront API への OAuth 2.0 接続は API キーに依存しなくなりました。
 >* Workfront サンドボックス環境への接続を作成するには、その環境で OAuth2 アプリケーションを作成し、接続でそのアプリケーションによって生成されたクライアント ID とクライアントシークレットを使用する必要があります。
+
+### Workfront接続の編集
+
+新しい接続を作成しなくても、既存のWorkfront接続の設定を変更できます。 シナリオは同じ接続を使用し続けます。
+
+| 接続タイプ | 編集できるフィールド | 新しい値のチェック方法 |
+| --- | --- | --- |
+| Adobe Workfront認証 | インスタンス名、インスタンスレーン。 詳細：クライアント ID、クライアント秘密鍵、スコープ、ホスト プレフィックス、IMS レーン | 新しい設定でAdobeにログインするログインウィンドウが開きます。 |
+| Adobe Workfront Server-to-Server | インスタンス名、インスタンスレーン、クライアント ID、クライアントシークレット、スコープ。 Advanced: ホスト プレフィックス、IMS レーン | 新しい値を持つ新しいトークンをAdobe IMSからリクエストします。 ログインウィンドウが開きません。 |
+| Promise Token認証（oauth） | クライアント ID、クライアント秘密鍵 | 新しいトークンを新しい値と交換します。 ログインウィンドウが開きません。 |
+
+Adobe Workfront接続の編集は、それを使用するすべてのWorkfront計画シナリオにも適用されます。
+
+接続を編集する手順については、「接続を管理する」の「[接続を編集する](/help/workfront-fusion/create-scenarios/connect-to-apps/manage-connections.md#edit-a-connection)」を参照してください。
 
 ## Workfront モジュールとそのフィールド
 
@@ -302,7 +317,7 @@ Workfront モジュールを設定すると、Workfront Fusion には以下の�
        </td> 
      </tr> 
      <tr> 
-      <td>[!UICONTROL カスタム トークン &#x200B;]</td> 
+      <td>[!UICONTROL カスタム トークン ]</td> 
       <td>
        <p>（オプション） [!UICONTROL Enable secured hook]が[!UICONTROL Yes]に設定されている場合、独自のトークン値を入力してWebhookを保護できます。 このフィールドを空白のままにすると、Fusionが自動的にトークンを生成します。</p>
        </td> 
@@ -324,7 +339,7 @@ Webhook を作成した後、イベントの送信先エンドポイントのア
 >
 >重複検出は、`x-event-id` ヘッダーを含み、`User-Agent`を`Workfront Event Subscription`として識別する通知に適用されます。
 >
->Fusionが適格な通知を受信すると、そのWebhookのイベント IDが&#x200B;**1時間**&#x200B;記録されます。 この期間中に同じイベント IDを持つ別の通知が同じWebhookに到達した場合、Fusionはシナリオ処理のために転送することなく通知を確認します。
+>Fusionが適格な通知を受信すると、そのWebhookのイベント IDが&#x200B;**1時間**記録されます。 この期間中に同じイベント IDを持つ別の通知が同じWebhookに到達した場合、Fusionはシナリオ処理のために転送することなく通知を確認します。
 >重複検出は、各Webhookに固有です。 同じイベントを異なるWebhookで個別に処理できます。 重複を受信しても、1時間の期間は再開されません。
 
 #### [!UICONTROL フィールドを監視]
@@ -1069,7 +1084,7 @@ Workfront は最近、イベント登録サービスの新しいバージョン�
 
 新しいイベント登録バージョンについて詳しくは、Workfront ドキュメントの[イベント登録のバージョン管理](https://experienceleague.adobe.com/ja/docs/workfront/using/adobe-workfront-api/event-subscriptions/event-subs-versioning)を参照してください。
 
-ウェビナーの録画など、イベント登録のアップグレード中に Workfront Fusion シナリオを保持する方法について詳しくは、[イベント登録 V2 のアップグレード中の Fusion シナリオの保持](https://experienceleaguecommunities.adobe.com/t5/workfront-discussions/event-follow-up-preserving-your-fusion-scenarios-during-the/td-p/754182?profile.language=ja)を参照してください。
+ウェビナーの録画など、イベント登録のアップグレード中に Workfront Fusion シナリオを保持する方法について詳しくは、[イベント登録 V2 のアップグレード中の Fusion シナリオの保持](https://experienceleaguecommunities.adobe.com/t5/workfront-discussions/event-follow-up-preserving-your-fusion-scenarios-during-the/td-p/754182)を参照してください。
 
 <table style="table-layout:auto">
  <col> 
@@ -2385,7 +2400,7 @@ See a list of the Workfront object types for which you can use this module in [W
 >
 >   新しいイベント登録バージョンについて詳しくは、Workfront ドキュメントの[イベント登録のバージョン管理](https://experienceleague.adobe.com/ja/docs/workfront/using/adobe-workfront-api/event-subscriptions/event-subs-versioning)を参照してください。
 >
->   ウェビナーの録画など、イベント登録のアップグレード中に Workfront Fusion シナリオを保持する方法について詳しくは、[イベント登録 V2 のアップグレード中の Fusion シナリオの保持](https://experienceleaguecommunities.adobe.com/t5/workfront-discussions/event-follow-up-preserving-your-fusion-scenarios-during-the/td-p/754182?profile.language=ja)を参照してください。
+>   ウェビナーの録画など、イベント登録のアップグレード中に Workfront Fusion シナリオを保持する方法について詳しくは、[イベント登録 V2 のアップグレード中の Fusion シナリオの保持](https://experienceleaguecommunities.adobe.com/t5/workfront-discussions/event-follow-up-preserving-your-fusion-scenarios-during-the/td-p/754182)を参照してください。
 
 Workfront [!UICONTROL イベントを監視]モジュールは、Workfront API でイベント登録を作成する Webhook に基づいてシナリオをトリガーします。 イベント登録は、web フックに送信されるイベントを決定する一連のデータです。 例えば、イシューを監視する[!UICONTROL イベントの監視]モジュールを設定した場合、イベント登録はイシューに関連するイベントのみを送信します。
 
