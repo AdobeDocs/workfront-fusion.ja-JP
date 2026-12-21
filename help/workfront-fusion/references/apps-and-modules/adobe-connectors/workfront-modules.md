@@ -25,10 +25,10 @@ topic_v2:
     internal-label: Customer experience
   - id: c1579802-ddd4-4214-8a91-97b2066abe11
     internal-label: Troubleshooting
-source-git-commit: d3bb4ef202fd92ab7663ad5c2816c70e8bab6685
+source-git-commit: 7252a103ae60c7f21453caa069fd3fdb6013f8c1
 workflow-type: tm+mt
-source-wordcount: '7773'
-ht-degree: 89%
+source-wordcount: '7943'
+ht-degree: 87%
 ---
 # Adobe Workfront モジュール
 
@@ -82,15 +82,16 @@ Adobe Workfront Fusion Adobe Workfront コネクターを使用すると、Workf
 
 +++
 
-## Workfront から Workfront Fusion への接続
+## Workfrontとの連携の構築と管理 {#connect-workfront-to-workfront-fusion}
 
-Workfront アカウントへの接続を Workfront Fusion モジュール内から直接作成できます。
+Workfront アカウントへの接続を Workfront Fusion モジュール内から直接作成できます。 接続を作成した後で編集できます。
 
 新しい接続や再認証した接続は、Adobe アカウント（Adobe IMSまたはExperience Cloud ログイン）でログインします。 Workfront OAuth2 アプリケーションは使用しません。
 
 * [Adobe アカウントを使用してWorkfrontに接続する](#connect-to-workfront-using-your-adobe-account)
 * [既存の接続の再認証](#reauthorize-an-existing-connection)
 * [サーバー間接続を使用した Workfront への接続](#connect-to-workfront-using-a-server-to-server-connection)
+* [Workfront接続の編集](#edit-a-workfront-connection)
 
 ### Adobe アカウントを使用してWorkfrontに接続する
 
@@ -211,6 +212,20 @@ Workfront アカウントへの接続を Workfront Fusion モジュール内か�
 >
 >* Workfront API への OAuth 2.0 接続は API キーに依存しなくなりました。
 >* Workfront サンドボックス環境への接続を作成するには、その環境で OAuth2 アプリケーションを作成し、接続でそのアプリケーションによって生成されたクライアント ID とクライアントシークレットを使用する必要があります。
+
+### Workfront接続の編集
+
+新しい接続を作成しなくても、既存のWorkfront接続の設定を変更できます。 シナリオは同じ接続を使用し続けます。
+
+| 接続タイプ | 編集できるフィールド | 新しい値のチェック方法 |
+| --- | --- | --- |
+| Adobe Workfront認証 | インスタンス名、インスタンスレーン。 詳細：クライアント ID、クライアント秘密鍵、スコープ、ホスト プレフィックス、IMS レーン | 新しい設定でAdobeにログインするログインウィンドウが開きます。 |
+| Adobe Workfront Server-to-Server | インスタンス名、インスタンスレーン、クライアント ID、クライアントシークレット、スコープ。 Advanced: ホスト プレフィックス、IMS レーン | 新しい値を持つ新しいトークンをAdobe IMSからリクエストします。 ログインウィンドウが開きません。 |
+| Promise Token認証（oauth） | クライアント ID、クライアント秘密鍵 | 新しいトークンを新しい値と交換します。 ログインウィンドウが開きません。 |
+
+Adobe Workfront接続の編集は、それを使用するすべてのWorkfront計画シナリオにも適用されます。
+
+接続を編集する手順については、「接続を管理する」の「[接続を編集する](/help/workfront-fusion/create-scenarios/connect-to-apps/manage-connections.md#edit-a-connection)」を参照してください。
 
 ## Workfront モジュールとそのフィールド
 

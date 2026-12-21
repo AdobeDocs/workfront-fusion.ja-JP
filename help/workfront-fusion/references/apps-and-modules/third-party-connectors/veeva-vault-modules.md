@@ -16,9 +16,9 @@ topic_v2:
     internal-label: Metadata
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 76135cf3f4591ad9462c59ba780abd5fd492f8cf
+source-git-commit: 7252a103ae60c7f21453caa069fd3fdb6013f8c1
 workflow-type: tm+mt
-source-wordcount: '4415'
+source-wordcount: '4612'
 ht-degree: 14%
 ---
 # Veeva Vault モジュール
@@ -71,9 +71,13 @@ Adobe Workfront Fusion ライセンスについて詳しくは、[Adobe Workfron
 
 Veeva Vault モジュールを使用するには、Veeva Vault アカウントが必要です。
 
-## Veeva VaultとWorkfront Fusionの連携
+## Veeva Vault接続の作成と管理 {#connect-veeva-vault-to-workfront-fusion}
 
-Veeva Vault モジュール内から直接Veeva Vault アカウントへの接続を作成できます。
+Veeva Vault モジュール内から直接Veeva Vault アカウントへの接続を作成できます。 接続を作成した後で編集できます。
+
+* [ユーザー名とパスワードを使用してVeeva Vaultに接続](#connect-to-veeva-vault-using-a-username-and-password)
+* [OAuth2認証を使用してVeeva Vaultに接続する](#connect-to-veeva-vault-using-oauth2-authentication)
+* [Veeva Vault接続の編集](#edit-a-veeva-vault-connection)
 
 接続を作成する際に、パスワードを使用するか、OAuth2認証を使用するかを選択できます。 OAuth2接続タイプは2つあります。 1つはクライアント資格情報の付与タイプを使用し、もう1つは認証コードの付与タイプを使用します。
 
@@ -188,6 +192,22 @@ Veeva Vaultには2つのOAuth2接続タイプがあります。 Select認証要�
 
 1. 「**[!UICONTROL 続行]**」をクリックし、接続を作成して、モジュールに戻ります。
 
+
+### Veeva Vault接続の編集
+
+新しい接続を作成しなくても、既存のVeeva Vault接続の設定を変更できます。 シナリオは同じ接続を使用し続けます。
+
+| 接続タイプ | 編集できるフィールド | 新しい値のチェック方法 |
+| --- | --- | --- |
+| Veeva ユーザー名パスワード | ユーザー名、パスワード、Vault DNS | 新しい値でVaultにログインします。 ログインウィンドウが開きません。 |
+| Veeva Oauth 2 | クライアント ID、クライアント秘密鍵、プロファイル ID、Vault DNS。 詳細設定：セッションの有効期限（分） | 新しい値を持つ新しいセッションをリクエストします。 ログインウィンドウが開きません。 |
+| Veeva Oauth 2 （認証コード） | クライアント ID、クライアント秘密鍵、プロファイル ID、Vault DNS。 詳細設定：セッションの有効期限（分） | 新しい設定でID プロバイダーにログインするログインウィンドウが開きます。 |
+
+>[!NOTE]
+>
+>Veeva Password フィールドとVeeva Client Secret フィールドは、編集フォームでは常に空です。 別の変更を行う場合でも、再度入力する必要があります。
+
+接続を編集する手順については、「接続を管理する」の「[接続を編集する](/help/workfront-fusion/create-scenarios/connect-to-apps/manage-connections.md#edit-a-connection)」を参照してください。
 
 ## Veeva Vault モジュールとそのフィールド
 
