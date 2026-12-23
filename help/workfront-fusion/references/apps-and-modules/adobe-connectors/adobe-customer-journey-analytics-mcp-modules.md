@@ -158,11 +158,11 @@ Adobe Customer Journey Analytics MCP モジュールを設定すると、Workfro
    <td><p>Customer Journey Analytics アカウントをWorkfront Fusionに接続する方法については、この記事の「<a href="#connect-adobe-customer-journey-analytics-mcp-to-workfront-fusion" class="MCXref xref">Adobe Customer Journey Analytics MCPをWorkfront Fusionに接続する</a>」を参照してください。</p><p>接続を選択すると、モジュールはツールフィールドを読み込みます。</p></td>
   </tr>
   <tr>
-   <td role="rowheader">[!UICONTROL読み取り専用ツール （サーバーヒント） ]</td>
+   <td role="rowheader">[!UICONTROL 読み取り専用ツール （サーバーヒント） &#x200B;]</td>
    <td><p>Selectは、プロンプトで使用できる読み取り専用ツールです。 使用可能なツールの数がフィールドラベルに表示されます。 それらをすべて選択するには、「**[!UICONTROL Select all]**」を選択します。</p></td>
   </tr>
   <tr>
-   <td role="rowheader">[!UICONTROL書き込みツール （サーバーヒント） ]</td>
+   <td role="rowheader">[!UICONTROL 書き込みツール （サーバーヒント） &#x200B;]</td>
    <td><p>Selectは、コンポーネントの作成や更新など、プロンプトで変更を加えるために使用できるツールです。 Selectは必要なツールのみを提供します。 使用可能なツールの数がフィールドラベルに表示されます。 それらをすべて選択するには、「**[!UICONTROL Select all]**」を選択します。</p></td>
   </tr>
   <tr>
