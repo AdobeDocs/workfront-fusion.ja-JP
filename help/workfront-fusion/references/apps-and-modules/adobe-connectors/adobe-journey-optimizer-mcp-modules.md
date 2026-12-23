@@ -160,11 +160,11 @@ Adobe Journey Optimizer MCP モジュールを設定すると、Workfront Fusion
    <td><p>オプション。 プロンプトを使用するAdobe Journey Optimizer サンドボックスの正確な名前を入力するか、マッピングします。 これはテキストフィールドであり、リストではありません。 詳しくは、この記事の「<a href="#sandbox-name" class="MCXref xref"> サンドボックス名</a>」を参照してください。</p></td>
   </tr>
   <tr>
-   <td role="rowheader">[!UICONTROL読み取り専用ツール （サーバーヒント） ]</td>
+   <td role="rowheader">[!UICONTROL 読み取り専用ツール （サーバーヒント） &#x200B;]</td>
    <td><p>Selectは、Adobe Journey Optimizer MCP サービスが読み取り専用としてラベル付けし、プロンプトが使用できるツールです。 使用可能なツールの数がフィールドラベルに表示されます。 それらをすべて選択するには、<b>[!UICONTROL Select all]</b>を選択します。 Selectは、プロンプトに必要なツールのみを表示します。 サービスの読み取り専用ラベルは、ツールがデータを変更できないという保証ではなく、ヒントです。</p></td>
   </tr>
   <tr>
-   <td role="rowheader">[!UICONTROL書き込みツール （サーバーヒント） ]</td>
+   <td role="rowheader">[!UICONTROL 書き込みツール （サーバーヒント） &#x200B;]</td>
    <td><p>Selectのツールを使用すると、プロンプトで項目の作成や更新などの変更を行うことができます。 使用可能なツールの数がフィールドラベルに表示されます。 Selectが書き込みツールとして使用できるのは、必要なアクションが書き込みツールであり、ビジネスプロセスで書き込みツールが許可されている場合のみです。</p></td>
   </tr>
   <tr>
