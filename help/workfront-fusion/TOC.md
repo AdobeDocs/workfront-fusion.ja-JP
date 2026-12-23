@@ -3,9 +3,9 @@ user-guide-title: Adobe Workfront Fusion ドキュメント
 breadcrumb-title: Adobe Workfront Fusion
 user-guide-description: 組織で Adobe Workfront Fusion を実装し、効果的に使用する方法を学ぶには、本ドキュメント、チュートリアル、その他のリソースを使用します。
 nudge: true
-source-git-commit: ba50e22992c373fd60e3c959cff1018d7fda3119
+source-git-commit: 681caf228a76d01244c3fde7a0cd24cf12c3dc80
 workflow-type: tm+mt
-source-wordcount: '2911'
+source-wordcount: '2917'
 ht-degree: 45%
 ---
 
@@ -424,6 +424,7 @@ ht-degree: 45%
       * [Adobe Campaign モジュール](/help/workfront-fusion/references/apps-and-modules/adobe-connectors/adobe-campaign-classic-connector.md)
       * [Adobe Content Tagger modules](/help/workfront-fusion/references/apps-and-modules/adobe-connectors/content-tagging-modules.md)
       * [Adobe Creative Cloud ライブラリモジュール](/help/workfront-fusion/references/apps-and-modules/adobe-connectors/creative-cloud-libraries-modules.md)
+      * [Adobe Customer Journey Analytics MCP モジュール](/help/workfront-fusion/references/apps-and-modules/adobe-connectors/adobe-customer-journey-analytics-mcp-modules.md)
       * [Adobe CX Enterprise Coworkerモジュール](/help/workfront-fusion/references/apps-and-modules/adobe-connectors/adobe-cx-coworker-modules.md)
       * [Adobe Experience Manager Assets モジュール](/help/workfront-fusion/references/apps-and-modules/adobe-connectors/aem-assets-modules.md)
       * [Adobe Experience Manager Forms モジュール](/help/workfront-fusion/references/apps-and-modules/adobe-connectors/aem-forms-modules.md)

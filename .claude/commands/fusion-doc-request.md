@@ -1,9 +1,9 @@
 ---
 name: fusion-doc-request
 description: からのFusion ドキュメントリクエストの処理 #fusion-documentation Slack template - update the relevant Fusion docs article(s) in this repo, then create a matching task in the Product Documentation Workfront project with the feature description and a formatted release note filled in on the custom form. Use when the user shares a Slack documentation-request thread/message for a Fusion feature, or says something like "please update and create a task" for one.
-source-git-commit: e1f947788b59c7bc668bb5f751b8726ed2fd3177
+source-git-commit: fbb9fcd2a18859005b6fa6740f28da95647e2dc8
 workflow-type: tm+mt
-source-wordcount: '1927'
+source-wordcount: '1992'
 ht-degree: 0%
 ---
 
@@ -61,6 +61,7 @@ Slack リンクが指定されている場合は、URLから`channel_id`と`mess
     両方を明示的にチェックし、新しいエントリが同じリストに配置されていることを確認します。各ファイル内の最も近い兄弟の記事と同じネストレベルで、一方に追加すると他のファイルをカバーすると仮定しないでください。
 * ブランチでドキュメントの変更をコミットしないままにします。 タスクの途中で「完了」を求められた場合でも、`git commit`または`git add`を実行しないでください。ユーザーは変更を確認した後にコミットします。
 * このリポジトリの既存の記事では、CRLF行の末尾を使用しています。 1つを編集する場合は、CRLFを保持します。 `Edit` ツールでCRLF ファイル内の複数行のテキストを一致させることができないため、スクリプトで変更を行い（例：Python、読み書きバイト、`\n`から`\r\n`への変換）、その後`git diff --ignore-cr-at-eol --stat`で意図した行のみが変更されたことを確認します。
+* すべてのテーブル行とフィールドの説明を書き込み、独自に表示します。 読者は記事の残りの部分を読むことができないので、「その資格情報」、「上記」、「前述のように」などの参照を使用しないでください。 「Adobe Developer Console サーバー間の資格情報」のように同じことを繰り返すか、「セクション名[で説明されているように」などのリンクを付けて指します。] (link)
 * ユーザーが接続ダイアログなどのUIのスクリーンショットを共有する場合は、それを使用して正確なラベルとフィールドを確認し、開いている`BECKY CHECK ME` フラグを解決します。 それは参考資料だけで、記事には入りません。
 
 ## 手順4:Workfront タスクの作成
