@@ -16,10 +16,10 @@ feature_v2:
 topic_v2:
   - id: a004cc84-67b9-4a33-a3a7-8ec7273ef4dc
     internal-label: Metadata
-source-git-commit: 6baa067b8dd78044868c6fbb6a93365fb47cec84
+source-git-commit: 17e9a8162746f231b1751b34a50e705846812b36
 workflow-type: tm+mt
-source-wordcount: '557'
-ht-degree: 86%
+source-wordcount: '562'
+ht-degree: 85%
 ---
 # Fusion アプリケーションとそのモジュールの参照：記事インデックス
 
@@ -69,6 +69,7 @@ Fusion には、アドビの多くの製品とサービス用コネクターが�
 * [Adobe I/O Events モジュール](/help/workfront-fusion/references/apps-and-modules/adobe-connectors/adobe-io-events-modules.md)
 * [Adobe InDesign モジュール](/help/workfront-fusion/references/apps-and-modules/adobe-connectors/indesign-modules.md)
 * [Adobe Journey Optimizer モジュール](/help/workfront-fusion/references/apps-and-modules/adobe-connectors/adobe-journey-optimizer-modules.md)
+* [Adobe Journey Optimizer MCP モジュール](/help/workfront-fusion/references/apps-and-modules/adobe-connectors/adobe-journey-optimizer-mcp-modules.md)
 * [Adobe Lightroom モジュール](/help/workfront-fusion/references/apps-and-modules/adobe-connectors/adobe-lightroom-modules.md)
 * [Adobe Marketo モジュール](/help/workfront-fusion/references/apps-and-modules/adobe-connectors/adobe-marketo-modules.md)
 * [Adobe Marketo Engage MCP モジュール](/help/workfront-fusion/references/apps-and-modules/adobe-connectors/adobe-marketo-engage-mcp-module.md)

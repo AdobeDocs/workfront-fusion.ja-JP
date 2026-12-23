@@ -11,14 +11,18 @@ product_v2:
 feature_v2:
   - id: c3a155b4-a54b-4a82-a3d2-c8f0f971673e
     internal-label: Workfront Fusion
-source-git-commit: 1ad20e8fdb8f3c368426f57edb5bce7562e2ae8f
+source-git-commit: b0a524e2094c407d6696011564ca1cba77f871ad
 workflow-type: tm+mt
-source-wordcount: '1977'
+source-wordcount: '2127'
 ht-degree: 3%
 ---
 # 組織のインサイトダッシュボードの表示
 
 Fusion Insights ダッシュボードでは、どのシナリオが最も頻繁に実行されているか、どこで遅延が発生しているか、ワーカープールがどの程度効果的に動作しているかをすばやく確認できます。 これにより、実行ボリューム、キューの深さ、プールの使用率、シナリオレベルのパフォーマンスをリアルタイムで可視化できます。
+
+Workfront Fusionのデフォルトのランディングページは、インサイトです。 Workfront Fusionを開くと、インサイトが表示されます。 左側のナビゲーションから他のすべての領域に到達できます。
+
+<!-- BECKY CHECK ME: The request says Insights is the landing page for all Fusion users. The Access requirements table below says you must be a Workfront Fusion administrator for your organization. Confirm what access requirements should say now, and confirm that the widgets and the Performance widget access rules in this article are unchanged for users who are not administrators. -->
 
 ## アクセス要件
 
@@ -150,7 +154,7 @@ Fusion Insights ダッシュボードでは、次の領域で指標を確認で�
 
 1. Fusionで、左側のナビゲーションで「**インサイト**」をクリックします。
 
-   ダッシュボードが開きます。
+   ダッシュボードが開きます。 Workfront Fusionを開くと、インサイトも自動的に開きます。
 
 1. 特定の時点のデータを表示するには、ダッシュボードにカーソルを合わせて、表示する時点の上にカーソルを合わせます。
 
@@ -198,9 +202,21 @@ Fusion Insights ダッシュボードでは、次の領域で指標を確認で�
 
    破線で囲まれたプレースホルダーとドロップバーにカードの到達場所が表示されます。
 
-選択肢はブラウザーごとに保存されます。 後のリリースで追加されたウィジェットは、パネルに自動的に表示されます。
+後のリリースで追加されたウィジェットは、パネルに自動的に表示されます。
 
 すべてのウィジェットを削除すると、「このページにはウィジェットがありません」というメッセージが表示されます。
+
+### 背景を変更
+
+「Adobe Workfront Fusionへようこそ」と表示され、名前が続くインサイトダッシュボードの上部では、8つのグラデーションの背景のいずれかを使用できます。
+
+1. 左側のナビゲーションで、**インサイト** ![&#x200B; インサイトアイコン &#x200B;](assets/insights-icon.png)をクリックします。
+1. 画面の右上隅にある「**[!UICONTROL カスタマイズ]**」をクリックします。
+1. 「**[!UICONTROL 背景]**」セクションで、目的の背景のタイルを選択します。
+
+   背景はすぐに変わります。
+
+背景はプロファイルに保存されるので、セッションやデバイス間で後を追います。 各ユーザーが自分の背景を設定し、他のユーザーが表示する背景は選択しても変更されません。
 
 ## インサイトダッシュボードを更新する
 
@@ -213,9 +229,9 @@ Fusion Insights ダッシュボードでは、次の領域で指標を確認で�
 
 ## インサイトツアーを見る
 
-インサイトダッシュボードを初めて開いたときに、ウェルカムダイアログでツアーを開始するかスキップするかを選択できます。
+インサイトダッシュボードを初めて開いたときに、ウェルカムダイアログでツアーを開始するかスキップするかを選択できます。 Workfront Fusionで最初に開くページはインサイトであるため、通常は最初に表示されるページです。
 
-ツアーでは、保存された順序で各ウィジェットがハイライト表示されます。また、タイトルバーの&#x200B;**[!UICONTROL カスタマイズ]** ボタンとパネル、**[!UICONTROL 更新]** ボタン、および&#x200B;**[!UICONTROL ツアーを再生]** ボタンもハイライト表示されます。
+このツアーでは、保存された順序で各ウィジェットと、背景タイル、**[!UICONTROL 更新]** ボタン、タイトルバーの&#x200B;**[!UICONTROL ツアーを再生]** ボタンなど、**[!UICONTROL カスタマイズ]** ボタンとパネルがハイライトされます。
 
 ツアーをいつでも再開するには、タイトルバーのツアー情報アイコン ![情報アイコン &#x200B;](assets/insights-tour-information.png)をクリックします。
 

@@ -11,10 +11,10 @@ product_v2:
 feature_v2:
   - id: c3a155b4-a54b-4a82-a3d2-c8f0f971673e
     internal-label: Workfront Fusion
-source-git-commit: f9cdbcf936fc6b022f6513f47b9b377424731419
+source-git-commit: b0a524e2094c407d6696011564ca1cba77f871ad
 workflow-type: tm+mt
-source-wordcount: '323'
-ht-degree: 41%
+source-wordcount: '315'
+ht-degree: 42%
 ---
 # チームの表示と管理
 
@@ -72,8 +72,8 @@ ht-degree: 41%
 
 ## チーム領域からのチームの表示と管理
 
-1. 左側のナビゲーションで、画面の左上隅にある&#x200B;**組織の概要**&#x200B;をクリックします。
-1. 「**チーム**」タブを選択します。
+1. 左側のナビゲーションで、**組織の概要**&#x200B;をクリックします。
+1. 「**Teams**」タブにSelectを追加します。
 
    グループのリストが開きます。
 

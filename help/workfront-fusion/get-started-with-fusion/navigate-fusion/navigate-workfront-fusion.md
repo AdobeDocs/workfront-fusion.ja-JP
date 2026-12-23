@@ -11,10 +11,10 @@ product_v2:
 feature_v2:
   - id: c3a155b4-a54b-4a82-a3d2-c8f0f971673e
     internal-label: Workfront Fusion
-source-git-commit: 01689332f97c15b317e686d11a27cb4dc7e2e8bd
+source-git-commit: b0a524e2094c407d6696011564ca1cba77f871ad
 workflow-type: tm+mt
-source-wordcount: '895'
-ht-degree: 82%
+source-wordcount: '914'
+ht-degree: 79%
 ---
 # Adobe Workfront Fusion でのナビゲート
 
@@ -24,8 +24,8 @@ ht-degree: 82%
 
 | 領域 | 説明 | 詳しくは、次を参照してください。 |
 | --- | --- | --- |
-| 組織の概要<br> ![組織アイコン](assets/org-icon.png) | ここでは、Fusion 組織に関する情報を確認できます。 この組織のシナリオで実行された操作の数と、アクティブなシナリオのリストを表示できます。 また、この組織のチーム、ユーザー、環境のリストを表示することもできます。<br>現在選択されている組織は、このアイコンの上に表示されます。 | [組織とチーム](/help/workfront-fusion/set-up-and-manage-workfront-fusion/set-up-and-manage-orgs-and-teams/set-up-orgs-teams-and-users/org-and-team-overview.md) |
-| インサイト <br> ![&#x200B; インサイトアイコン &#x200B;](assets/insights-icon.png) | ここでは、最も実行されているシナリオ、遅延が発生している場所、ワーカープールの稼働率など、組織の実行指標のダッシュボードが表示されます。 | [組織のインサイトダッシュボードを表示](/help/workfront-fusion/set-up-and-manage-workfront-fusion/set-up-and-manage-orgs-and-teams/set-up-orgs-teams-and-users/view-insights-dashboard.md) |
+| インサイト <br> ![&#x200B; インサイトアイコン &#x200B;](assets/insights-icon.png) | インサイトとは、Workfront Fusionを開いたときに開くページです。 ここでは、最も実行されているシナリオ、遅延が発生している場所、ワーカープールの稼働率など、組織の実行指標のダッシュボードが表示されます。 | [組織のインサイトダッシュボードを表示](/help/workfront-fusion/set-up-and-manage-workfront-fusion/set-up-and-manage-orgs-and-teams/set-up-orgs-teams-and-users/view-insights-dashboard.md) |
+| 組織の概要<br> ![組織アイコン](assets/org-icon.png) | ここでは、Fusion 組織に関する情報を確認できます。 この組織のシナリオで実行された操作の数と、アクティブなシナリオのリストを表示できます。 また、この組織のチーム、ユーザー、環境のリストを表示することもできます。<br>現在選択されている組織は、左側のナビゲーションの上部、インサイトアイコンの上に表示されます。 | [組織とチーム](/help/workfront-fusion/set-up-and-manage-workfront-fusion/set-up-and-manage-orgs-and-teams/set-up-orgs-teams-and-users/org-and-team-overview.md) |
 | チームの概要<br> ![チームアイコン](assets/team-icon.png) | ここでは、このチームのシナリオで実行された操作の数やアクティブなシナリオのリストなど、Fusion チームに関する情報を確認できます。 また、このチームのユーザーを表示および管理することもできます。 チームを表示する際に、このページの上部にあるドロップダウンから別のチームを選択できます。<br>現在選択されているチームは、このアイコンの上に表示されます。<br>チームの概要またはこの記事にリストされているチームセクションを表示するには、チームを作成する必要がある場合があります。 | [組織とチーム](/help/workfront-fusion/set-up-and-manage-workfront-fusion/set-up-and-manage-orgs-and-teams/set-up-orgs-teams-and-users/org-and-team-overview.md) |
 | シナリオ<br> ![シナリオアイコン](assets/scenarios-icon.png) | Fusion のシナリオは、自動ワークフローを表します。 例えば、あるシナリオでは、受信する Workfront リクエストを監視してプロジェクトに変換し、別のシナリオでは、画像を生成してドキュメントプロバイダーにアップロードし、Workfront に承認タスクを追加するといった処理を行います。 Fusion での作業のほとんどは、シナリオの設定と管理です。 シナリオ領域では、チームのシナリオのリストを表示および整理したり、表示または変更する個々のシナリオを選択したり、新しいシナリオの作成を開始したりできます。 | [シナリオの概要](/help/workfront-fusion/get-started-with-fusion/understand-fusion/scenario-overview.md) |
 | テンプレート<br> ![テンプレートアイコン](assets/templates-icon.png) | テンプレートは、独自のユースケース用に設定できる事前構築済みシナリオです。 ここでは、Workfront Fusion が提供するパブリックシナリオと、チームが作成したテンプレートを確認できます。 | [テンプレートの作成と管理：記事インデックス](/help/workfront-fusion/create-and-manage-templates/create-manage-templates-toc.md) |

@@ -11,10 +11,10 @@ product_v2:
 feature_v2:
   - id: c3a155b4-a54b-4a82-a3d2-c8f0f971673e
     internal-label: Workfront Fusion
-source-git-commit: 01689332f97c15b317e686d11a27cb4dc7e2e8bd
+source-git-commit: b0a524e2094c407d6696011564ca1cba77f871ad
 workflow-type: tm+mt
-source-wordcount: '240'
-ht-degree: 47%
+source-wordcount: '232'
+ht-degree: 48%
 ---
 # 組織内のユーザーの表示
 
@@ -58,8 +58,8 @@ ht-degree: 47%
 
 ## ユーザー領域でのユーザーの表示
 
-1. 左側のナビゲーションで、画面の左上隅にある&#x200B;**組織の概要**&#x200B;をクリックします。
-1. 「**ユーザー**」タブを選択します。
+1. 左側のナビゲーションで、**組織の概要**&#x200B;をクリックします。
+1. 「**ユーザー**」タブにSelectを追加します。
 
    ユーザーリストが開きます。
 
