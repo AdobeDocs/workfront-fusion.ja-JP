@@ -11,10 +11,10 @@ product_v2:
 feature_v2:
   - id: c3a155b4-a54b-4a82-a3d2-c8f0f971673e
     internal-label: Workfront Fusion
-source-git-commit: f9cdbcf936fc6b022f6513f47b9b377424731419
+source-git-commit: b0a524e2094c407d6696011564ca1cba77f871ad
 workflow-type: tm+mt
-source-wordcount: '323'
-ht-degree: 41%
+source-wordcount: '315'
+ht-degree: 42%
 ---
 # チームの表示と管理
 
@@ -30,9 +30,9 @@ ht-degree: 41%
 
 組織のチームのリストを表示したり、チームの名前を編集したりできます。
 
-チーム内の役割を作成および管理するには、[&#x200B; チームの役割の表示と管理](/help/workfront-fusion/set-up-and-manage-workfront-fusion/set-up-and-manage-orgs-and-teams/manage-users-and-teams/view-and-manage-team-roles.md)を参照してください。
+チーム内の役割を作成および管理するには、[ チームの役割の表示と管理](/help/workfront-fusion/set-up-and-manage-workfront-fusion/set-up-and-manage-orgs-and-teams/manage-users-and-teams/view-and-manage-team-roles.md)を参照してください。
 
-チームにユーザーを追加するには、[&#x200B; チームにユーザーを追加](/help/workfront-fusion/set-up-and-manage-workfront-fusion/set-up-and-manage-orgs-and-teams/set-up-orgs-teams-and-users/add-a-user-to-a-team.md)を参照してください。
+チームにユーザーを追加するには、[ チームにユーザーを追加](/help/workfront-fusion/set-up-and-manage-workfront-fusion/set-up-and-manage-orgs-and-teams/set-up-orgs-teams-and-users/add-a-user-to-a-team.md)を参照してください。
 
 ## アクセス要件
 
@@ -72,12 +72,12 @@ ht-degree: 41%
 
 ## チーム領域からのチームの表示と管理
 
-1. 左側のナビゲーションで、画面の左上隅にある&#x200B;**組織の概要**&#x200B;をクリックします。
-1. 「**チーム**」タブを選択します。
+1. 左側のナビゲーションで、**組織の概要**&#x200B;をクリックします。
+1. 「**Teams**」タブにSelectを追加します。
 
    グループのリストが開きます。
 
-1. （オプション）任意の列でTeams リストを並べ替えるには、その列の&#x200B;**並べ替え** アイコン ![並べ替えアイコン &#x200B;](assets/sort-icon.png)をクリックします。
-1. （オプション）列を非表示または表示するには、リストの右上隅付近にある&#x200B;**列** アイコン ![列アイコン &#x200B;](assets/columns-icon.png)をクリックし、列を有効または無効にします。
+1. （オプション）任意の列でTeams リストを並べ替えるには、その列の&#x200B;**並べ替え** アイコン ![並べ替えアイコン ](assets/sort-icon.png)をクリックします。
+1. （オプション）列を非表示または表示するには、リストの右上隅付近にある&#x200B;**列** アイコン ![列アイコン ](assets/columns-icon.png)をクリックし、列を有効または無効にします。
 1. （オプション）リストをフィルタリングするには、検索バーに入力を開始します。 リストには、検索語を含むチームのみが含まれます。
 1. （オプション）チーム名を変更するには、そのチームの行の&#x200B;**編集**&#x200B;をクリックし、新しいチーム名を入力して&#x200B;**保存**&#x200B;をクリックします。
